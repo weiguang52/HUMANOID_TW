@@ -1,0 +1,21 @@
+{
+  "cpp": "14a9a99391fd279703379105a0b4661afea527f1",
+  "collision": "43187af3fddf6bf0749723c411bd0d1622859671",
+  "stg_matched": "62ee0e03ca76dd72ef31a6051d57297c6835dd56",
+  "pinocchio": "3.8.0",
+  "coal": "3.0.2",
+  "proxsuite": "0.7.2",
+  "ruckig": "0.19.4",
+  "urdfdom": "4.0.1",
+  "tinyxml2": "10.0.0",
+  "native_build_passed": true,
+  "native_motion_tests_passed": false,
+  "isaac_passed": false,
+  "ppo_steps": 0,
+  "remaining": [
+    "collision mesh resources incomplete after repeated network failures",
+    "native CTest and four actual motions",
+    "Isaac USD/FK/servo dynamics and mirror gates"
+  ],
+  "binary_sha256": "793fd3e251a5535f27ef26d75ee742aba7103adba23d15f0ea68bf6363ae7770"
+}

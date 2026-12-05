@@ -96,3 +96,21 @@ and out-of-limit values. No clipping is performed. Combined servo/mapping tests:
 9 passed (contract_tests.log). This is an interface gate, not actual retargeting,
 resampling, motion quality or Isaac FK evidence. Driver process238398 remains
 D/drm_open. All remaining Stage0 requirements above still apply.
+
+## Native build update: compiled, runtime gates incomplete
+
+Pinocchio3.8/Coal3/ProxSuite0.7.2 and Ruckig0.19.4 were restored into an isolated
+data-disk prefix. Profile STG65e9fd65 and5dba6d39 lack interfaces called by pinned
+cpp14a9a993. STG62ee0e03 includes those interfaces and builds without changing cpp
+or disabling collision constraints. Matched STG and tw_retarget compiled/installed
+successfully. urdfdom4.0.1 and tinyxml2 10.0.0 fix the actual required shared-library
+ABIs; ldd has no unresolved libraries. --help enters CLI and returns missing-value
+error: this is not a passing motion/function test.
+
+Collision URDFs require447 distinct mesh resources. Per-file API reads repeatedly
+failed IncompleteRead, including after bounded retries. A fixed-commit archive
+attempt timed out after90s with2084869 bytes and was not extracted. Stop repeating
+that download route; resources and collision tests remain incomplete. Existing
+verified files remain remote. Isaac still blocked by kernel drm_open.
+
+See native_build_receipt.json and actual logs. No full Gate0 acceptance, no PPO.

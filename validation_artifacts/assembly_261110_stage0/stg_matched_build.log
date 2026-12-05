@@ -1,0 +1,182 @@
+[  3%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/brake.cpp.o
+[  7%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/position_first_step1.cpp.o
+[ 11%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/position_first_step2.cpp.o
+[ 15%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/position_second_step1.cpp.o
+[ 19%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/position_second_step2.cpp.o
+[ 23%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/position_third_step1.cpp.o
+[ 26%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/position_third_step2.cpp.o
+[ 30%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/velocity_second_step1.cpp.o
+[ 34%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/velocity_second_step2.cpp.o
+[ 38%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/velocity_third_step1.cpp.o
+[ 42%] Building CXX object _deps/ruckig-build/CMakeFiles/ruckig.dir/src/ruckig/velocity_third_step2.cpp.o
+[ 46%] Linking CXX static library libruckig.a
+[ 46%] Built target ruckig
+[ 50%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/position_seam.cpp.o
+[ 53%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/guard_distance_linearization.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/boundary_state.hpp:3,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/position_seam.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/position_seam.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/chain_repair.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/guard_projection.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/coupled_guard_projection.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/guard_distance_linearization.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/guard_distance_linearization.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 57%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/coupled_guard_projection.cpp.o
+[ 61%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/guard_projection.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/chain_repair.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/guard_projection.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/coupled_guard_projection.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/coupled_guard_projection.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/chain_repair.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/guard_projection.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/guard_projection.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 65%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/boundary_state.cpp.o
+[ 69%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/batch_repair.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/boundary_state.hpp:3,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/boundary_state.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/chain_repair.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/batch_repair.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 73%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/chain_repair.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/chain_repair.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/chain_repair.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 76%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/direct_transition.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/boundary_state.hpp:3,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/position_seam.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/direct_transition.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 80%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/outward_waypoint.cpp.o
+[ 84%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/leg_outward_waypoint.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/outward_waypoint.hpp:3,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/outward_waypoint.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/leg_outward_waypoint.hpp:3,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/leg_outward_waypoint.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 88%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/outward_segment.cpp.o
+[ 92%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/outward_route.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/boundary_state.hpp:3,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/position_seam.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/outward_route.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 96%] Building CXX object CMakeFiles/safe_trajectory_generation.dir/src/transition_planner.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/boundary_state.hpp:3,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/include/safe_trajectory_generation/position_seam.hpp:2,
+                 from /root/gpufree-data/projects/stage0_dependencies/Safe_Trajectory_Generation_matched/src/transition_planner.cpp:1:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[100%] Linking CXX static library libsafe_trajectory_generation.a
+[100%] Built target safe_trajectory_generation

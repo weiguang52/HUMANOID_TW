@@ -1,0 +1,108 @@
+-- pinocchio_default FOUND. pinocchio_default at /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/libpinocchio_default.so
+-- pinocchio_parsers FOUND. pinocchio_parsers at /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/libpinocchio_parsers.so
+-- boost_filesystem FOUND. boost_filesystem at /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/libboost_filesystem.so
+CMake Warning at /usr/share/cmake-3.22/Modules/FindBoost.cmake:1369 (message):
+  New Boost version may have incorrect or missing dependencies and imported
+  targets
+Call Stack (most recent call first):
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:1492 (_Boost_COMPONENT_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:2102 (_Boost_MISSING_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/pinocchio/pinocchioConfig.cmake:158 (find_dependency)
+  CMakeLists.txt:5 (find_package)
+
+
+CMake Warning at /usr/share/cmake-3.22/Modules/FindBoost.cmake:1369 (message):
+  New Boost version may have incorrect or missing dependencies and imported
+  targets
+Call Stack (most recent call first):
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:1492 (_Boost_COMPONENT_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:2102 (_Boost_MISSING_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/pinocchio/pinocchioConfig.cmake:158 (find_dependency)
+  CMakeLists.txt:5 (find_package)
+
+
+-- Found Boost: /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include (found version "1.89.0") found components: filesystem serialization 
+CMake Warning at /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/hpp-fcl/hpp-fclConfig.cmake:4 (message):
+  Please update your CMake from 'hpp-fcl' to 'coal', or define
+  COAL_DISABLE_HPP_FCL_WARNINGS
+Call Stack (most recent call first):
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/pinocchio/pinocchioConfig.cmake:159 (find_dependency)
+  CMakeLists.txt:5 (find_package)
+
+
+-- coal FOUND. coal at /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/libcoal.so
+CMake Warning at /usr/share/cmake-3.22/Modules/FindBoost.cmake:1369 (message):
+  New Boost version may have incorrect or missing dependencies and imported
+  targets
+Call Stack (most recent call first):
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:1492 (_Boost_COMPONENT_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:2102 (_Boost_MISSING_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/coal/coalConfig.cmake:154 (find_dependency)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/hpp-fcl/hpp-fclConfig.cmake:10 (find_package)
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/pinocchio/pinocchioConfig.cmake:159 (find_dependency)
+  CMakeLists.txt:5 (find_package)
+
+
+CMake Warning at /usr/share/cmake-3.22/Modules/FindBoost.cmake:1369 (message):
+  New Boost version may have incorrect or missing dependencies and imported
+  targets
+Call Stack (most recent call first):
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:1492 (_Boost_COMPONENT_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/FindBoost.cmake:2102 (_Boost_MISSING_DEPENDENCIES)
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/coal/coalConfig.cmake:154 (find_dependency)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/hpp-fcl/hpp-fclConfig.cmake:10 (find_package)
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/cmake/pinocchio/pinocchioConfig.cmake:159 (find_dependency)
+  CMakeLists.txt:5 (find_package)
+
+
+-- Found Boost: /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include (found version "1.89.0") found components: serialization filesystem 
+-- Default C++ standard: 201703
+-- C++ standard sufficient: Minimal required 14, currently defined: 17
+-- C++ standard sufficient: Minimal required 14, currently defined: 17
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/gpufree-data/projects/stage0_dependencies/build_native38
+Consolidate compiler generated dependencies of target tw_inequality_qp
+[ 20%] Built target tw_inequality_qp
+Consolidate compiler generated dependencies of target retarget_core
+[ 40%] Building CXX object CMakeFiles/retarget_core.dir/src/certified_guard_stream.cpp.o
+[ 40%] Building CXX object CMakeFiles/retarget_core.dir/src/self_collision_guard.cpp.o
+[ 50%] Building CXX object CMakeFiles/retarget_core.dir/src/ik_collision_constraints.cpp.o
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/safe_trajectory_generation/chain_repair.hpp:2,
+                 from /root/gpufree-data/projects/tw_retargeting_stage0_14a9a993/IKRetargeting_V3/src/self_collision_guard.cpp:2:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+In file included from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/config.hh:1,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/eigen.hpp:20,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/serialization/fwd.hpp:11,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-composite.hpp:14,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/joint/joint-generic.hpp:9,
+                 from /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/pinocchio/multibody/model.hpp:17,
+                 from /root/gpufree-data/projects/stage0_dependencies/install38/include/collision_detection/collision_checker.hpp:4,
+                 from /root/gpufree-data/projects/tw_retargeting_stage0_14a9a993/IKRetargeting_V3/src/ik_collision_constraints.cpp:2:
+/root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/include/hpp/fcl/coal.hpp:12:99: note: '#pragma message: Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS'
+   12 |     "Please update your includes from 'hpp/fcl' to 'coal' or define COAL_DISABLE_HPP_FCL_WARNINGS")
+      |                                                                                                   ^
+[ 60%] Linking CXX static library libretarget_core.a
+[ 80%] Built target retarget_core
+[ 90%] Building CXX object CMakeFiles/tw_retarget.dir/src/main.cpp.o
+[100%] Linking CXX executable tw_retarget
+/usr/bin/ld: warning: liburdfdom_sensor.so.4.0, needed by /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/libpinocchio_parsers.so.3.8.0, not found (try using -rpath or -rpath-link)
+/usr/bin/ld: warning: liburdfdom_model.so.4.0, needed by /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/libpinocchio_parsers.so.3.8.0, not found (try using -rpath or -rpath-link)
+/usr/bin/ld: warning: liburdfdom_world.so.4.0, needed by /root/gpufree-data/projects/stage0_dependencies/pin38/cmeel.prefix/lib/libpinocchio_parsers.so.3.8.0, not found (try using -rpath or -rpath-link)
+[100%] Built target tw_retarget
