@@ -1,0 +1,396 @@
+{
+  "repository": "weiguang52/tw_retargeting",
+  "commit": "14a9a99391fd279703379105a0b4661afea527f1",
+  "selected_blobs": [
+    {
+      "path": "IKRetargeting_V3/src/certified_guard_stream.cpp",
+      "type": "blob",
+      "sha": "2a989e7f42f8d6cf2b0506fa1ec8f45620462be8"
+    },
+    {
+      "path": "IKRetargeting_V3/src/ik_collision_constraints.cpp",
+      "type": "blob",
+      "sha": "6d028f204bf921274a2fd6a8b3f59f23441f2c18"
+    },
+    {
+      "path": "IKRetargeting_V3/src/linear_qp.cpp",
+      "type": "blob",
+      "sha": "5612a8201590540ba3de5795b2bd1de5030f7350"
+    },
+    {
+      "path": "IKRetargeting_V3/src/main.cpp",
+      "type": "blob",
+      "sha": "8535ad75bc86203490b1e76929e8d70c494c6aae"
+    },
+    {
+      "path": "IKRetargeting_V3/src/motion.cpp",
+      "type": "blob",
+      "sha": "d7d17b08271bf78ef9f86234f7374e2597e9c2b3"
+    },
+    {
+      "path": "IKRetargeting_V3/src/robot.cpp",
+      "type": "blob",
+      "sha": "307a186137e3d88482435496722c4827b093fcb7"
+    },
+    {
+      "path": "IKRetargeting_V3/src/self_collision_guard.cpp",
+      "type": "blob",
+      "sha": "20e8527d145c70ef0a7efee5457281973632f7e8"
+    },
+    {
+      "path": "IKRetargeting_V3/include/adaptive_leg_yaw.hpp",
+      "type": "blob",
+      "sha": "5e5760ae2ac815d27ac672b30713442a863ca62d"
+    },
+    {
+      "path": "IKRetargeting_V3/include/arm_branch.hpp",
+      "type": "blob",
+      "sha": "77e8d11f1c96d70dd5bfe542fa00178a8865f36a"
+    },
+    {
+      "path": "IKRetargeting_V3/include/arm_plane.hpp",
+      "type": "blob",
+      "sha": "fda611c92a52ddfd8c552e28ded4808a1454459b"
+    },
+    {
+      "path": "IKRetargeting_V3/include/certified_guard_stream.hpp",
+      "type": "blob",
+      "sha": "1ae1c032f33510a49976da433529ceeff2d17148"
+    },
+    {
+      "path": "IKRetargeting_V3/include/core.hpp",
+      "type": "blob",
+      "sha": "13f134ebd1608ecb9f4c04aa8d1dd677c3bedb09"
+    },
+    {
+      "path": "IKRetargeting_V3/include/diagnostic_stage.hpp",
+      "type": "blob",
+      "sha": "277ec20495265b8902f74bd315cd3c1f60a9f53a"
+    },
+    {
+      "path": "IKRetargeting_V3/include/diagnostic_stream.hpp",
+      "type": "blob",
+      "sha": "410e31de696d7bb06ef2f23cfc39da8304826cc5"
+    },
+    {
+      "path": "IKRetargeting_V3/include/distance_loss.hpp",
+      "type": "blob",
+      "sha": "712474b11fe6cef259f5afc4443071cd67e053c5"
+    },
+    {
+      "path": "IKRetargeting_V3/include/filter_prediction.hpp",
+      "type": "blob",
+      "sha": "a38474471a425146c66fc7dc010229b3744721eb"
+    },
+    {
+      "path": "IKRetargeting_V3/include/human_head.hpp",
+      "type": "blob",
+      "sha": "c01fd8448b3a175e47b8f30d46c86e43234fc32a"
+    },
+    {
+      "path": "IKRetargeting_V3/include/ik_collision_constraints.hpp",
+      "type": "blob",
+      "sha": "3bd5ffbf6b2230f109ce50f1d6eabd0ca2b61e82"
+    },
+    {
+      "path": "IKRetargeting_V3/include/ik_collision_fallback.hpp",
+      "type": "blob",
+      "sha": "659df075a81e777c646e734ddffa74e954d461dd"
+    },
+    {
+      "path": "IKRetargeting_V3/include/leg_yaw_constraints.hpp",
+      "type": "blob",
+      "sha": "cfb7ae7864600189af5fecd8c84cd4e201e545e9"
+    },
+    {
+      "path": "IKRetargeting_V3/include/leg_yaw_interpolation.hpp",
+      "type": "blob",
+      "sha": "bf548abc9acf54a5d3469ac8b3ecc550c2101fed"
+    },
+    {
+      "path": "IKRetargeting_V3/include/linear_qp.hpp",
+      "type": "blob",
+      "sha": "01273780b6ce3c98cd083230af4eadc736f2af5d"
+    },
+    {
+      "path": "IKRetargeting_V3/include/npy.hpp",
+      "type": "blob",
+      "sha": "99d5f81a14c725a18f6b88154ef6e29105212a9a"
+    },
+    {
+      "path": "IKRetargeting_V3/include/npy_frame_reader.hpp",
+      "type": "blob",
+      "sha": "5d3ecf4258380a36958b179db958859dfcc5783d"
+    },
+    {
+      "path": "IKRetargeting_V3/include/position_clearance.hpp",
+      "type": "blob",
+      "sha": "2bda503ae15793ddb0f6b20d665cac378b80e831"
+    },
+    {
+      "path": "IKRetargeting_V3/include/preview_streaming_action.hpp",
+      "type": "blob",
+      "sha": "815dd4782a0e7fb30b8a18e7168455e99901a133"
+    },
+    {
+      "path": "IKRetargeting_V3/include/self_collision_guard.hpp",
+      "type": "blob",
+      "sha": "2c8c6381bedd0be15cfac60c198a102bf96c7cf8"
+    },
+    {
+      "path": "IKRetargeting_V3/include/shoulder_continuity.hpp",
+      "type": "blob",
+      "sha": "61e755c65c86f4e76f57a24288da963e8c9b4275"
+    },
+    {
+      "path": "IKRetargeting_V3/include/shoulder_pitch_return.hpp",
+      "type": "blob",
+      "sha": "baf49b35366bc5d61bb9e550f8e87390a7c6d258"
+    },
+    {
+      "path": "IKRetargeting_V3/include/shoulder_sector.hpp",
+      "type": "blob",
+      "sha": "c93b46d55a685d08d7e92113d68b6e84ecfbde90"
+    },
+    {
+      "path": "IKRetargeting_V3/include/smooth_reference.hpp",
+      "type": "blob",
+      "sha": "930ea87ff73dbef15d9aeeb77430963a09d5c74d"
+    },
+    {
+      "path": "IKRetargeting_V3/include/streaming_action.hpp",
+      "type": "blob",
+      "sha": "53b314b0bb5bc991fed009653dc128503e21b1c9"
+    },
+    {
+      "path": "IKRetargeting_V3/include/streaming_preprocess.hpp",
+      "type": "blob",
+      "sha": "80fef7c0941b69e4a88d768cde8e5d024e066f69"
+    },
+    {
+      "path": "IKRetargeting_V3/include/streaming_types.hpp",
+      "type": "blob",
+      "sha": "e80ba58abbd97487b512d537dbc40a42af5a8f16"
+    },
+    {
+      "path": "IKRetargeting_V3/include/task_residual.hpp",
+      "type": "blob",
+      "sha": "de0c5961089649cc7c073f78a503c0e99075f81a"
+    },
+    {
+      "path": "IKRetargeting_V3/include/wall_input_streaming_action.hpp",
+      "type": "blob",
+      "sha": "0da50a2d9335bcc3f6c9870bc5f9cf6e930b52e4"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_adaptive_collision_qp.cpp",
+      "type": "blob",
+      "sha": "f33ed15cce33f18b3752f4042c2df42628f8b4ff"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_arm_branch.cpp",
+      "type": "blob",
+      "sha": "2d48dbcf920785a142c947b5bc1dad4da98a4fef"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_arm_plane.cpp",
+      "type": "blob",
+      "sha": "25833269e858eb2c18f0613ec79453ceeeef2dec"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_certified_guard_stream.cpp",
+      "type": "blob",
+      "sha": "85c1822c60205f2bfb851f26a50930e039a401e4"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_collision_linearization.cpp",
+      "type": "blob",
+      "sha": "ce04308fc63077b478f0623b8a897757535c61ac"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_collision_mode_state.cpp",
+      "type": "blob",
+      "sha": "5dd2af1af3baf7509cdeae0ecaec64de3e232592"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_collision_switch_cli.py",
+      "type": "blob",
+      "sha": "7adff4e34df8228b8ef08b5f356134acc302034a"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_core.cpp",
+      "type": "blob",
+      "sha": "70e0d7fb4d186b2a4d77dc26033d51187ba49f23"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_diagnostic_cli_boundary.py",
+      "type": "blob",
+      "sha": "5778d609b1f71f76f3b592aaeec275eb6dd37c34"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_diagnostic_policy.cpp",
+      "type": "blob",
+      "sha": "e6257526903e96131d8639a6bc054feb0e11edd5"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_filter_prediction.cpp",
+      "type": "blob",
+      "sha": "0daeb6fc770849d2542eee7a5debbb03013c56de"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_follow_root.cpp",
+      "type": "blob",
+      "sha": "964b3ed5d8b1c145c565003f810efa70fda5aad2"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_guard_default.py",
+      "type": "blob",
+      "sha": "d8f51283082c746f14a3a20b3dd6954acaab7a73"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_guard_switch_integration.py",
+      "type": "blob",
+      "sha": "4e53b5b2d04a76ee25f38bace86844c1438c01df"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_human_head.cpp",
+      "type": "blob",
+      "sha": "aca1b2ce9c6e7adb1ea09bc17c0f16cf151d88ed"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_ik_collision_fallback.cpp",
+      "type": "blob",
+      "sha": "5a05a97dbe7d9a8d80f3987b8167bcc7ccb28ddd"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_ik_iterations_interfaces.py",
+      "type": "blob",
+      "sha": "879ed683d5cfc45aecfd33ae7ce67d8ce87a574c"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_leg_yaw_recovery.cpp",
+      "type": "blob",
+      "sha": "862dcf7001dd7fdd49a053c9c307e02c3bf48bf3"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_leg_yaw_reference.cpp",
+      "type": "blob",
+      "sha": "88dc49cfbc6ff772211d4944f01b7c762f360b6a"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_linear_qp.cpp",
+      "type": "blob",
+      "sha": "f763aded34eadb03c409207bebb2f5edf7754948"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_npy_frame_reader.cpp",
+      "type": "blob",
+      "sha": "b52efd7570d3bad2ee911ce33c9b32fed9190687"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_position_clearance.cpp",
+      "type": "blob",
+      "sha": "11b1ea31617e8508ef20d3eda3f6d43624b0dc88"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_preview_streaming.cpp",
+      "type": "blob",
+      "sha": "24b16c70e218da69a5934eb28ad33c0e22c1408b"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_self_collision_guard.cpp",
+      "type": "blob",
+      "sha": "639e3f30b2044b866554d77f298dee08b55be214"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_shoulder_continuity.cpp",
+      "type": "blob",
+      "sha": "5da7b1125d6f0c6a6c934f44504fd6b366c49025"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_shoulder_frame_alignment.cpp",
+      "type": "blob",
+      "sha": "7233d1f7105a20609faf61818ae5ab90efc19288"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_shoulder_pitch_return.cpp",
+      "type": "blob",
+      "sha": "806fca92e0f9e4bb229b7f1ef1d2fc6c76543e1f"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_shoulder_sector.cpp",
+      "type": "blob",
+      "sha": "400f12ede30d109e78604582fa896f844e7f2a02"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_simulated_executor.py",
+      "type": "blob",
+      "sha": "a2eeb02b059d8d48dcf9acd0669bf1e006fd583b"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_streaming_action.cpp",
+      "type": "blob",
+      "sha": "531cd625a85b126750f9175f73b0587758e4f37a"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_streaming_ik_iterations.cpp",
+      "type": "blob",
+      "sha": "1b167a60795056c2de4210619016165030736697"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_streaming_preprocess.cpp",
+      "type": "blob",
+      "sha": "45039e594bae44eebad72a1ba76b7f7a984b07c4"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_streaming_source.cpp",
+      "type": "blob",
+      "sha": "97d8f4ddc6a8088d1246482f8672814f28c97e82"
+    },
+    {
+      "path": "IKRetargeting_V3/tests/test_task_residual.cpp",
+      "type": "blob",
+      "sha": "5accb192420da769d1ce76231be9f0e1e9cbc647"
+    },
+    {
+      "path": "IKRetargeting_V3/configs/README.md",
+      "type": "blob",
+      "sha": "d3f9f322e15dcdf00dbfc3bc096be59b1f09513e"
+    },
+    {
+      "path": "IKRetargeting_V3/configs/assembly_261110_ik.json",
+      "type": "blob",
+      "sha": "f52f5be0a023e91f1b9454b6878b6ee85bf63199"
+    },
+    {
+      "path": "IKRetargeting_V3/configs/control_joint_order.json",
+      "type": "blob",
+      "sha": "b36f2beca14a5619eeeec08802e00cb2527da28c"
+    },
+    {
+      "path": "IKRetargeting_V3/configs/ik_iterations_5_runtime.json",
+      "type": "blob",
+      "sha": "97e89ee57f95acb1dbf3ec71278b04d889c096e0"
+    },
+    {
+      "path": "IKRetargeting_V3/configs/runtime_default.json",
+      "type": "blob",
+      "sha": "fae58d7693b8cefc05aad1786068b30f5abe5011"
+    },
+    {
+      "path": "IKRetargeting_V3/configs/selected_head_axis.json",
+      "type": "blob",
+      "sha": "29f0ba7631674e3b68962b3cfaa43332aa1ae6fa"
+    },
+    {
+      "path": "IKRetargeting_V3/configs/self_collision_guard_quality.json",
+      "type": "blob",
+      "sha": "3a1fae02ceb81162d957b09505832d18854bfa62"
+    },
+    {
+      "path": "IKRetargeting_V3/assets/Assembly_261110_ik/urdf/Assembly_261110_ik.urdf",
+      "type": "blob",
+      "sha": "d9b5846bba4c6aedb4ae60ebe8d99b6f4c13b8eb"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-05T22:51:27.665447+08:00",
+  "processes": [
+    {
+      "pid": 159975,
+      "wchan": "drm_open",
+      "process": "/root/gpufree-data/conda_envs/env_supermimic/bin/python scripts/render_000071_test_videos.py ",
+      "status": "State:\tD (disk sleep)"
+    },
+    {
+      "pid": 238398,
+      "wchan": "drm_open",
+      "process": "/root/gpufree-data/isaacsim/kit/python/bin/python3 /root/gpufree-data/projects/IsaacLab/scripts/tools/convert_urdf.py /root/gpufree-data/projects/HUMANOID_TW/assets/assembly_261110/assembly_261110_30dof_s74x33.urdf /root/gpufree-data/projects/HUMANOID_TW/assets/assembly_261110/usd/robot.usd --joint-target-type none --headless ",
+      "status": "State:\tD (disk sleep)"
+    }
+  ],
+  "new_converter_termination_requested": true,
+  "old_process_untouched": true,
+  "driver_reset_or_server_restart_performed": false,
+  "isaac_gate_passed": false,
+  "ppo_steps": 0,
+  "status": "awaiting_platform_driver_recovery"
+}

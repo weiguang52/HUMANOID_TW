@@ -1,0 +1,369 @@
+{
+  "stage": "0",
+  "ppo_training_steps": 0,
+  "physics_steps": 0,
+  "asset_writes": 0,
+  "source_urdf": "/root/gpufree-data/projects/Traditional_Balance_Control/assets/robot/Assembly_261110_ankle_roll.urdf",
+  "source_sha256": "3674c4e538a9458cc71a79eb8263e213eac6966f085a6b16a79afefa663b40e1",
+  "upstream_ik_urdf": "/root/gpufree-data/projects/tw_retargeting_stage0_14a9a993/IKRetargeting_V3/assets/Assembly_261110_ik/urdf/Assembly_261110_ik.urdf",
+  "upstream_ik_sha256": "386d77a256b0f9d6e62256e98c2ea2671decd067db903dd35914d2f0962daea5",
+  "upstream_commit": "14a9a99391fd279703379105a0b4661afea527f1",
+  "reflection_plane": "native URDF x=0; +y forward, -x left; corresponds to standard sagittal plane",
+  "original_three_repo_claim_scope": "TBC vs upstream URDF zero-pose link frames only; not a completed three-engine or random-angle audit",
+  "source_zero_fk": [
+    {
+      "link": "base_link",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "waist",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "waist_gearbox",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "chest",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_shoulder_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_upper_arm",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_elbow_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_force_arm",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_hand",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_shoulder_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_upper_arm",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_elbow_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_force_arm",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_hand",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "neck",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "neck_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "head",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_hip_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_thigh",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_knee_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_calf",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_ankle",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_foot",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "right_foot_terminal",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_hip_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_thigh",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_knee_linkage",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_calf",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_ankle",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_foot",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    },
+    {
+      "link": "left_foot_terminal",
+      "position_error_m": 0.0,
+      "orientation_error_rad": 0.0
+    }
+  ],
+  "link_pairs": [
+    {
+      "left": "left_shoulder_linkage",
+      "right": "right_shoulder_linkage",
+      "left_mass_kg": 0.00417916683844568,
+      "right_mass_kg": 0.00417916683844568,
+      "mass_difference_kg": 0.0,
+      "zero_frame_reflection_error_m": 0.00012486589027615316,
+      "zero_frame_delta_m": [
+        -0.00012486321643212506,
+        8.171515652631231e-07,
+        1.3132966936169055e-12
+      ],
+      "world_com_reflection_error_m": 0.00012486589027659484,
+      "world_inertia_reflection_max_abs": 1.8907533658815017e-13,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 6.243294513807658e-05
+    },
+    {
+      "left": "left_upper_arm",
+      "right": "right_upper_arm",
+      "left_mass_kg": 0.0115980541243897,
+      "right_mass_kg": 0.0121841472646833,
+      "mass_difference_kg": 0.0005860931402936007,
+      "zero_frame_reflection_error_m": 0.00012486589027588195,
+      "zero_frame_delta_m": [
+        -0.00012486321643210424,
+        8.171515270003274e-07,
+        1.3132966936169055e-12
+      ],
+      "world_com_reflection_error_m": 0.001236088515210834,
+      "world_inertia_reflection_max_abs": 9.445370017973942e-09,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 6.243294513794098e-05
+    },
+    {
+      "left": "left_elbow_linkage",
+      "right": "right_elbow_linkage",
+      "left_mass_kg": 0.00223569039769631,
+      "right_mass_kg": 0.00223569039426593,
+      "mass_difference_kg": -3.4303801119128785e-12,
+      "zero_frame_reflection_error_m": 0.00012486589020956794,
+      "zero_frame_delta_m": [
+        -0.00012486321636578923,
+        8.171515269404794e-07,
+        1.3124015763033015e-12
+      ],
+      "world_com_reflection_error_m": 0.00020029910607054642,
+      "world_inertia_reflection_max_abs": 2.9522757135141823e-09,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 6.243294510478397e-05
+    },
+    {
+      "left": "left_force_arm",
+      "right": "right_force_arm",
+      "left_mass_kg": 0.00687893948978752,
+      "right_mass_kg": 0.0068734901734945,
+      "mass_difference_kg": -5.4493162930198055e-06,
+      "zero_frame_reflection_error_m": 0.00012498128565027245,
+      "zero_frame_delta_m": [
+        -0.00012497860678340605,
+        8.171516050070474e-07,
+        4.327271890466888e-08
+      ],
+      "world_com_reflection_error_m": 0.00013558327346324304,
+      "world_inertia_reflection_max_abs": 1.05065129888977e-09,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 6.249064282513623e-05
+    },
+    {
+      "left": "left_hand",
+      "right": "right_hand",
+      "left_mass_kg": 0.0276307618469303,
+      "right_mass_kg": 0.0607019312078787,
+      "mass_difference_kg": 0.0330711693609484,
+      "zero_frame_reflection_error_m": 0.00012517549421169915,
+      "zero_frame_delta_m": [
+        -0.0001251734253452097,
+        7.196501929992039e-07,
+        6.487685166867152e-09
+      ],
+      "world_com_reflection_error_m": 0.001476243507663465,
+      "world_inertia_reflection_max_abs": 1.3449158837271196e-05,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 6.258774710584957e-05
+    },
+    {
+      "left": "left_hip_linkage",
+      "right": "right_hip_linkage",
+      "left_mass_kg": 0.00417916683844574,
+      "right_mass_kg": 0.00417916683844574,
+      "mass_difference_kg": 0.0,
+      "zero_frame_reflection_error_m": 9.8879238130678e-17,
+      "zero_frame_delta_m": [
+        9.8879238130678e-17,
+        0.0,
+        0.0
+      ],
+      "world_com_reflection_error_m": 3.1825653917846845e-10,
+      "world_inertia_reflection_max_abs": 1.890719323185851e-13,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 4.9439619065339e-17
+    },
+    {
+      "left": "left_thigh",
+      "right": "right_thigh",
+      "left_mass_kg": 0.0400220826980142,
+      "right_mass_kg": 0.0391232644054113,
+      "mass_difference_kg": -0.0008988182926029029,
+      "zero_frame_reflection_error_m": 3.826899054098757e-14,
+      "zero_frame_delta_m": [
+        9.71445146547012e-17,
+        3.826886724178635e-14,
+        0.0
+      ],
+      "world_com_reflection_error_m": 0.00030502965311077283,
+      "world_inertia_reflection_max_abs": 4.827699198427932e-07,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 1.9134495270493786e-14
+    },
+    {
+      "left": "left_knee_linkage",
+      "right": "right_knee_linkage",
+      "left_mass_kg": 0.0034740337713004,
+      "right_mass_kg": 0.00633217069563641,
+      "mass_difference_kg": 0.0028581369243360103,
+      "zero_frame_reflection_error_m": 8.171515688201744e-07,
+      "zero_frame_delta_m": [
+        8.171515688201736e-07,
+        3.8061567786407124e-14,
+        1.942890293094024e-16
+      ],
+      "world_com_reflection_error_m": 0.001861370387500719,
+      "world_inertia_reflection_max_abs": 1.732493769664182e-07,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 4.085757844100872e-07
+    },
+    {
+      "left": "left_calf",
+      "right": "right_calf",
+      "left_mass_kg": 0.0115887922725094,
+      "right_mass_kg": 0.0114626202529018,
+      "mass_difference_kg": -0.00012617201960759931,
+      "zero_frame_reflection_error_m": 8.171515688305828e-07,
+      "zero_frame_delta_m": [
+        8.171515688305819e-07,
+        3.7984101541183035e-14,
+        2.7755575615628914e-16
+      ],
+      "world_com_reflection_error_m": 0.0006294579836772443,
+      "world_inertia_reflection_max_abs": 1.0976807627389596e-08,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 4.085757844152914e-07
+    },
+    {
+      "left": "left_ankle",
+      "right": "right_ankle",
+      "left_mass_kg": 0.0129292464546932,
+      "right_mass_kg": 0.013084157694341,
+      "mass_difference_kg": 0.0001549112396478005,
+      "zero_frame_reflection_error_m": 0.00010000333679277772,
+      "zero_frame_delta_m": [
+        8.171515693267128e-07,
+        3.8067530898355795e-14,
+        -9.999999816501237e-05
+      ],
+      "world_com_reflection_error_m": 0.0002643371518884672,
+      "world_inertia_reflection_max_abs": 2.816541297777024e-09,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 5.000166839638886e-05
+    },
+    {
+      "left": "left_foot",
+      "right": "right_foot",
+      "left_mass_kg": 0.00593700353201133,
+      "right_mass_kg": 0.0059847290143007,
+      "mass_difference_kg": 4.77254822893701e-05,
+      "zero_frame_reflection_error_m": 8.171515448463953e-07,
+      "zero_frame_delta_m": [
+        8.171515376194372e-07,
+        1.0866316115139274e-10,
+        1.8323120798413584e-12
+      ],
+      "world_com_reflection_error_m": 6.968791066555502e-05,
+      "world_inertia_reflection_max_abs": 4.241336736718016e-09,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 4.0857577242319766e-07
+    },
+    {
+      "left": "left_foot_terminal",
+      "right": "right_foot_terminal",
+      "left_mass_kg": 0.0120772888303633,
+      "right_mass_kg": 0.0121073130562079,
+      "mass_difference_kg": 3.002422584459999e-05,
+      "zero_frame_reflection_error_m": 8.309654631182444e-07,
+      "zero_frame_delta_m": [
+        8.172239102550993e-07,
+        -1.4784283582655947e-07,
+        2.812787402994843e-08
+      ],
+      "world_com_reflection_error_m": 4.026483390132922e-05,
+      "world_inertia_reflection_max_abs": 3.6404428736004666e-10,
+      "best_possible_max_original_frame_error_under_exact_symmetry_m": 4.154827315591222e-07
+    }
+  ],
+  "maximum_source_fk_position_m": 0.0,
+  "maximum_source_fk_orientation_rad": 0.0,
+  "geometric_conflict_with_unmodified_source_fk": true,
+  "proof": "For exact reflected pair B=S*A, triangle inequality implies original-pair discrepancy <= error_left + error_right. A discrepancy >2e-5m precludes keeping both source-frame errors <1e-5m, even with optimally split edits. A 1e-6m allowed mirror tolerance changes the bound to2.1e-5m.",
+  "status": "prerequisite_review_required"
+}

@@ -1,0 +1,89 @@
+# Issue22 Stage0 — in progress, not accepted
+
+[Issue22](https://github.com/weiguang52/HUMANOID_TW/issues/22).
+Branch: `tw/assembly-261110-rl`, base57be6bad. **0 PPO steps**.
+Old default configuration and assets are untouched.
+
+## Goal, plan and acceptance
+
+Build opt-in Assembly_261110 30DoF S74x33 URDF/USD; pin cpp14a9a993 direct mapping;
+audit31 body frames across Pinocchio/MuJoCo/Isaac (100 random samples and
+000113/000672/000433/000071, position<1e-5m, rotation<1e-4rad), zero clipping,
+sole eight-corner clearance, mass/inertia/limits, real servo step/standing and
+fixed-base no-contact one-step reflection. Commit evidence here and await review.
+No PPO or Stage1.
+
+## Clarification
+
+User explicitly chose **preserve original geometry; symmetrize mass and inertia**.
+Original IK/TBC zero-pose FK is identical, but their shared geometry has ~0.125mm
+shoulder/hand and0.100mm ankle reflection residual. Exact geometric symmetry
+cannot also keep both original frames within0.01mm.
+Every joint origin/axis/type/parent/child and visual mesh is retained.
+The new sole box is the specified explicit collision change.
+Mass, COM and inertia are mirrored in a common native zero-pose world frame
+(x=0 sagittal plane; native+y forward/-x left). This is not a claim of exact
+geometric or complete dynamic reflection equivariance.
+
+## Verified
+
+- Derived URDF: original0.93900392kg ->0.9032866773kg; all31 inertial before/after
+  values retained; zero-pose inertial mirror residual<=2.78e-17.
+- Actual pinned C++28-joint limits parsed, including float32 semantics;
+  ankle rolls±0.79rad. New direct contract uses same names/sign and zero offsets.
+- S74x33 box copies actual TBC sole:74x33x3mm, +7.5mm forward from original sole;
+  terminal foot body names and local rotations retained.
+- True independent Pinocchio2.7 vs actual original TBC MuJoCo S74x33:
+  100 random28-axis samples, seed22, all31 links.
+  Position max1.1361e-7m; rotation max7.3255e-9rad.
+  Original30-axis and derived inertial URDF give the same FK.
+  Ankle roll is zero here because original IK fixes those two joints.
+  This is a CPU two-engine gate, not full30-axis/three-engine acceptance.
+-4 unit tests pass against actual TBC ServoBank and deque delay semantics:
+  4096x6 random torque/saturation comparisons, exact10/5ms delay boundaries,
+  partial reset and invalid nonintegral-delay rejection.
+  Passive armature/friction are declared, not yet physically validated.
+-78 pinned upstream C++/header/test/config/URDF files fetched remotely with blob hashes.
+
+## Blocker and unverified work
+
+Headless Isaac USD conversion entered uninterruptible kernel **D/drm_open**
+before simulator initialization. Existing unrelated renderer159975 has the same
+state for>10hours; GPU memory is mostly free. New converter238398 is recorded
+and termination requested; old renderer untouched. No GPU reset or server restart.
+This is evidence of a graphics driver-open block, not invalid URDF or memory shortage.
+Platform/host restart or administrator driver recovery is needed.
+
+USD, Isaac FK, per-motion retarget/50Hz export, full30-axis ankle validation,
+open-loop step/static support force and one-step mirror dynamics **remain unverified**.
+Native collision-guard build dependencies must also be restored and pinned.
+Do not substitute old coordinate policies, relax acceptance, disable collision
+constraints or launch PPO.
+
+## Resume
+
+1. Recover host graphics driver; check recorded converter exited before one retry.
+2. Build collision dependencies and pinned cpp with quality profile/QP-only16mm,
+   neck±30deg and90Hz same-direction leg yaw.
+3. Complete direct28->30 reference pipeline and four motion clips without clipping.
+4. Build/audit USD, opt-in Isaac servo/config and independent three-engine FK.
+5. Run paired real-servo step/standing/contact and suspended mirror diagnostics.
+   Observation5ms delay belongs to controller sensing; motor internal encoder
+   feedback remains instantaneous as in TBC.
+6. Report all residual geometry asymmetry and actual physics errors, publish,
+   wait for Gate0 review. Any motion video delivery includes colored front/side,
+   legend and original HumanML3D source skeleton at source fps.
+
+## Evidence and reproduction
+
+- scripts/assembly_261110/audit_source_preflight.py and source_preflight.json
+- build_asset.py, assets/assembly_261110/contract.json and asset_audit.json
+- pinocchio_fk.py, audit_cpu_fk.py, cpu_fk_audit.json and random100_pinocchio.npz
+- servo_core.py, test_servo_core.py and servo_core_tests.log
+- python_isaac.sh, pinocchio_fk.log, usd_conversion.log, runtime_blocker.json
+- clarification.json
+
+The launcher reuses existing Isaac bundledNumPy1.26/Pinocchio2.7/Torch2.7 and CUDA
+libraries without installing into the system disk or mutating the old environment.
+It cannot fix kernel driver state. Everything remains on the remote data disk;
+no mounted files copied locally.
