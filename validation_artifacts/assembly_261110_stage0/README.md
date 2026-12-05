@@ -87,3 +87,12 @@ The launcher reuses existing Isaac bundledNumPy1.26/Pinocchio2.7/Torch2.7 and CU
 libraries without installing into the system disk or mutating the old environment.
 It cannot fix kernel driver state. Everything remains on the remote data disk;
 no mounted files copied locally.
+
+## 2026-12-05 continuation: direct mapping gate
+
+Implemented an explicit name-ordered28-to30 mapping with ankle zeros, no sign or
+zero-offset changes, and strict rejection of nonfinite data, wrong/duplicate names
+and out-of-limit values. No clipping is performed. Combined servo/mapping tests:
+9 passed (contract_tests.log). This is an interface gate, not actual retargeting,
+resampling, motion quality or Isaac FK evidence. Driver process238398 remains
+D/drm_open. All remaining Stage0 requirements above still apply.
