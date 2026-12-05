@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-06T00:00:40.043963",
+  "processes": [
+    {
+      "pid": 159975,
+      "wchan": "drm_open",
+      "syscall": "257 0xffffff9c 0x7fff93e855f0 0x80002 0x0 0x0 0x7fff93e85460 0x7fff93e85550 0x7f122afe9704",
+      "stack": {
+        "error": "[Errno 13] Permission denied"
+      },
+      "opening_device": "/dev/dri/renderD131"
+    },
+    {
+      "pid": 238398,
+      "wchan": "drm_open",
+      "syscall": "257 0xffffff9c 0x7ffdbcd75350 0x80002 0x0 0x0 0x7ffdbcd751c0 0x7ffdbcd752b0 0x7fea7aa04704",
+      "stack": {
+        "error": "[Errno 13] Permission denied"
+      },
+      "opening_device": "/dev/dri/renderD131"
+    }
+  ],
+  "driver": "580.126.09, 426 MiB, 0 %",
+  "dmesg_access": "Operation not permitted",
+  "conclusion": "Kernel DRM open wait confirmed; root cause not proven. GPU/driver/device mapping/host lock require administrator investigation. A restart is a possible recovery, not a proven necessary fix.",
+  "no_driver_reset_or_server_restart": true
+}

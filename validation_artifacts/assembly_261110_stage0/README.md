@@ -52,7 +52,7 @@ before simulator initialization. Existing unrelated renderer159975 has the same
 state for>10hours; GPU memory is mostly free. New converter238398 is recorded
 and termination requested; old renderer untouched. No GPU reset or server restart.
 This is evidence of a graphics driver-open block, not invalid URDF or memory shortage.
-Platform/host restart or administrator driver recovery is needed.
+Administrator investigation of the host/device state is needed. Restart is a possible recovery, not a proven necessary fix.
 
 USD, Isaac FK, per-motion retarget/50Hz export, full30-axis ankle validation,
 open-loop step/static support force and one-step mirror dynamics **remain unverified**.
@@ -114,3 +114,10 @@ that download route; resources and collision tests remain incomplete. Existing
 verified files remain remote. Isaac still blocked by kernel drm_open.
 
 See native_build_receipt.json and actual logs. No full Gate0 acceptance, no PPO.
+
+## DRM diagnosis clarification
+
+Both blocked openat syscalls target /dev/dri/renderD131. Device nodes exist and
+have read/write permissions; CUDA query works. Kernel logs/stack are inaccessible
+inside this container. This proves a device-open stall, not driver corruption.
+No restart has been performed or proven necessary. See drm_readonly_diagnostic.json.
