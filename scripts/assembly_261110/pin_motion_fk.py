@@ -4,7 +4,7 @@ import sys,json,hashlib
 import numpy as np,pinocchio as pin
 ROOT=Path(__file__).resolve().parents[2];P=ROOT/'validation_artifacts/assembly_261110_stage0'
 sys.path.insert(0,str(ROOT/'scripts/practice9'))
-from leg_yaw_interpolation import interpolate
+from native_resampling import resample
 from motion_contract import map_native
 contract=json.loads((ROOT/'assets/assembly_261110/contract.json').read_text())
 names=contract['joint_names'];links=[x['link'] for x in json.loads((P/'asset_audit.json').read_text())['links']]
@@ -17,7 +17,7 @@ for source in json.loads((P/'representative_source_manifest.json').read_text())[
  # This is the pinned emitted stream timeline, including its causal startup.
  # No speedup, source retiming, joint clipping, or old coordinate offsets.
  ts=np.arange(len(raw))/90.;tt=np.arange(int(np.floor(ts[-1]*50+1e-8))+1)/50.
- q28=interpolate(raw,ts,tt,[(2,4),(8,10)])
+ q28=resample(raw,ts,tt)
  q=map_native(q28,names[:28])
  out={'joint_pos':q,'joint_names':np.array(names),'link_names':np.array(links),'time':tt,'fps':50.,'joint_vel':np.gradient(q,.02,axis=0)}
  for label,path_model in models:

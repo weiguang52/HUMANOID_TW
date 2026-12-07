@@ -1,0 +1,33 @@
+{
+  "clip": "000433",
+  "frames": 103,
+  "fps": 50,
+  "clipped_fraction": 0.0,
+  "root_mode": "fixed native solver base, single constant initial sole grounding translation; no human world-root reconstruction",
+  "root_height_m": 0.3017688506618685,
+  "initial_min_sole_height_m": 1.040492128900894e-06,
+  "all_frame_min_sole_height_m": -0.013914718456848447,
+  "checks": [
+    {
+      "pair": "isaac_vs_pin_original_28",
+      "max_position_m": 3.091329019940499e-07,
+      "max_rotation_rad": 3.367678479435931e-06,
+      "passed": true
+    },
+    {
+      "pair": "isaac_vs_pin_original_30",
+      "max_position_m": 3.091329019940499e-07,
+      "max_rotation_rad": 3.367678479435931e-06,
+      "passed": true
+    },
+    {
+      "pair": "isaac_vs_pin_derived_30",
+      "max_position_m": 3.091329019940499e-07,
+      "max_rotation_rad": 3.367678479435931e-06,
+      "passed": true
+    }
+  ],
+  "physics_steps": 0,
+  "ppo_steps": 0,
+  "passed": true
+}

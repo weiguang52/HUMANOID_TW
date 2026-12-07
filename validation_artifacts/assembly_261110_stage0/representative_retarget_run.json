@@ -1,0 +1,105 @@
+{
+  "clips": [
+    {
+      "clip": "000113",
+      "command": [
+        "/root/gpufree-data/conda_envs/env_supermimic/bin/python",
+        "/root/gpufree-data/projects/tw_retargeting_stage0_14a9a993/IKRetargeting_V3/tools/run_selected.py",
+        "--input",
+        "/root/gpufree-data/datasets/practice9/humanml3d_rebuild/staging-v1/HumanML3D/new_joints/000113.npy",
+        "--out",
+        "/root/gpufree-data/projects/HUMANOID_TW/validation_artifacts/assembly_261110_stage0/retarget_native90/000113",
+        "--binary",
+        "/root/gpufree-data/projects/stage0_dependencies/build_native38/tw_retarget",
+        "--guard",
+        "off",
+        "--trace"
+      ],
+      "exit": 0,
+      "native_commit": "14a9a99391fd279703379105a0b4661afea527f1",
+      "binary_sha256": "793fd3e251a5535f27ef26d75ee742aba7103adba23d15f0ea68bf6363ae7770",
+      "frozen_profile_sha256": "193329827c1c23440c08647c6584193fee70f13f4d402ddaf297aab66b026a28",
+      "collision_avoidance": true,
+      "guard_enabled": false,
+      "physics_steps": 0,
+      "ppo_steps": 0,
+      "output_sha256": "1dc2dbebc251e628d5b5bf25ebcc7e69256117c2631d833ca93daf359b27da07"
+    },
+    {
+      "clip": "000672",
+      "command": [
+        "/root/gpufree-data/conda_envs/env_supermimic/bin/python",
+        "/root/gpufree-data/projects/tw_retargeting_stage0_14a9a993/IKRetargeting_V3/tools/run_selected.py",
+        "--input",
+        "/root/gpufree-data/datasets/practice9/humanml3d_rebuild/staging-v1/HumanML3D/new_joints/000672.npy",
+        "--out",
+        "/root/gpufree-data/projects/HUMANOID_TW/validation_artifacts/assembly_261110_stage0/retarget_native90/000672",
+        "--binary",
+        "/root/gpufree-data/projects/stage0_dependencies/build_native38/tw_retarget",
+        "--guard",
+        "off",
+        "--trace"
+      ],
+      "exit": 0,
+      "native_commit": "14a9a99391fd279703379105a0b4661afea527f1",
+      "binary_sha256": "793fd3e251a5535f27ef26d75ee742aba7103adba23d15f0ea68bf6363ae7770",
+      "frozen_profile_sha256": "193329827c1c23440c08647c6584193fee70f13f4d402ddaf297aab66b026a28",
+      "collision_avoidance": true,
+      "guard_enabled": false,
+      "physics_steps": 0,
+      "ppo_steps": 0,
+      "output_sha256": "a6080a21d3632f4ff0b7b8f4978ac53b1a1bcdad36c4f7dc81a495f38bb4277f"
+    },
+    {
+      "clip": "000433",
+      "command": [
+        "/root/gpufree-data/conda_envs/env_supermimic/bin/python",
+        "/root/gpufree-data/projects/tw_retargeting_stage0_14a9a993/IKRetargeting_V3/tools/run_selected.py",
+        "--input",
+        "/root/gpufree-data/datasets/practice9/humanml3d_rebuild/staging-v1/HumanML3D/new_joints/000433.npy",
+        "--out",
+        "/root/gpufree-data/projects/HUMANOID_TW/validation_artifacts/assembly_261110_stage0/retarget_native90/000433",
+        "--binary",
+        "/root/gpufree-data/projects/stage0_dependencies/build_native38/tw_retarget",
+        "--guard",
+        "off",
+        "--trace"
+      ],
+      "exit": 0,
+      "native_commit": "14a9a99391fd279703379105a0b4661afea527f1",
+      "binary_sha256": "793fd3e251a5535f27ef26d75ee742aba7103adba23d15f0ea68bf6363ae7770",
+      "frozen_profile_sha256": "193329827c1c23440c08647c6584193fee70f13f4d402ddaf297aab66b026a28",
+      "collision_avoidance": true,
+      "guard_enabled": false,
+      "physics_steps": 0,
+      "ppo_steps": 0,
+      "output_sha256": "c7e42b95c8a6c83dd89b33fb77c7f5673b908b5e78d01b14f40ccde4761b31f0"
+    },
+    {
+      "clip": "000071",
+      "command": [
+        "/root/gpufree-data/conda_envs/env_supermimic/bin/python",
+        "/root/gpufree-data/projects/tw_retargeting_stage0_14a9a993/IKRetargeting_V3/tools/run_selected.py",
+        "--input",
+        "/root/gpufree-data/datasets/practice9/humanml3d_rebuild/staging-v1/HumanML3D/new_joints/000071.npy",
+        "--out",
+        "/root/gpufree-data/projects/HUMANOID_TW/validation_artifacts/assembly_261110_stage0/retarget_native90/000071",
+        "--binary",
+        "/root/gpufree-data/projects/stage0_dependencies/build_native38/tw_retarget",
+        "--guard",
+        "off",
+        "--trace"
+      ],
+      "exit": 0,
+      "native_commit": "14a9a99391fd279703379105a0b4661afea527f1",
+      "binary_sha256": "793fd3e251a5535f27ef26d75ee742aba7103adba23d15f0ea68bf6363ae7770",
+      "frozen_profile_sha256": "193329827c1c23440c08647c6584193fee70f13f4d402ddaf297aab66b026a28",
+      "collision_avoidance": true,
+      "guard_enabled": false,
+      "physics_steps": 0,
+      "ppo_steps": 0,
+      "output_sha256": "f87278f118f62b2de5626ebbd19a2883d77f881ad44d53fefe6745e524447784"
+    }
+  ],
+  "ppo_steps": 0
+}

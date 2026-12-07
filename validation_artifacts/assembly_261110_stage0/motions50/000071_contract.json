@@ -1,0 +1,28 @@
+{
+  "source": {
+    "id": "000071",
+    "source_path": "/root/gpufree-data/datasets/practice9/humanml3d_rebuild/staging-v1/HumanML3D/new_joints/000071.npy",
+    "sha256": "deccf8efe54b2457c6a64ad0479e98b848bfe08570bc6814de05570e0f49f61c",
+    "shape": [
+      132,
+      22,
+      3
+    ],
+    "finite": true,
+    "source_fps": 20,
+    "duration_s": 6.55,
+    "captions": []
+  },
+  "native_file": "/root/gpufree-data/projects/HUMANOID_TW/validation_artifacts/assembly_261110_stage0/retarget_native90/000071/000071.npy",
+  "native_sha256": "f87278f118f62b2de5626ebbd19a2883d77f881ad44d53fefe6745e524447784",
+  "native_frames": 594,
+  "output_frames": 330,
+  "fps": 50,
+  "clipped_fraction": 0.0,
+  "ankle_roll_zero": true,
+  "joint_mapping": "same names, same signs, zero offsets",
+  "timeline": "90Hz emitted stream resampled to50Hz, no time scaling",
+  "root_mode": "fixed native solver base; grounding is a single initial translation, not human world-root recovery",
+  "physics_steps": 0,
+  "ppo_steps": 0
+}

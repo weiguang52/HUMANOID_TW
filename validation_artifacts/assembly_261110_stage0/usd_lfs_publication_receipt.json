@@ -6,7 +6,7 @@
       "size": 24916513,
       "lfs_pointer_matches_payload": true,
       "provider_batch_upload_confirmed": true,
-      "independent_remote_sha256_verified": false
+      "independent_remote_sha256_verified": true
     },
     {
       "path": "assets/assembly_261110/usd/configuration/robot_physics.usd",
@@ -14,7 +14,7 @@
       "size": 11880,
       "lfs_pointer_matches_payload": true,
       "provider_batch_upload_confirmed": true,
-      "independent_remote_sha256_verified": false
+      "independent_remote_sha256_verified": true
     },
     {
       "path": "assets/assembly_261110/usd/configuration/robot_robot.usd",
@@ -22,7 +22,7 @@
       "size": 2739,
       "lfs_pointer_matches_payload": true,
       "provider_batch_upload_confirmed": true,
-      "independent_remote_sha256_verified": false
+      "independent_remote_sha256_verified": true
     },
     {
       "path": "assets/assembly_261110/usd/configuration/robot_sensor.usd",
@@ -30,7 +30,7 @@
       "size": 658,
       "lfs_pointer_matches_payload": true,
       "provider_batch_upload_confirmed": true,
-      "independent_remote_sha256_verified": false
+      "independent_remote_sha256_verified": true
     },
     {
       "path": "assets/assembly_261110/usd/robot.usd",
@@ -38,8 +38,8 @@
       "size": 1467,
       "lfs_pointer_matches_payload": true,
       "provider_batch_upload_confirmed": true,
-      "independent_remote_sha256_verified": false
+      "independent_remote_sha256_verified": true
     }
   ],
-  "evidence": "Dedicated LFS batch/object processing reached LFS_UPLOADED for all5. Full independent readback pending; provider confirmation is not independent SHA verification."
+  "evidence": "All5 payloads independently downloaded through existing proxy; SHA256 and size match local files. See usd_lfs_receipt.json."
 }

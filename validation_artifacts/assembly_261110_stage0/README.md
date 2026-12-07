@@ -1,24 +1,73 @@
-# Current Stage0 status - 2026-12-08
+# Stage0 evidence and review status - 2026-12-08
 
-**Gate0 is incomplete; 0 PPO, no Stage1, original default entrypoints retained.**
+**No PPO, no Stage1, original default robot/entrypoints unchanged.**
+Geometry, resource, kinematic and interface gates below are verified. Full Gate0
+acceptance remains open for the measured cross-engine dynamics residuals;
+no numerical passing threshold has been invented.
 
-| Gate | Actual current status |
+| Gate | Current evidence |
 | --- | --- |
-| Geometry/inertial symmetry | Original geometry preserved per user clarification; paired mass/COM/inertia mirrored. Original geometry reflection residuals reported. |
-|100-pose31-body FK| Native28/ankle0 and separate full30 source-URDF scopes pass CPU/Isaac audits. |
-| Real servo dynamics | All30 pulse and16-pair mirror tests measured; boundary max0.022335rad and interior max0.003869rad reported, not exact dynamic equivalence. |
-| Nominal standing | Correct explicit initial state holds2s, Fz8.86124N matches weight. Original failed initial-state result retained; no long-term/motion claim. |
-| Native CTest |20/23 pass;3 missing-resource failures. |
-| Four representative clips | Not executed:445/447 exact collision meshes available. Head/waist transfers failed; repeated route stopped and reported to issue22. Resource gate actually rejects missing head before any clip execution. |
-| USD | Five LFS pointers match local hashes; provider upload confirmation obtained. Independent full readback SHA verification pending. Composed layers and installed SDK OmniPBR module availability checked, not shader compilation. |
+| Original geometry / inertial symmetry | User clarified to preserve original geometry.31 links audited; paired mass/COM/inertia mirror residual2.78e-17. Total mass0.903286677kg. |
+|100-pose31-body FK| Native28/ankle0 and separate full30 source-URDF scopes pass CPU/Isaac checks, including nonzero ankle rolls in the latter. |
+| Native dependencies / CTest |447 production meshes plus531 original policy/test files restored with blob hashes. Full23/23 CTest pass,79.98s. Original313-pair policy retained. |
+| Four actual clips |000113/000672/000433/000071 all native exit0,0 fallback events. Frozen QP avoidance on; separate swept guard off as selected profile requires. This is not full-motion collision certification or driver execution. |
+|50Hz motion FK|200/498/103/330 frames,1131 total x31 bodies. Pinocchio/TBC MuJoCo/Isaac pass1e-5m/1e-4rad gates. Isaac maxima3.092e-7m,3.368e-6rad. Mapping/export clipped_fraction0; ankle roll0. |
+| Initial sole height |Actual first-frame minima about0.984-1.041 micrometres above ground. Single initial grounding translation only. |
+| USD publication |Five LFS payloads independently read back with exact SHA256/size; pointers committed. USD layer/external geometry dependencies checked; installed SDK OmniPBR availability checked, not shader compilation. |
+| Actuator interface |Exact formula/saturation and10ms command/5ms sensor tests pass, actual PhysX armature/friction getters checked. |
+| Actual dynamics |All30 pulse cases and16 mirror pairs measured; static2s support Fz8.86124295N vs weight8.86124230N. Original boundary max position difference0.022335rad (1.280deg), interior0.003869rad (0.222deg). These are residuals for review, not exact equivalence. |
 
-See [remaining_resource_blocker.json](remaining_resource_blocker.json),
-[USD dependency audit](usd_dependency_audit.json) and
-[USD publication receipt](usd_lfs_publication_receipt.json).
-The following dated sections preserve the complete chronology, including
-historical failures that were subsequently fixed.
+[Current audit](stage0_current_audit.json) contains actual exported-NPZ checks,
+all4 CPU comparisons, hashes and remaining acceptance questions.
+[Four-clip Isaac audit](representative_motion_isaac_audit.json),
+[resampling parity](native_resampling_cpp_audit.json) and
+[USD independent receipt](usd_lfs_receipt.json) provide detailed evidence.
+The4 generated50Hz NPZ files are in motions50/*_isaac50.npz, with exact emitted
+native90Hz28-angle matrices in retarget_native90/<clip>/<clip>.npy.
+Original HumanML3D files remain on the data disk; source hashes are recorded.
+
+## Limits of these results
+
+The FK smoke exports keep the native solver base fixed and apply a single initial
+foot-height translation. They do not recover human global root motion, run driver
+physics, train a policy or demonstrate walking. Later-frame minimum sole heights:
+000113 -1.103mm,000672 +0.001mm,000433 -13.915mm,000071 -15.668mm.
+These are retained and reported, not hidden with per-frame floor correction.
+
+The old Python adapter incorrectly rejected tiny opposite-sign numerical yaw
+residuals using an angle-product threshold. The fixed cpp defines an angular
+minor-component tolerance1e-6rad. The new opt-in sampler follows that unchanged
+source contract without editing native angles.3631 queries (all4 clip samples
+plus500 adversarial segments) match directly compiled pinned C++ headers exactly;
+a1.001e-6rad invalid minor angle is rejected. Maximum actual numerical minor
+residual is2.470e-7rad. The initial adapter failure is retained.
+
+Cross-engine actuator math/parameters, delay and saturation agree, but complete
+physical responses are not identical. The original unilateral zero-limit pulse
+exposes MuJoCo compliant-stop vs PhysX hard-stop behaviour. The extra interior
+test diagnoses that effect without replacing the original test. Inherent solver/
+friction residuals and small preserved geometric mirror residuals remain.
+Do not interpret static support or kinematic FK as dynamic motion acceptance.
+Issue22 remains open for an explicit decision on these measured dynamics results.
+
+## Reproduce without training
+
+1. Use scripts/assembly_261110/build_native.sh with the pinned sources/dependencies.
+   Restore original Collision_Detection sampled_never_collide.json, proxy meshes,
+   fixture poses and all production collision files; never bypass the313-pair policy.
+2. Compile scripts/assembly_261110/resampling_cpp_check.cpp with pinned cpp include
+   and Eigen headers; run test_native_resampling.py in the CPU NumPy environment.
+3. Run run_representative_gates.py for fresh native output folders. Use --fk-only
+   only to reuse emitted matrices whose binary/profile/output hashes are verified.
+   The Isaac launcher is used for true Pinocchio/Isaac FK, CPU Python for MuJoCo.
+4. Run summarize_stage0.py to check actual exported arrays and explicit gates.
+   There is no PPO/training command in this Stage0 runner.
+
+The following chronological sections preserve original failures and recovery
+evidence. Their historical blockers are superseded by the snapshot above.
 
 ---
+
 
 # Issue22 Stage0 — in progress, not accepted
 

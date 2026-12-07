@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "queries": 3631,
+  "adversarial_segments": 500,
+  "actual_clips": [
+    {
+      "clip": "000113",
+      "frames50": 200,
+      "maximum_opposite_sign_minor_angle_rad": 2.4691364620544336e-07,
+      "raw_sha256": "1dc2dbebc251e628d5b5bf25ebcc7e69256117c2631d833ca93daf359b27da07"
+    },
+    {
+      "clip": "000672",
+      "frames50": 498,
+      "maximum_opposite_sign_minor_angle_rad": 5.057027114669417e-09,
+      "raw_sha256": "a6080a21d3632f4ff0b7b8f4978ac53b1a1bcdad36c4f7dc81a495f38bb4277f"
+    },
+    {
+      "clip": "000433",
+      "frames50": 103,
+      "maximum_opposite_sign_minor_angle_rad": 2.222865059184064e-07,
+      "raw_sha256": "c7e42b95c8a6c83dd89b33fb77c7f5673b908b5e78d01b14f40ccde4761b31f0"
+    },
+    {
+      "clip": "000071",
+      "frames50": 330,
+      "maximum_opposite_sign_minor_angle_rad": 2.469135857017611e-07,
+      "raw_sha256": "f87278f118f62b2de5626ebbd19a2883d77f881ad44d53fefe6745e524447784"
+    }
+  ],
+  "cpp_max_abs_error_rad": 0.0,
+  "pinned_angular_domain_tolerance_rad": 1e-06,
+  "invalid_above_tolerance_rejected": true,
+  "source_headers_sha256": {
+    "core.hpp": "75e1d1e80cea6330094de9d95ff794b5e8d15526731871d8eb35b9167fb21471",
+    "leg_yaw_interpolation.hpp": "f16558a945ccbe4495c033e3646a770473106da3b12e65c18b7807267b660e36",
+    "leg_yaw_constraints.hpp": "ba2735310a1070561b4e0afc927790ab01275843b00a6b27d4965257077dce33"
+  },
+  "raw_angles_modified": false,
+  "physics_steps": 0,
+  "ppo_steps": 0
+}

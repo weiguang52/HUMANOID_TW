@@ -1,0 +1,244 @@
+{
+  "status": "measurement_complete_dynamic_consistency_requires_review",
+  "goal_complete": false,
+  "ppo_steps": 0,
+  "native_ctest": {
+    "passed": 23,
+    "total": 23
+  },
+  "resampling_cpp_parity": {
+    "passed": true,
+    "queries": 3631,
+    "adversarial_segments": 500,
+    "actual_clips": [
+      {
+        "clip": "000113",
+        "frames50": 200,
+        "maximum_opposite_sign_minor_angle_rad": 2.4691364620544336e-07,
+        "raw_sha256": "1dc2dbebc251e628d5b5bf25ebcc7e69256117c2631d833ca93daf359b27da07"
+      },
+      {
+        "clip": "000672",
+        "frames50": 498,
+        "maximum_opposite_sign_minor_angle_rad": 5.057027114669417e-09,
+        "raw_sha256": "a6080a21d3632f4ff0b7b8f4978ac53b1a1bcdad36c4f7dc81a495f38bb4277f"
+      },
+      {
+        "clip": "000433",
+        "frames50": 103,
+        "maximum_opposite_sign_minor_angle_rad": 2.222865059184064e-07,
+        "raw_sha256": "c7e42b95c8a6c83dd89b33fb77c7f5673b908b5e78d01b14f40ccde4761b31f0"
+      },
+      {
+        "clip": "000071",
+        "frames50": 330,
+        "maximum_opposite_sign_minor_angle_rad": 2.469135857017611e-07,
+        "raw_sha256": "f87278f118f62b2de5626ebbd19a2883d77f881ad44d53fefe6745e524447784"
+      }
+    ],
+    "cpp_max_abs_error_rad": 0.0,
+    "pinned_angular_domain_tolerance_rad": 1e-06,
+    "invalid_above_tolerance_rejected": true,
+    "source_headers_sha256": {
+      "core.hpp": "75e1d1e80cea6330094de9d95ff794b5e8d15526731871d8eb35b9167fb21471",
+      "leg_yaw_interpolation.hpp": "f16558a945ccbe4495c033e3646a770473106da3b12e65c18b7807267b660e36",
+      "leg_yaw_constraints.hpp": "ba2735310a1070561b4e0afc927790ab01275843b00a6b27d4965257077dce33"
+    },
+    "raw_angles_modified": false,
+    "physics_steps": 0,
+    "ppo_steps": 0
+  },
+  "representative_clips": [
+    {
+      "clip": "000113",
+      "frames": 200,
+      "fps": 50,
+      "export_npz_position_error_m": 1.7242026403692313e-07,
+      "export_npz_rotation_error_rad": 3.0807869746776448e-06,
+      "initial_min_sole_height_m": 1.0289427407883522e-06,
+      "all_frame_min_sole_height_m": -0.0011026826563977927,
+      "adapter_clipped_fraction": 0.0,
+      "cpu_checks": [
+        {
+          "pair": "pin_original_28_vs_tbc_mujoco",
+          "max_position_m": 9.499594191534702e-08,
+          "max_orientation_rad": 7.329886527530925e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_original_30_vs_tbc_mujoco",
+          "max_position_m": 9.499594191534702e-08,
+          "max_orientation_rad": 7.329886527530925e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_derived_30_vs_tbc_mujoco",
+          "max_position_m": 9.499594191534702e-08,
+          "max_orientation_rad": 7.329886527530925e-09,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "clip": "000672",
+      "frames": 498,
+      "fps": 50,
+      "export_npz_position_error_m": 2.401127984695463e-07,
+      "export_npz_rotation_error_rad": 2.8620397122966813e-06,
+      "initial_min_sole_height_m": 9.83769629836831e-07,
+      "all_frame_min_sole_height_m": 9.83769629836831e-07,
+      "adapter_clipped_fraction": 0.0,
+      "cpu_checks": [
+        {
+          "pair": "pin_original_28_vs_tbc_mujoco",
+          "max_position_m": 8.722618645949609e-08,
+          "max_orientation_rad": 6.241463331236932e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_original_30_vs_tbc_mujoco",
+          "max_position_m": 8.722618645949609e-08,
+          "max_orientation_rad": 6.241463331236932e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_derived_30_vs_tbc_mujoco",
+          "max_position_m": 8.722618645949609e-08,
+          "max_orientation_rad": 6.241463331236932e-09,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "clip": "000433",
+      "frames": 103,
+      "fps": 50,
+      "export_npz_position_error_m": 3.091329019940499e-07,
+      "export_npz_rotation_error_rad": 3.3676784794165415e-06,
+      "initial_min_sole_height_m": 1.040492128900894e-06,
+      "all_frame_min_sole_height_m": -0.013914718456848447,
+      "adapter_clipped_fraction": 0.0,
+      "cpu_checks": [
+        {
+          "pair": "pin_original_28_vs_tbc_mujoco",
+          "max_position_m": 9.522415834953029e-08,
+          "max_orientation_rad": 6.291865860713519e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_original_30_vs_tbc_mujoco",
+          "max_position_m": 9.522415834953029e-08,
+          "max_orientation_rad": 6.291865860713519e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_derived_30_vs_tbc_mujoco",
+          "max_position_m": 9.522415834953029e-08,
+          "max_orientation_rad": 6.291865860713519e-09,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "clip": "000071",
+      "frames": 330,
+      "fps": 50,
+      "export_npz_position_error_m": 1.8321942017225133e-07,
+      "export_npz_rotation_error_rad": 3.1346866678682844e-06,
+      "initial_min_sole_height_m": 1.0309820585134577e-06,
+      "all_frame_min_sole_height_m": -0.01566817417535104,
+      "adapter_clipped_fraction": 0.0,
+      "cpu_checks": [
+        {
+          "pair": "pin_original_28_vs_tbc_mujoco",
+          "max_position_m": 1.0716492594605016e-07,
+          "max_orientation_rad": 6.2476021407379905e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_original_30_vs_tbc_mujoco",
+          "max_position_m": 1.0716492594605016e-07,
+          "max_orientation_rad": 6.2476021407379905e-09,
+          "passed": true
+        },
+        {
+          "pair": "pin_derived_30_vs_tbc_mujoco",
+          "max_position_m": 1.0716492594605016e-07,
+          "max_orientation_rad": 6.2476021407379905e-09,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "usd_all_five_independent_remote_hashes_verified": true,
+  "geometry_and_inertial_audit_passed": true,
+  "static_support": {
+    "physics_steps": 2000,
+    "ppo_steps": 0,
+    "floating_base_verified": true,
+    "tail_foot_fz_mean_N": 8.861242945671082,
+    "mujoco_tail_foot_fz_mean_N": 8.86115642008504,
+    "weight_N": 8.861242303911528,
+    "final_root_z_m": 0.27263298630714417,
+    "finite": true,
+    "scope": "Actual floating-base nominal hold, same initial state/targets, force sensor on both terminal feet; report actual errors, not policy training"
+  },
+  "dynamic_position_max_abs_rad": {
+    "original_zero_boundary": 0.022335373763966073,
+    "additional_interior": 0.0038691080247497955
+  },
+  "dynamic_acceptance": "Parameter, delay and saturation contract tests pass. Cross-engine curves have residual solver/contact differences, especially original zero-limit boundary response. No numerical acceptance threshold was specified; report measurements for Gate0 review rather than invent a passing threshold. No Stage1 or PPO.",
+  "motion_scope": "Kinematic FK smoke in native fixed-base coordinates with one initial sole translation. Later negative sole heights are reported and not fixed per-frame; these exports do not establish dynamically executable walking or reconstruct global human root motion.",
+  "artifact_files": [
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/motions50/000113_isaac50.npz",
+      "bytes": 542115,
+      "sha256": "f8346ebd274fbcca529383ef18698d7350535c9ccd03fbcc47eef4618641df94"
+    },
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/retarget_native90/000113/000113.npy",
+      "bytes": 80720,
+      "sha256": "1dc2dbebc251e628d5b5bf25ebcc7e69256117c2631d833ca93daf359b27da07"
+    },
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/motions50/000672_isaac50.npz",
+      "bytes": 1335717,
+      "sha256": "337ac74e0589984534e6b855a8dee2a82ce881ae8b931487f1b553fcab336b05"
+    },
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/retarget_native90/000672/000672.npy",
+      "bytes": 200784,
+      "sha256": "a6080a21d3632f4ff0b7b8f4978ac53b1a1bcdad36c4f7dc81a495f38bb4277f"
+    },
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/motions50/000433_isaac50.npz",
+      "bytes": 285560,
+      "sha256": "8090038a6274331e0270cad4b6e6ca391d95335508ee4647f390b5e8274172f2"
+    },
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/retarget_native90/000433/000433.npy",
+      "bytes": 41520,
+      "sha256": "c7e42b95c8a6c83dd89b33fb77c7f5673b908b5e78d01b14f40ccde4761b31f0"
+    },
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/motions50/000071_isaac50.npz",
+      "bytes": 914613,
+      "sha256": "62ac7d2df620e2d5d8cc64b4a0eb844ac9f8e05bbe4ff7ea0aff092a83d864e2"
+    },
+    {
+      "path": "validation_artifacts/assembly_261110_stage0/retarget_native90/000071/000071.npy",
+      "bytes": 133136,
+      "sha256": "f87278f118f62b2de5626ebbd19a2883d77f881ad44d53fefe6745e524447784"
+    }
+  ],
+  "evidence": {
+    "ctest": "native_ctest_policy_restored.log",
+    "four_clips": "representative_retarget_run.json",
+    "fk": "representative_motion_isaac_audit.json",
+    "usd": "usd_lfs_receipt.json",
+    "boundary_curves": "servo_steps30_joint_pos.png",
+    "interior_curves": "servo_steps30_interior_joint_pos.png",
+    "standing": "standing_actual_comparison.png",
+    "mirror": "isaac_one_step_mirror.json"
+  }
+}

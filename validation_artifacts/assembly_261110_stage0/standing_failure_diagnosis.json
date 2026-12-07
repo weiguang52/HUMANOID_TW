@@ -6,8 +6,9 @@
       "mujoco_root_z": 0.2738292005432276,
       "isaac_foot_fz": 7.734776020050049,
       "mujoco_foot_fz": 0.0,
-      "max_joint_delta_rad": 0.8710967210536783,
-      "worst_joint": "right_knee_pitch_joint"
+      "worst_joint": "right_knee_pitch_joint",
+      "signed_delta_at_worst_joint_rad": 0.8710967210536783,
+      "max_abs_joint_delta_rad": 0.8710967210536783
     },
     {
       "tick": 9,
@@ -15,8 +16,9 @@
       "mujoco_root_z": 0.27330924903074794,
       "isaac_foot_fz": 0.0,
       "mujoco_foot_fz": 5.354078141056999,
-      "max_joint_delta_rad": 0.8715461917171995,
-      "worst_joint": "right_knee_pitch_joint"
+      "worst_joint": "right_knee_pitch_joint",
+      "signed_delta_at_worst_joint_rad": 0.8715461917171995,
+      "max_abs_joint_delta_rad": 0.8715461917171995
     },
     {
       "tick": 49,
@@ -24,8 +26,9 @@
       "mujoco_root_z": 0.27116880995131715,
       "isaac_foot_fz": 0.0,
       "mujoco_foot_fz": 10.144950491232661,
-      "max_joint_delta_rad": 0.6925439328320123,
-      "worst_joint": "left_knee_pitch_joint"
+      "worst_joint": "left_knee_pitch_joint",
+      "signed_delta_at_worst_joint_rad": 0.6925439328320123,
+      "max_abs_joint_delta_rad": 0.6925439328320123
     },
     {
       "tick": 99,
@@ -33,8 +36,9 @@
       "mujoco_root_z": 0.27154016711556395,
       "isaac_foot_fz": 0.0,
       "mujoco_foot_fz": 8.706558173486268,
-      "max_joint_delta_rad": 0.39259622674803585,
-      "worst_joint": "left_knee_pitch_joint"
+      "worst_joint": "left_knee_pitch_joint",
+      "signed_delta_at_worst_joint_rad": 0.39259622674803585,
+      "max_abs_joint_delta_rad": 0.39259622674803585
     },
     {
       "tick": 249,
@@ -42,8 +46,9 @@
       "mujoco_root_z": 0.2716087140464247,
       "isaac_foot_fz": 0.0,
       "mujoco_foot_fz": 8.862376333193424,
-      "max_joint_delta_rad": 0.022634767778972664,
-      "worst_joint": "left_knee_pitch_joint"
+      "worst_joint": "left_knee_pitch_joint",
+      "signed_delta_at_worst_joint_rad": 0.022634767778972664,
+      "max_abs_joint_delta_rad": 0.022634767778972664
     },
     {
       "tick": 499,
@@ -51,8 +56,9 @@
       "mujoco_root_z": 0.2715696928341477,
       "isaac_foot_fz": 0.0,
       "mujoco_foot_fz": 8.861868084952988,
-      "max_joint_delta_rad": 0.02425130430951994,
-      "worst_joint": "left_knee_pitch_joint"
+      "worst_joint": "left_knee_pitch_joint",
+      "signed_delta_at_worst_joint_rad": 0.02425130430951994,
+      "max_abs_joint_delta_rad": 0.02425130430951994
     },
     {
       "tick": 999,
@@ -60,8 +66,9 @@
       "mujoco_root_z": 0.27158391211679045,
       "isaac_foot_fz": 11.650657653808594,
       "mujoco_foot_fz": 8.861003471995534,
-      "max_joint_delta_rad": 0.05421278063642706,
-      "worst_joint": "neck_roll_joint"
+      "worst_joint": "neck_roll_joint",
+      "signed_delta_at_worst_joint_rad": 0.05421278063642706,
+      "max_abs_joint_delta_rad": 0.05421278063642706
     },
     {
       "tick": 1999,
@@ -69,8 +76,9 @@
       "mujoco_root_z": 0.27157784888766784,
       "isaac_foot_fz": 1.6348943710327148,
       "mujoco_foot_fz": 8.861424361464856,
-      "max_joint_delta_rad": -0.02355568533668868,
-      "worst_joint": "waist_pitch_joint"
+      "worst_joint": "waist_pitch_joint",
+      "signed_delta_at_worst_joint_rad": -0.02355568533668868,
+      "max_abs_joint_delta_rad": 0.02355568533668868
     }
   ],
   "initial_isaac_target_error_max_rad": 0.8710967210536783,
@@ -97,5 +105,6 @@
     0.002464574986720433,
     -0.001985093979800134,
     -0.7071139963793054
-  ]
+  ],
+  "label_correction": "signed delta at the worst joint is separate from its absolute magnitude; underlying retained traces unchanged"
 }

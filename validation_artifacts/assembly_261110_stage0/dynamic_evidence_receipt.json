@@ -1,15 +1,5 @@
 {
-  "server_only_raw_traces": [
-    {
-      "file": "standing_isaac.npz",
-      "bytes": 240595,
-      "sha256": "fc84b8d9394a9d26047e800ce782ca49bfb48ab87a07b684d1eeca34d097a2b1"
-    },
-    {
-      "file": "standing_isaac_unwritten_initial.npz",
-      "bytes": 242127,
-      "sha256": "a285e0bb4276e7e7fe23580f55633fc0fd615288a58745eda65928847a337116"
-    },
+  "files": [
     {
       "file": "servo_steps30_isaac.npz",
       "bytes": 1836813,
@@ -29,7 +19,33 @@
       "file": "servo_steps30_interior_mujoco.npz",
       "bytes": 3728831,
       "sha256": "937cbe621861c9a92d06931ad7ab9414729c5058163968a4a722040ad0ce638f"
+    },
+    {
+      "file": "standing_isaac.npz",
+      "bytes": 240595,
+      "sha256": "fc84b8d9394a9d26047e800ce782ca49bfb48ab87a07b684d1eeca34d097a2b1"
+    },
+    {
+      "file": "standing_mujoco.npz",
+      "bytes": 995919,
+      "sha256": "c539d3f81c0be2c538d21141940eec61ac0a7195eb6c1b2ab9998968079ed44b"
+    },
+    {
+      "file": "standing_isaac_unwritten_initial.npz",
+      "bytes": 242127,
+      "sha256": "a285e0bb4276e7e7fe23580f55633fc0fd615288a58745eda65928847a337116"
+    },
+    {
+      "file": "servo_step_isaac.npz",
+      "bytes": 83083,
+      "sha256": "1603b9de4a87d5a8c05e524e9e3616ac2f7c67d5d97ccd9d2b45bf3da6b88178"
+    },
+    {
+      "file": "servo_step_mujoco.npz",
+      "bytes": 167805,
+      "sha256": "2400fdd667f26b5272f5a514fde185defec83136659c1461da855876992e0881"
     }
   ],
+  "published_with_audit_commit": true,
   "ppo_steps": 0
 }
