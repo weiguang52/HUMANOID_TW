@@ -1,0 +1,101 @@
+{
+  "samples": [
+    {
+      "tick": 0,
+      "isaac_root_z": 0.28317588567733765,
+      "mujoco_root_z": 0.2738292005432276,
+      "isaac_foot_fz": 7.734776020050049,
+      "mujoco_foot_fz": 0.0,
+      "max_joint_delta_rad": 0.8710967210536783,
+      "worst_joint": "right_knee_pitch_joint"
+    },
+    {
+      "tick": 9,
+      "isaac_root_z": 0.30951792001724243,
+      "mujoco_root_z": 0.27330924903074794,
+      "isaac_foot_fz": 0.0,
+      "mujoco_foot_fz": 5.354078141056999,
+      "max_joint_delta_rad": 0.8715461917171995,
+      "worst_joint": "right_knee_pitch_joint"
+    },
+    {
+      "tick": 49,
+      "isaac_root_z": 0.41000694036483765,
+      "mujoco_root_z": 0.27116880995131715,
+      "isaac_foot_fz": 0.0,
+      "mujoco_foot_fz": 10.144950491232661,
+      "max_joint_delta_rad": 0.6925439328320123,
+      "worst_joint": "left_knee_pitch_joint"
+    },
+    {
+      "tick": 99,
+      "isaac_root_z": 0.5098004937171936,
+      "mujoco_root_z": 0.27154016711556395,
+      "isaac_foot_fz": 0.0,
+      "mujoco_foot_fz": 8.706558173486268,
+      "max_joint_delta_rad": 0.39259622674803585,
+      "worst_joint": "left_knee_pitch_joint"
+    },
+    {
+      "tick": 249,
+      "isaac_root_z": 0.674911618232727,
+      "mujoco_root_z": 0.2716087140464247,
+      "isaac_foot_fz": 0.0,
+      "mujoco_foot_fz": 8.862376333193424,
+      "max_joint_delta_rad": 0.022634767778972664,
+      "worst_joint": "left_knee_pitch_joint"
+    },
+    {
+      "tick": 499,
+      "isaac_root_z": 0.34353408217430115,
+      "mujoco_root_z": 0.2715696928341477,
+      "isaac_foot_fz": 0.0,
+      "mujoco_foot_fz": 8.861868084952988,
+      "max_joint_delta_rad": 0.02425130430951994,
+      "worst_joint": "left_knee_pitch_joint"
+    },
+    {
+      "tick": 999,
+      "isaac_root_z": 0.049565840512514114,
+      "mujoco_root_z": 0.27158391211679045,
+      "isaac_foot_fz": 11.650657653808594,
+      "mujoco_foot_fz": 8.861003471995534,
+      "max_joint_delta_rad": 0.05421278063642706,
+      "worst_joint": "neck_roll_joint"
+    },
+    {
+      "tick": 1999,
+      "isaac_root_z": 0.04584057629108429,
+      "mujoco_root_z": 0.27157784888766784,
+      "isaac_foot_fz": 1.6348943710327148,
+      "mujoco_foot_fz": 8.861424361464856,
+      "max_joint_delta_rad": -0.02355568533668868,
+      "worst_joint": "waist_pitch_joint"
+    }
+  ],
+  "initial_isaac_target_error_max_rad": 0.8710967210536783,
+  "initial_mujoco_target_error_max_rad": 5.92303983637521e-20,
+  "expected_root": [
+    0.0004838181011962929,
+    0.0021732175088823406,
+    0.2738390105432276
+  ],
+  "isaac_first_root": [
+    0.0006095200078561902,
+    0.0036243631038814783,
+    0.28317588567733765,
+    -0.7169292569160461,
+    0.007514730095863342,
+    0.00850373413413763,
+    0.6970534920692444
+  ],
+  "mujoco_first_root": [
+    0.0004838181011962929,
+    0.0021732175088823406,
+    0.2738292005432276,
+    0.7070924843303836,
+    0.002464574986720433,
+    -0.001985093979800134,
+    -0.7071139963793054
+  ]
+}

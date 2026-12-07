@@ -166,3 +166,35 @@ standing support forces, mirror dynamics or retargeted-motion acceptance.
 Still pending: four actual retargeted clips/resources, cross-engine dynamics,
 fixed-base one-step mirror, USD LFS payload publication and full completion audit.
 0 PPO; no default robot/training entrypoint was changed.
+
+## 2026-12-08 paired dynamics and initial-state correction
+
+Actual fixed-base/no-gravity 30-axis pulse tests ran 15000 ticks per engine.
+Original zero-boundary tests are preserved: maximum active-joint position
+difference 0.022335 rad at shoulder roll on return to its unilateral limit.
+MuJoCo default soft limit allows an overshoot; Isaac stops at the boundary.
+An additional interior-state experiment preserves all physical parameters/limits
+and reduces maximum difference to 0.003869 rad (right wrist). This diagnoses
+limit interaction; it does not erase the boundary mismatch or prove exact dynamics.
+Actual suspended one-step mirror test: 16 pairs/32 physics steps, maximum
+position residual 1.722e-6 rad, velocity residual 0.001723 rad/s. Existing
+geometric asymmetry remains; no exact mirror-dynamics claim.
+
+The first floating-base standing comparison fell in Isaac because the script
+configured default joint values without writing them to the physics state.
+First-sample knee error was 0.871 rad. Original failure outputs are retained as
+standing_*_unwritten_initial and standing_failure_diagnosis.json.
+The corrected script explicitly writes base pose/velocity and joint state,
+resets actuator history and asserts pre-step joint error below 1e-6 rad.
+Actual 2000 x 1ms rerun exits 0 and remains standing. Tail foot Fz:
+Isaac 8.86124295 N, MuJoCo 8.86115642 N, weight 8.86124230 N.
+Final root heights 0.272633 and 0.271578 m respectively.
+This is a two-second static-support result, not long-term or motion acceptance.
+
+Remaining gates: native collision resources/four actual clips, complete CTest,
+50Hz/grounding/motion FK and USD LFS publication. PPO steps remain zero.
+
+Native full-target build exits0. CTest executes23 tests:19 pass,4 fail.
+Three require missing collision meshes; ik_iterations_interfaces needs pinned
+tools/runtime_sdk.py/run_selected.py not yet fetched. This is not full CTest pass.
+See native_ctest_summary.json and native_ctest.log.

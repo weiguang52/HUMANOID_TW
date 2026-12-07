@@ -1,0 +1,14 @@
+{
+  "test_count": 23,
+  "passed": 19,
+  "failed": 4,
+  "build_exit": 0,
+  "ctest_exit": 8,
+  "failed_tests": {
+    "self_collision_guard": "missing collision mesh resources",
+    "collision_linearization": "missing collision mesh resources",
+    "certified_guard_stream": "missing collision mesh resources",
+    "ik_iterations_interfaces": "missing pinned tools/runtime_sdk.py"
+  },
+  "not_full_acceptance": true
+}

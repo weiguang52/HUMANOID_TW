@@ -1,0 +1,35 @@
+{
+  "server_only_raw_traces": [
+    {
+      "file": "standing_isaac.npz",
+      "bytes": 240595,
+      "sha256": "fc84b8d9394a9d26047e800ce782ca49bfb48ab87a07b684d1eeca34d097a2b1"
+    },
+    {
+      "file": "standing_isaac_unwritten_initial.npz",
+      "bytes": 242127,
+      "sha256": "a285e0bb4276e7e7fe23580f55633fc0fd615288a58745eda65928847a337116"
+    },
+    {
+      "file": "servo_steps30_isaac.npz",
+      "bytes": 1836813,
+      "sha256": "2d440f0018faf1e289897558e5fb8fbf1b518ff6439a4c586636ecfa4c9cb237"
+    },
+    {
+      "file": "servo_steps30_mujoco.npz",
+      "bytes": 3728325,
+      "sha256": "32f04ba9f8cdb03b465ce455ecdbeb8eb85e9c547bd9210087c3a74a709275e9"
+    },
+    {
+      "file": "servo_steps30_interior_isaac.npz",
+      "bytes": 1778419,
+      "sha256": "71639b8a2e7c01663c9dc570aa27b92c1ade97246d3a94dfdac4359ee97d084b"
+    },
+    {
+      "file": "servo_steps30_interior_mujoco.npz",
+      "bytes": 3728831,
+      "sha256": "937cbe621861c9a92d06931ad7ab9414729c5058163968a4a722040ad0ce638f"
+    }
+  ],
+  "ppo_steps": 0
+}

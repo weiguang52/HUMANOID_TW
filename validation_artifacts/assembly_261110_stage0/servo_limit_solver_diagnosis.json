@@ -1,0 +1,81 @@
+{
+  "mujoco": [
+    {
+      "name": "left_shoulder_roll_joint",
+      "limited": true,
+      "range": [
+        -2.7925267219543457,
+        0.0
+      ],
+      "limit_solref": [
+        0.02,
+        1.0
+      ],
+      "limit_solimp": [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "limited": true,
+      "range": [
+        0.0,
+        2.7925267219543457
+      ],
+      "limit_solref": [
+        0.02,
+        1.0
+      ],
+      "limit_solimp": [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "left_knee_pitch_joint",
+      "limited": true,
+      "range": [
+        -2.0899999141693115,
+        0.0
+      ],
+      "limit_solref": [
+        0.02,
+        1.0
+      ],
+      "limit_solimp": [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "limited": true,
+      "range": [
+        -1.2200000286102295,
+        1.2200000286102295
+      ],
+      "limit_solref": [
+        0.02,
+        1.0
+      ],
+      "limit_solimp": [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ]
+    }
+  ],
+  "scope": "Original test soft-limit settings; no parameter modification"
+}

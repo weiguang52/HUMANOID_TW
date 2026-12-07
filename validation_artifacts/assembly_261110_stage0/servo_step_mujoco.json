@@ -1,0 +1,12 @@
+{
+  "physics_steps": 500,
+  "ppo_steps": 0,
+  "engine": "3.11.0",
+  "fixed_base": true,
+  "gravity_zero": true,
+  "contacts_disabled": true,
+  "mass_kg": 0.9032866772590751,
+  "joint_count": 30,
+  "finite": true,
+  "scope": "Same derived URDF, real TBC ServoBank,10ms deque delay; baseline for independent Isaac step comparison"
+}

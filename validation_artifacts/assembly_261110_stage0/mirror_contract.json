@@ -1,0 +1,187 @@
+{
+  "native_sagittal_plane": "x=0",
+  "joints": [
+    {
+      "name": "left_hip_pitch_joint",
+      "partner": "right_hip_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_hip_roll_joint",
+      "partner": "right_hip_roll_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_hip_yaw_joint",
+      "partner": "right_hip_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_knee_pitch_joint",
+      "partner": "right_knee_pitch_joint",
+      "sign": 1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_ankle_yaw_joint",
+      "partner": "right_ankle_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_ankle_pitch_joint",
+      "partner": "right_ankle_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_hip_pitch_joint",
+      "partner": "left_hip_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_hip_roll_joint",
+      "partner": "left_hip_roll_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_hip_yaw_joint",
+      "partner": "left_hip_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_knee_pitch_joint",
+      "partner": "left_knee_pitch_joint",
+      "sign": 1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_ankle_yaw_joint",
+      "partner": "left_ankle_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_ankle_pitch_joint",
+      "partner": "left_ankle_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "waist_yaw_joint",
+      "partner": "waist_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "waist_pitch_joint",
+      "partner": "waist_pitch_joint",
+      "sign": 1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "waist_roll_joint",
+      "partner": "waist_roll_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_shoulder_pitch_joint",
+      "partner": "right_shoulder_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_shoulder_roll_joint",
+      "partner": "right_shoulder_roll_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "left_shoulder_yaw_joint",
+      "partner": "right_shoulder_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 7.211915713447071e-06
+    },
+    {
+      "name": "left_elbow_pitch_joint",
+      "partner": "right_elbow_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 7.211961896161096e-06
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "partner": "right_wrist_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 7.211900319143342e-06
+    },
+    {
+      "name": "right_shoulder_pitch_joint",
+      "partner": "left_shoulder_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "partner": "left_shoulder_roll_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "right_shoulder_yaw_joint",
+      "partner": "left_shoulder_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 7.211915713447071e-06
+    },
+    {
+      "name": "right_elbow_pitch_joint",
+      "partner": "left_elbow_pitch_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 7.211961896161096e-06
+    },
+    {
+      "name": "right_wrist_yaw_joint",
+      "partner": "left_wrist_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 7.211900319143342e-06
+    },
+    {
+      "name": "neck_yaw_joint",
+      "partner": "neck_yaw_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "neck_roll_joint",
+      "partner": "neck_roll_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "neck_pitch_joint",
+      "partner": "neck_pitch_joint",
+      "sign": 1,
+      "axis_reflection_error_rad": 7.211915713447071e-06
+    },
+    {
+      "name": "Lfoot_joint",
+      "partner": "Rfoot_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    },
+    {
+      "name": "Rfoot_joint",
+      "partner": "Lfoot_joint",
+      "sign": -1,
+      "axis_reflection_error_rad": 0.0
+    }
+  ],
+  "scope": "Mapping inferred from preserved native kinematics; records residual axis asymmetry rather than assuming exact geometry symmetry",
+  "max_axis_reflection_error_rad": 7.211961896161096e-06
+}

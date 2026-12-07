@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "case": 0,
+      "q_error_rad": 1.4621764421463013e-06,
+      "v_error_rad_s": 0.0014889836311340332,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 1,
+      "q_error_rad": 1.5459954738616943e-06,
+      "v_error_rad_s": 0.0015706270933151245,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 2,
+      "q_error_rad": 1.426786184310913e-06,
+      "v_error_rad_s": 0.0014220476150512695,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 3,
+      "q_error_rad": 1.5124678611755371e-06,
+      "v_error_rad_s": 0.0016290545463562012,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 4,
+      "q_error_rad": 9.238719940185547e-07,
+      "v_error_rad_s": 0.0008564293384552002,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 5,
+      "q_error_rad": 1.4151446521282196e-06,
+      "v_error_rad_s": 0.0014156699180603027,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 6,
+      "q_error_rad": 1.721549779176712e-06,
+      "v_error_rad_s": 0.0017221998423337936,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 7,
+      "q_error_rad": 1.0728836059570312e-06,
+      "v_error_rad_s": 0.0010065436363220215,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 8,
+      "q_error_rad": 1.4756806194782257e-06,
+      "v_error_rad_s": 0.0014774799346923828,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 9,
+      "q_error_rad": 9.238719940185547e-07,
+      "v_error_rad_s": 0.0008379369974136353,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 10,
+      "q_error_rad": 1.1920928955078125e-06,
+      "v_error_rad_s": 0.0012014955282211304,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 11,
+      "q_error_rad": 1.0579824447631836e-06,
+      "v_error_rad_s": 0.0010556578636169434,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 12,
+      "q_error_rad": 9.5367431640625e-07,
+      "v_error_rad_s": 0.0009508728981018066,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 13,
+      "q_error_rad": 1.1920928955078125e-06,
+      "v_error_rad_s": 0.0011976957321166992,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 14,
+      "q_error_rad": 1.4044344425201416e-06,
+      "v_error_rad_s": 0.0014322996139526367,
+      "torque_error_Nm": 0.0
+    },
+    {
+      "case": 15,
+      "q_error_rad": 1.1008232831954956e-06,
+      "v_error_rad_s": 0.0011037886142730713,
+      "torque_error_Nm": 0.0
+    }
+  ],
+  "physics_steps": 32,
+  "fixed_base": true,
+  "gravity_disabled": true,
+  "no_ground": true,
+  "self_contacts_disabled": true,
+  "constant_command_prehistory_s": 0.01,
+  "preserved_geometry_axis_residual_rad": 7.211961896161096e-06,
+  "ppo_steps": 0,
+  "scope": "Actual one-step paired mirror diagnostic; reports preserved-geometry asymmetry rather than asserting exact dynamic equivariance"
+}

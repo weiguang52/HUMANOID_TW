@@ -1,0 +1,460 @@
+{
+  "cases": [
+    {
+      "stepped_joint": "left_hip_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001404658370389829,
+        "max_abs": 0.004240679857909385
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.000835919938703882,
+        "max_abs": 0.013308190998819028
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.008550975505438319,
+        "max_abs": 0.13585898420583978
+      }
+    },
+    {
+      "stepped_joint": "left_hip_roll_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0005123372496240278,
+        "max_abs": 0.001082387095628922
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00013925779370283018,
+        "max_abs": 0.001082387095628922
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0014506840148916444,
+        "max_abs": 0.012950703910611816
+      }
+    },
+    {
+      "stepped_joint": "left_hip_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0010509632794710201,
+        "max_abs": 0.0014516098566863533
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.000193740404186978,
+        "max_abs": 0.0014516098566863533
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0016958298283686845,
+        "max_abs": 0.018271140595780565
+      }
+    },
+    {
+      "stepped_joint": "left_knee_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0018465296122252507,
+        "max_abs": 0.007714631494071065
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0003833952152959996,
+        "max_abs": 0.007714631494071065
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0041685769841815525,
+        "max_abs": 0.10149120580952678
+      }
+    },
+    {
+      "stepped_joint": "left_ankle_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0010541737640721582,
+        "max_abs": 0.0015041871489703262
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0001945593461035054,
+        "max_abs": 0.0015041871489703262
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0017023627246941235,
+        "max_abs": 0.019207721535846222
+      }
+    },
+    {
+      "stepped_joint": "left_ankle_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0010110464918793355,
+        "max_abs": 0.0011966749038673508
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00024491026418485567,
+        "max_abs": 0.001228590881240482
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0022241029716754397,
+        "max_abs": 0.016131502014886848
+      }
+    },
+    {
+      "stepped_joint": "right_hip_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0013697960914623446,
+        "max_abs": 0.004309612939524199
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0008065719710597073,
+        "max_abs": 0.013280256294454814
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.008234506206748074,
+        "max_abs": 0.13564313097790748
+      }
+    },
+    {
+      "stepped_joint": "right_hip_roll_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0005124690574426266,
+        "max_abs": 0.0010823399328927473
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00013911729880040932,
+        "max_abs": 0.0010823399328927473
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0014493141448620763,
+        "max_abs": 0.012950251431669807
+      }
+    },
+    {
+      "stepped_joint": "right_hip_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001050905503182248,
+        "max_abs": 0.0014513118439849204
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0001939945488741841,
+        "max_abs": 0.0014513118439849204
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0016986302045161746,
+        "max_abs": 0.018272511156540317
+      }
+    },
+    {
+      "stepped_joint": "right_knee_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001846541378251675,
+        "max_abs": 0.007714635453948871
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0003833971608613101,
+        "max_abs": 0.007714635453948871
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.004168586128734641,
+        "max_abs": 0.10149125695626914
+      }
+    },
+    {
+      "stepped_joint": "right_ankle_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001054138574446442,
+        "max_abs": 0.0015043410437069749
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00019428616196021496,
+        "max_abs": 0.0015043410437069749
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0016991274671141945,
+        "max_abs": 0.019206249911485652
+      }
+    },
+    {
+      "stepped_joint": "right_ankle_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001011821307934259,
+        "max_abs": 0.0011855488700240613
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0002331846849321549,
+        "max_abs": 0.0011855488700240613
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0021102853092699026,
+        "max_abs": 0.012009429505415828
+      }
+    },
+    {
+      "stepped_joint": "waist_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0008610790070138637,
+        "max_abs": 0.0020067422682638614
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0005151844540581406,
+        "max_abs": 0.003121502175502646
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.002572508028126109,
+        "max_abs": 0.016912507854166564
+      }
+    },
+    {
+      "stepped_joint": "waist_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001115426275415483,
+        "max_abs": 0.002437721815704827
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0005370546752616731,
+        "max_abs": 0.002473376970559697
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.002283531940946169,
+        "max_abs": 0.011091252941287932
+      }
+    },
+    {
+      "stepped_joint": "waist_roll_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0009168580018165702,
+        "max_abs": 0.0019425500065202508
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0003878178671657525,
+        "max_abs": 0.0020490117784551184
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0016359310438493152,
+        "max_abs": 0.009683067373176021
+      }
+    },
+    {
+      "stepped_joint": "left_shoulder_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001633215658230912,
+        "max_abs": 0.002902651085254282
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0006289061392347703,
+        "max_abs": 0.008868317587685482
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0032157848421239974,
+        "max_abs": 0.04875881492166703
+      }
+    },
+    {
+      "stepped_joint": "left_shoulder_roll_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.004880769318579773,
+        "max_abs": 0.02233523958225694
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0009056923203498221,
+        "max_abs": 0.02233523958225694
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.005124927453572904,
+        "max_abs": 0.16139707104178613
+      }
+    },
+    {
+      "stepped_joint": "left_shoulder_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0019097648044928209,
+        "max_abs": 0.003772647787238126
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00034884239828055055,
+        "max_abs": 0.003772647787238126
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0014805517861600705,
+        "max_abs": 0.023652345396266095
+      }
+    },
+    {
+      "stepped_joint": "left_elbow_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0016193411112620845,
+        "max_abs": 0.005772168286864122
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00043548160750247615,
+        "max_abs": 0.005772168286864122
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.00217422028729587,
+        "max_abs": 0.050791931319359857
+      }
+    },
+    {
+      "stepped_joint": "left_wrist_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0019243805535275758,
+        "max_abs": 0.0038663682325033866
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0003518467823258551,
+        "max_abs": 0.0038663682325033866
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0014914718807828738,
+        "max_abs": 0.02420661281625238
+      }
+    },
+    {
+      "stepped_joint": "right_shoulder_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0017003719363243067,
+        "max_abs": 0.0032183492293124394
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0006385352966068978,
+        "max_abs": 0.008856427863303068
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.003242803097289132,
+        "max_abs": 0.04864595456787344
+      }
+    },
+    {
+      "stepped_joint": "right_shoulder_roll_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.004880061729637889,
+        "max_abs": 0.022335373763966073
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0009055691970431116,
+        "max_abs": 0.022335373763966073
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.005121097120532699,
+        "max_abs": 0.16139097705748043
+      }
+    },
+    {
+      "stepped_joint": "right_shoulder_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0019103050366658617,
+        "max_abs": 0.0037763035422480884
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00034894783811306496,
+        "max_abs": 0.0037763035422480884
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0014808890539322825,
+        "max_abs": 0.023673752021801543
+      }
+    },
+    {
+      "stepped_joint": "right_elbow_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0016194518346224682,
+        "max_abs": 0.005772854618259801
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00043553453265083534,
+        "max_abs": 0.005772854618259801
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.002174494918705783,
+        "max_abs": 0.050788696565282544
+      }
+    },
+    {
+      "stepped_joint": "right_wrist_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001924607885043492,
+        "max_abs": 0.003869001606474992
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0003520359498517479,
+        "max_abs": 0.003869001606474992
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.001492525825858387,
+        "max_abs": 0.02422136747015574
+      }
+    },
+    {
+      "stepped_joint": "neck_yaw_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001681132449332159,
+        "max_abs": 0.0026992480794728324
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0004270230309602696,
+        "max_abs": 0.0026992480794728324
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.002001250399671001,
+        "max_abs": 0.01972188546741782
+      }
+    },
+    {
+      "stepped_joint": "neck_roll_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0007007796016154117,
+        "max_abs": 0.002705731329601002
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00031017172268034605,
+        "max_abs": 0.002705731329601002
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0014983055598384667,
+        "max_abs": 0.015591649011963455
+      }
+    },
+    {
+      "stepped_joint": "neck_pitch_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0015700066378004718,
+        "max_abs": 0.003654322717994929
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.0005064338819346823,
+        "max_abs": 0.003654322717994929
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.00235876923860743,
+        "max_abs": 0.022892282510720355
+      }
+    },
+    {
+      "stepped_joint": "Lfoot_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.0010452230497015635,
+        "max_abs": 0.0013489741932393162
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00019085607440729775,
+        "max_abs": 0.0013489741932393162
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.00166255256428639,
+        "max_abs": 0.018218079776685724
+      }
+    },
+    {
+      "stepped_joint": "Rfoot_joint",
+      "active_joint_pos_rad": {
+        "rmse": 0.001045227108332748,
+        "max_abs": 0.001348970847659614
+      },
+      "all_joint_pos_rad": {
+        "rmse": 0.00019085718173112074,
+        "max_abs": 0.001348970847659614
+      },
+      "all_motor_torque_Nm": {
+        "rmse": 0.0016625575005930113,
+        "max_abs": 0.01821803714437764
+      }
+    }
+  ],
+  "physics_steps": 15000,
+  "ppo_steps": 0,
+  "fixed_base_verified": true,
+  "base_pose_max_change": 0.0,
+  "finite": true,
+  "scope": "Actual all30 single-axis step cases; report differences without assuming cross-engine acceptance"
+}
