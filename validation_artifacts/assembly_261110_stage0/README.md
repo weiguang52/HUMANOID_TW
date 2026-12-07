@@ -141,3 +141,28 @@ Isaac full30 is queued after the first process terminates. Representative clips,
 full inertia/collision/servo dynamics and full Stage0 acceptance remain pending.
 USD binary assets remain server-side until separately published with LFS payloads;
 this code/evidence commit does not claim those payloads are uploaded.
+
+## 2026-12-08 physical asset and actuator interface gates
+
+Full30-axis100-pose Isaac FK passes and exits0 after lifecycle cleanup:
+clear_instance unsubscribes the stop event before stop/app.close; no skip_cleanup.
+A Python stack had located the old timeout in the stop callback's render loop.
+
+All31 authored inertial tensors and COMs match URDF. Instance-proxy traversal
+finds31 colliders and2 sole boxes. Eight sole corners relative to their own
+rigid bodies match URDF within7e-9m(left)/3e-9m(right). The previous authored-world
+comparison failed at78um on the right; it compared static authoring body poses
+with URDF joint zero, not equivalent frames. Keep that failed evidence; no
+collision geometry was changed to pass the local check. Actual runtime body FK
+is separately verified.
+
+Opt-in AssemblyServo runs on a real Isaac articulation.10ms command delay,
+name-based stall torques, armature2e-4 and friction0.01/0.01/0.002 pass. Direct
+PhysX getters confirm the values, not only actuator cfg. A separate5ms sensor
+buffer matches actual physics samples with initial prehistory.20 physics ticks
+remain finite and process exits0. This does not prove cross-engine response,
+standing support forces, mirror dynamics or retargeted-motion acceptance.
+
+Still pending: four actual retargeted clips/resources, cross-engine dynamics,
+fixed-base one-step mirror, USD LFS payload publication and full completion audit.
+0 PPO; no default robot/training entrypoint was changed.

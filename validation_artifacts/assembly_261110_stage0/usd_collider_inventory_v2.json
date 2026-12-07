@@ -1,0 +1,158 @@
+{
+  "collider_count": 31,
+  "foot_colliders": [
+    {
+      "path": "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box/box",
+      "type": "Cube",
+      "instance_proxy": true,
+      "size": 1.0,
+      "body_name": "left_foot_terminal",
+      "body_world_transform": [
+        [
+          0.9999866485818529,
+          3.5113651932609146e-07,
+          -0.0051674614570861,
+          0.0
+        ],
+        [
+          -3.5114118819815814e-07,
+          0.9999999999999384,
+          3.746664409138524e-12,
+          0.0
+        ],
+        [
+          0.005167461457085782,
+          1.8107619416235434e-09,
+          0.9999866485819146,
+          0.0
+        ],
+        [
+          -0.019399939104914665,
+          -0.003600273048505187,
+          -0.2836569547653198,
+          1.0
+        ]
+      ],
+      "world_transform": [
+        [
+          -3.760621874559444e-08,
+          0.07400000095366477,
+          3.042903896793988e-11,
+          0.0
+        ],
+        [
+          -0.032999999813661154,
+          -1.6770340770838164e-08,
+          7.045305705338767e-07,
+          0.0
+        ],
+        [
+          6.404823458929776e-08,
+          -1.2010608722225624e-12,
+          0.003000000025393336,
+          0.0
+        ],
+        [
+          -0.01977514499729417,
+          0.022768326204803783,
+          -0.2928569485479515,
+          1.0
+        ]
+      ]
+    },
+    {
+      "path": "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box/box",
+      "type": "Cube",
+      "instance_proxy": true,
+      "size": 1.0,
+      "body_name": "right_foot_terminal",
+      "body_world_transform": [
+        [
+          0.9999992847632675,
+          0.0011960238097646215,
+          -3.680646644323434e-09,
+          0.0
+        ],
+        [
+          -0.0011960238097646215,
+          0.9999992847443266,
+          -6.1548027689283056e-06,
+          0.0
+        ],
+        [
+          -3.680646644323434e-09,
+          6.1548027689283056e-06,
+          0.9999999999810592,
+          0.0
+        ],
+        [
+          0.019400760531425476,
+          -0.003600421827286482,
+          -0.2836568057537079,
+          1.0
+        ]
+      ],
+      "world_transform": [
+        [
+          -8.850829597351172e-05,
+          0.07399994802172428,
+          -4.5546247756825324e-07,
+          0.0
+        ],
+        [
+          -0.03299997621702304,
+          -3.946991504943143e-05,
+          1.2146829076590142e-10,
+          0.0
+        ],
+        [
+          -1.1042282685325646e-11,
+          1.8464694959261754e-08,
+          0.0030000000260202078,
+          0.0
+        ],
+        [
+          0.019744222827638644,
+          0.022768550582192154,
+          -0.2928569682525883,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "all_collider_paths": [
+    "/Assembly_261110_ik/base_link/collisions/base_link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_hip_linkage/collisions/Lhip_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_thigh/collisions/Lleg_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_knee_linkage/collisions/Lleg_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_calf/collisions/Lknee_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_ankle/collisions/Lcalf_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_foot/collisions/Lankle_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box/box",
+    "/Assembly_261110_ik/right_hip_linkage/collisions/Rhip_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_thigh/collisions/Rleg_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_knee_linkage/collisions/Rleg_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_calf/collisions/Rknee_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_ankle/collisions/Rcalf_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_foot/collisions/Rankle_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box/box",
+    "/Assembly_261110_ik/waist/collisions/waist_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/waist_gearbox/collisions/waist_s_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/chest/collisions/waist_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_shoulder_linkage/collisions/Lshoulder_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_upper_arm/collisions/LU_arm_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_elbow_linkage/collisions/LU_arm_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_force_arm/collisions/Lelbow_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/left_hand/collisions/LS_arm_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/neck/collisions/neck_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/neck_linkage/collisions/neck_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/head/collisions/head_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_shoulder_linkage/collisions/Rshoulder_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_upper_arm/collisions/RU_arm_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_elbow_linkage/collisions/RU_arm_t_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_force_arm/collisions/Relbow_Link/node_STL_BINARY_",
+    "/Assembly_261110_ik/right_hand/collisions/RS_arm_Link/node_STL_BINARY_"
+  ],
+  "scope": "Instance proxy traversal inventory; geometric equivalence still requires corner comparison",
+  "ppo_steps": 0
+}
