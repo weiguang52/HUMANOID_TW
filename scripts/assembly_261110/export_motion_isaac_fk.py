@@ -57,5 +57,5 @@ for source in json.loads((P/'representative_source_manifest.json').read_text())[
  (P/'motions50'/(clip+'_isaac_audit.json')).write_text(json.dumps(report,indent=2)+'\n')
  print('MOTION_ISAAC_FK',report,flush=True);reports.append(report)
 (P/'representative_motion_isaac_audit.json').write_text(json.dumps({'clips':reports,'passed':all(x['passed'] for x in reports),'physics_steps':0,'ppo_steps':0},indent=2)+'\n')
-su.SimulationContext.clear_instance();sim.stop();app.close(wait_for_replicator=False)
 assert all(x['passed'] for x in reports)
+su.SimulationContext.clear_instance();sim.stop();app.close(wait_for_replicator=False)

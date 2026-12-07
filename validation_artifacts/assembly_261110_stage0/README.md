@@ -1,3 +1,25 @@
+# Current Stage0 status - 2026-12-08
+
+**Gate0 is incomplete; 0 PPO, no Stage1, original default entrypoints retained.**
+
+| Gate | Actual current status |
+| --- | --- |
+| Geometry/inertial symmetry | Original geometry preserved per user clarification; paired mass/COM/inertia mirrored. Original geometry reflection residuals reported. |
+|100-pose31-body FK| Native28/ankle0 and separate full30 source-URDF scopes pass CPU/Isaac audits. |
+| Real servo dynamics | All30 pulse and16-pair mirror tests measured; boundary max0.022335rad and interior max0.003869rad reported, not exact dynamic equivalence. |
+| Nominal standing | Correct explicit initial state holds2s, Fz8.86124N matches weight. Original failed initial-state result retained; no long-term/motion claim. |
+| Native CTest |20/23 pass;3 missing-resource failures. |
+| Four representative clips | Not executed:445/447 exact collision meshes available. Head/waist transfers failed; repeated route stopped and reported to issue22. Resource gate actually rejects missing head before any clip execution. |
+| USD | Five LFS pointers match local hashes; provider upload confirmation obtained. Independent full readback SHA verification pending. Composed layers and installed SDK OmniPBR module availability checked, not shader compilation. |
+
+See [remaining_resource_blocker.json](remaining_resource_blocker.json),
+[USD dependency audit](usd_dependency_audit.json) and
+[USD publication receipt](usd_lfs_publication_receipt.json).
+The following dated sections preserve the complete chronology, including
+historical failures that were subsequently fixed.
+
+---
+
 # Issue22 Stage0 — in progress, not accepted
 
 [Issue22](https://github.com/weiguang52/HUMANOID_TW/issues/22).

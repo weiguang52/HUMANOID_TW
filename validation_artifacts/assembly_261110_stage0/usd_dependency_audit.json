@@ -1,0 +1,25 @@
+{
+  "scope": "USD layer/external geometry dependencies and installed SDK MDL availability, not shader compilation",
+  "builtin_mdl": [
+    {
+      "module": "OmniPBR.mdl",
+      "sdk_file": "/root/gpufree-data/isaacsim/kit/mdl/core/Base/OmniPBR.mdl",
+      "sha256": "685a82c18b381f1cd29831490e4c356e61dbeac2d86803babc115cd6a4a845db"
+    }
+  ],
+  "unresolved_external": [],
+  "layers": [
+    "assets/assembly_261110/usd/robot.usd",
+    "assets/assembly_261110/usd/configuration/robot_base.usd",
+    "assets/assembly_261110/usd/configuration/robot_physics.usd",
+    "assets/assembly_261110/usd/configuration/robot_robot.usd",
+    "assets/assembly_261110/usd/configuration/robot_sensor.usd"
+  ],
+  "assets": [],
+  "unresolved": [
+    "OmniPBR.mdl"
+  ],
+  "passed": true,
+  "physics_steps": 0,
+  "ppo_steps": 0
+}

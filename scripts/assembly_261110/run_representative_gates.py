@@ -43,4 +43,8 @@ for cmd,logname in [
  with (P/logname).open('w') as log:r=subprocess.run(cmd,env=env,stdout=log,stderr=subprocess.STDOUT,timeout=300)
  print('GATE',logname,r.returncode,flush=True)
  assert r.returncode==0,logname
+for row in rows:
+ assert json.loads((P/'motions50'/(row['clip']+'_cpu_audit.json')).read_text())['passed_cpu']
+ assert json.loads((P/'motions50'/(row['clip']+'_isaac_audit.json')).read_text())['passed']
+assert json.loads((P/'representative_motion_isaac_audit.json').read_text())['passed']
 print('REPRESENTATIVE_PIPELINE_FINISHED_PPO_0',flush=True)
