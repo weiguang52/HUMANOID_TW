@@ -1,0 +1,781 @@
+{
+  "passed": true,
+  "clips": [
+    {
+      "clip": "000113",
+      "minimum_all_colliders_z_m": 1.0286338486594632e-06,
+      "passed": true,
+      "colliders": [
+        {
+          "collider": "/Assembly_261110_ik/base_link/collisions/base_link/node_STL_BINARY_/mesh",
+          "body": "base_link",
+          "minimum_z_m": 0.22935841232438367,
+          "points": 59286
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hip_linkage/collisions/Lhip_Link/node_STL_BINARY_/mesh",
+          "body": "left_hip_linkage",
+          "minimum_z_m": 0.2356708884950713,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_thigh/collisions/Lleg_Link/node_STL_BINARY_/mesh",
+          "body": "left_thigh",
+          "minimum_z_m": 0.1589066708064717,
+          "points": 43950
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_knee_linkage/collisions/Lleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_knee_linkage",
+          "minimum_z_m": 0.1330739492279414,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_calf/collisions/Lknee_Link/node_STL_BINARY_/mesh",
+          "body": "left_calf",
+          "minimum_z_m": 0.08261487719636475,
+          "points": 32622
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_ankle/collisions/Lcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_ankle",
+          "minimum_z_m": 0.02727932995557515,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot/collisions/Lankle_Link/node_STL_BINARY_/mesh",
+          "body": "left_foot",
+          "minimum_z_m": 0.008773051984022156,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box/box",
+          "body": "left_foot_terminal",
+          "minimum_z_m": 0.0006837770261044918,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hip_linkage/collisions/Rhip_Link/node_STL_BINARY_/mesh",
+          "body": "right_hip_linkage",
+          "minimum_z_m": 0.23539804223449928,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_thigh/collisions/Rleg_Link/node_STL_BINARY_/mesh",
+          "body": "right_thigh",
+          "minimum_z_m": 0.15933407952765047,
+          "points": 32958
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_knee_linkage/collisions/Rleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_knee_linkage",
+          "minimum_z_m": 0.13302930877924388,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_calf/collisions/Rknee_Link/node_STL_BINARY_/mesh",
+          "body": "right_calf",
+          "minimum_z_m": 0.08247948708047562,
+          "points": 26478
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_ankle/collisions/Rcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_ankle",
+          "minimum_z_m": 0.027386848395592175,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot/collisions/Rankle_Link/node_STL_BINARY_/mesh",
+          "body": "right_foot",
+          "minimum_z_m": 0.008939189753191145,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box/box",
+          "body": "right_foot_terminal",
+          "minimum_z_m": 1.0286338486594632e-06,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist/collisions/waist_t_Link/node_STL_BINARY_/mesh",
+          "body": "waist",
+          "minimum_z_m": 0.26669510612699115,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist_gearbox/collisions/waist_s_Link/node_STL_BINARY_/mesh",
+          "body": "waist_gearbox",
+          "minimum_z_m": 0.30515310168452675,
+          "points": 2316
+        },
+        {
+          "collider": "/Assembly_261110_ik/chest/collisions/waist_Link/node_STL_BINARY_/mesh",
+          "body": "chest",
+          "minimum_z_m": 0.30050834402362464,
+          "points": 124479
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_shoulder_linkage/collisions/Lshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "left_shoulder_linkage",
+          "minimum_z_m": 0.35753399810650466,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_upper_arm/collisions/LU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_upper_arm",
+          "minimum_z_m": 0.30851435770445157,
+          "points": 35190
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_elbow_linkage/collisions/LU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_elbow_linkage",
+          "minimum_z_m": 0.28911147579416696,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_force_arm/collisions/Lelbow_Link/node_STL_BINARY_/mesh",
+          "body": "left_force_arm",
+          "minimum_z_m": 0.26798759730799754,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hand/collisions/LS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_hand",
+          "minimum_z_m": 0.1933381147910363,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck/collisions/neck_t_Link/node_STL_BINARY_/mesh",
+          "body": "neck",
+          "minimum_z_m": 0.36410067403221713,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck_linkage/collisions/neck_Link/node_STL_BINARY_/mesh",
+          "body": "neck_linkage",
+          "minimum_z_m": 0.38213571182565315,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/head/collisions/head_Link/node_STL_BINARY_/mesh",
+          "body": "head",
+          "minimum_z_m": 0.3951764185353898,
+          "points": 122019
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_shoulder_linkage/collisions/Rshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "right_shoulder_linkage",
+          "minimum_z_m": 0.358494661910805,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_upper_arm/collisions/RU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_upper_arm",
+          "minimum_z_m": 0.30974860049696284,
+          "points": 29832
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_elbow_linkage/collisions/RU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_elbow_linkage",
+          "minimum_z_m": 0.2899823342719804,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_force_arm/collisions/Relbow_Link/node_STL_BINARY_/mesh",
+          "body": "right_force_arm",
+          "minimum_z_m": 0.26890162379102056,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hand/collisions/RS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_hand",
+          "minimum_z_m": 0.19223019912403141,
+          "points": 12000
+        }
+      ]
+    },
+    {
+      "clip": "000672",
+      "minimum_all_colliders_z_m": 9.834268734337098e-07,
+      "passed": true,
+      "colliders": [
+        {
+          "collider": "/Assembly_261110_ik/base_link/collisions/base_link/node_STL_BINARY_/mesh",
+          "body": "base_link",
+          "minimum_z_m": 0.18009576946397107,
+          "points": 59286
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hip_linkage/collisions/Lhip_Link/node_STL_BINARY_/mesh",
+          "body": "left_hip_linkage",
+          "minimum_z_m": 0.1794509361295668,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_thigh/collisions/Lleg_Link/node_STL_BINARY_/mesh",
+          "body": "left_thigh",
+          "minimum_z_m": 0.14750020275453118,
+          "points": 43950
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_knee_linkage/collisions/Lleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_knee_linkage",
+          "minimum_z_m": 0.13791826254043765,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_calf/collisions/Lknee_Link/node_STL_BINARY_/mesh",
+          "body": "left_calf",
+          "minimum_z_m": 0.08794726772324407,
+          "points": 32622
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_ankle/collisions/Lcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_ankle",
+          "minimum_z_m": 0.032972390905591814,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot/collisions/Lankle_Link/node_STL_BINARY_/mesh",
+          "body": "left_foot",
+          "minimum_z_m": 0.014303714104330002,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box/box",
+          "body": "left_foot_terminal",
+          "minimum_z_m": 0.0066600328228999806,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hip_linkage/collisions/Rhip_Link/node_STL_BINARY_/mesh",
+          "body": "right_hip_linkage",
+          "minimum_z_m": 0.17954808757581917,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_thigh/collisions/Rleg_Link/node_STL_BINARY_/mesh",
+          "body": "right_thigh",
+          "minimum_z_m": 0.14314644698129564,
+          "points": 32958
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_knee_linkage/collisions/Rleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_knee_linkage",
+          "minimum_z_m": 0.13239864453988645,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_calf/collisions/Rknee_Link/node_STL_BINARY_/mesh",
+          "body": "right_calf",
+          "minimum_z_m": 0.0828456240487088,
+          "points": 26478
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_ankle/collisions/Rcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_ankle",
+          "minimum_z_m": 0.027905214011415963,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot/collisions/Rankle_Link/node_STL_BINARY_/mesh",
+          "body": "right_foot",
+          "minimum_z_m": 0.009773948845663846,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box/box",
+          "body": "right_foot_terminal",
+          "minimum_z_m": 9.834268734337098e-07,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist/collisions/waist_t_Link/node_STL_BINARY_/mesh",
+          "body": "waist",
+          "minimum_z_m": 0.21743247745294442,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist_gearbox/collisions/waist_s_Link/node_STL_BINARY_/mesh",
+          "body": "waist_gearbox",
+          "minimum_z_m": 0.25571274553678586,
+          "points": 2316
+        },
+        {
+          "collider": "/Assembly_261110_ik/chest/collisions/waist_Link/node_STL_BINARY_/mesh",
+          "body": "chest",
+          "minimum_z_m": 0.2511370595738679,
+          "points": 124479
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_shoulder_linkage/collisions/Lshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "left_shoulder_linkage",
+          "minimum_z_m": 0.3077594276823953,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_upper_arm/collisions/LU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_upper_arm",
+          "minimum_z_m": 0.25998877465490405,
+          "points": 35190
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_elbow_linkage/collisions/LU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_elbow_linkage",
+          "minimum_z_m": 0.24127820091976815,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_force_arm/collisions/Lelbow_Link/node_STL_BINARY_/mesh",
+          "body": "left_force_arm",
+          "minimum_z_m": 0.22457467137289036,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hand/collisions/LS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_hand",
+          "minimum_z_m": 0.1767894764710801,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck/collisions/neck_t_Link/node_STL_BINARY_/mesh",
+          "body": "neck",
+          "minimum_z_m": 0.3145582676409819,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck_linkage/collisions/neck_Link/node_STL_BINARY_/mesh",
+          "body": "neck_linkage",
+          "minimum_z_m": 0.3316374826714479,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/head/collisions/head_Link/node_STL_BINARY_/mesh",
+          "body": "head",
+          "minimum_z_m": 0.3423976666980982,
+          "points": 122019
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_shoulder_linkage/collisions/Rshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "right_shoulder_linkage",
+          "minimum_z_m": 0.3084088241545826,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_upper_arm/collisions/RU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_upper_arm",
+          "minimum_z_m": 0.2597723164738936,
+          "points": 29832
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_elbow_linkage/collisions/RU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_elbow_linkage",
+          "minimum_z_m": 0.2402668767527903,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_force_arm/collisions/Relbow_Link/node_STL_BINARY_/mesh",
+          "body": "right_force_arm",
+          "minimum_z_m": 0.22426085214334923,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hand/collisions/RS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_hand",
+          "minimum_z_m": 0.17877797292906517,
+          "points": 12000
+        }
+      ]
+    },
+    {
+      "clip": "000433",
+      "minimum_all_colliders_z_m": 1.040251569484757e-06,
+      "passed": true,
+      "colliders": [
+        {
+          "collider": "/Assembly_261110_ik/base_link/collisions/base_link/node_STL_BINARY_/mesh",
+          "body": "base_link",
+          "minimum_z_m": 0.2339321151365785,
+          "points": 59286
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hip_linkage/collisions/Lhip_Link/node_STL_BINARY_/mesh",
+          "body": "left_hip_linkage",
+          "minimum_z_m": 0.24022477757671895,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_thigh/collisions/Lleg_Link/node_STL_BINARY_/mesh",
+          "body": "left_thigh",
+          "minimum_z_m": 0.16360143135115007,
+          "points": 43950
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_knee_linkage/collisions/Lleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_knee_linkage",
+          "minimum_z_m": 0.13779306461202254,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_calf/collisions/Lknee_Link/node_STL_BINARY_/mesh",
+          "body": "left_calf",
+          "minimum_z_m": 0.087368690167359,
+          "points": 32622
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_ankle/collisions/Lcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_ankle",
+          "minimum_z_m": 0.031758075358774486,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot/collisions/Lankle_Link/node_STL_BINARY_/mesh",
+          "body": "left_foot",
+          "minimum_z_m": 0.013666157260895814,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box/box",
+          "body": "left_foot_terminal",
+          "minimum_z_m": 0.0026899168306814374,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hip_linkage/collisions/Rhip_Link/node_STL_BINARY_/mesh",
+          "body": "right_hip_linkage",
+          "minimum_z_m": 0.23990799303069588,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_thigh/collisions/Rleg_Link/node_STL_BINARY_/mesh",
+          "body": "right_thigh",
+          "minimum_z_m": 0.163566331703008,
+          "points": 32958
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_knee_linkage/collisions/Rleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_knee_linkage",
+          "minimum_z_m": 0.1377080857729522,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_calf/collisions/Rknee_Link/node_STL_BINARY_/mesh",
+          "body": "right_calf",
+          "minimum_z_m": 0.08707749782153419,
+          "points": 26478
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_ankle/collisions/Rcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_ankle",
+          "minimum_z_m": 0.03229818564941786,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot/collisions/Rankle_Link/node_STL_BINARY_/mesh",
+          "body": "right_foot",
+          "minimum_z_m": 0.014862552975286575,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box/box",
+          "body": "right_foot_terminal",
+          "minimum_z_m": 1.040251569484757e-06,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist/collisions/waist_t_Link/node_STL_BINARY_/mesh",
+          "body": "waist",
+          "minimum_z_m": 0.2712688086119961,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist_gearbox/collisions/waist_s_Link/node_STL_BINARY_/mesh",
+          "body": "waist_gearbox",
+          "minimum_z_m": 0.3095028482151578,
+          "points": 2316
+        },
+        {
+          "collider": "/Assembly_261110_ik/chest/collisions/waist_Link/node_STL_BINARY_/mesh",
+          "body": "chest",
+          "minimum_z_m": 0.3051268886484336,
+          "points": 124479
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_shoulder_linkage/collisions/Lshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "left_shoulder_linkage",
+          "minimum_z_m": 0.3590240952314611,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_upper_arm/collisions/LU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_upper_arm",
+          "minimum_z_m": 0.31282781661687237,
+          "points": 35190
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_elbow_linkage/collisions/LU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_elbow_linkage",
+          "minimum_z_m": 0.29521418686031387,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_force_arm/collisions/Lelbow_Link/node_STL_BINARY_/mesh",
+          "body": "left_force_arm",
+          "minimum_z_m": 0.27363357266578486,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hand/collisions/LS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_hand",
+          "minimum_z_m": 0.19584585629005985,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck/collisions/neck_t_Link/node_STL_BINARY_/mesh",
+          "body": "neck",
+          "minimum_z_m": 0.36795018522271017,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck_linkage/collisions/neck_Link/node_STL_BINARY_/mesh",
+          "body": "neck_linkage",
+          "minimum_z_m": 0.38474822290197946,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/head/collisions/head_Link/node_STL_BINARY_/mesh",
+          "body": "head",
+          "minimum_z_m": 0.39597490189523626,
+          "points": 122019
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_shoulder_linkage/collisions/Rshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "right_shoulder_linkage",
+          "minimum_z_m": 0.3624324965555411,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_upper_arm/collisions/RU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_upper_arm",
+          "minimum_z_m": 0.314373703050579,
+          "points": 29832
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_elbow_linkage/collisions/RU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_elbow_linkage",
+          "minimum_z_m": 0.2949858739256611,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_force_arm/collisions/Relbow_Link/node_STL_BINARY_/mesh",
+          "body": "right_force_arm",
+          "minimum_z_m": 0.2735989219493278,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hand/collisions/RS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_hand",
+          "minimum_z_m": 0.1960832315246649,
+          "points": 12000
+        }
+      ]
+    },
+    {
+      "clip": "000071",
+      "minimum_all_colliders_z_m": 1.0307568794245409e-06,
+      "passed": true,
+      "colliders": [
+        {
+          "collider": "/Assembly_261110_ik/base_link/collisions/base_link/node_STL_BINARY_/mesh",
+          "body": "base_link",
+          "minimum_z_m": 0.22654543071885389,
+          "points": 59286
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hip_linkage/collisions/Lhip_Link/node_STL_BINARY_/mesh",
+          "body": "left_hip_linkage",
+          "minimum_z_m": 0.23106958765962915,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_thigh/collisions/Lleg_Link/node_STL_BINARY_/mesh",
+          "body": "left_thigh",
+          "minimum_z_m": 0.1568941467030424,
+          "points": 43950
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_knee_linkage/collisions/Lleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_knee_linkage",
+          "minimum_z_m": 0.13146400655461174,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_calf/collisions/Lknee_Link/node_STL_BINARY_/mesh",
+          "body": "left_calf",
+          "minimum_z_m": 0.08159504487265853,
+          "points": 32622
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_ankle/collisions/Lcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_ankle",
+          "minimum_z_m": 0.02744103429001455,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot/collisions/Lankle_Link/node_STL_BINARY_/mesh",
+          "body": "left_foot",
+          "minimum_z_m": 0.008541399357453267,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box/box",
+          "body": "left_foot_terminal",
+          "minimum_z_m": 1.0307568794245409e-06,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hip_linkage/collisions/Rhip_Link/node_STL_BINARY_/mesh",
+          "body": "right_hip_linkage",
+          "minimum_z_m": 0.23248072735660963,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_thigh/collisions/Rleg_Link/node_STL_BINARY_/mesh",
+          "body": "right_thigh",
+          "minimum_z_m": 0.15832636790829469,
+          "points": 32958
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_knee_linkage/collisions/Rleg_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_knee_linkage",
+          "minimum_z_m": 0.1340715512794568,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_calf/collisions/Rknee_Link/node_STL_BINARY_/mesh",
+          "body": "right_calf",
+          "minimum_z_m": 0.08191577041104586,
+          "points": 26478
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_ankle/collisions/Rcalf_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_ankle",
+          "minimum_z_m": 0.027099600197971203,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot/collisions/Rankle_Link/node_STL_BINARY_/mesh",
+          "body": "right_foot",
+          "minimum_z_m": 0.00822333357570814,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box/box",
+          "body": "right_foot_terminal",
+          "minimum_z_m": 0.0003918957705953668,
+          "points": 8
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist/collisions/waist_t_Link/node_STL_BINARY_/mesh",
+          "body": "waist",
+          "minimum_z_m": 0.26388212404948,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/waist_gearbox/collisions/waist_s_Link/node_STL_BINARY_/mesh",
+          "body": "waist_gearbox",
+          "minimum_z_m": 0.3011209357633279,
+          "points": 2316
+        },
+        {
+          "collider": "/Assembly_261110_ik/chest/collisions/waist_Link/node_STL_BINARY_/mesh",
+          "body": "chest",
+          "minimum_z_m": 0.29699770173215695,
+          "points": 124479
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_shoulder_linkage/collisions/Lshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "left_shoulder_linkage",
+          "minimum_z_m": 0.35570536512916584,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_upper_arm/collisions/LU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_upper_arm",
+          "minimum_z_m": 0.31076962425307986,
+          "points": 35190
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_elbow_linkage/collisions/LU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "left_elbow_linkage",
+          "minimum_z_m": 0.2928401839020082,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_force_arm/collisions/Lelbow_Link/node_STL_BINARY_/mesh",
+          "body": "left_force_arm",
+          "minimum_z_m": 0.2723490539561026,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/left_hand/collisions/LS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "left_hand",
+          "minimum_z_m": 0.20137375096467292,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck/collisions/neck_t_Link/node_STL_BINARY_/mesh",
+          "body": "neck",
+          "minimum_z_m": 0.35846768797234996,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/neck_linkage/collisions/neck_Link/node_STL_BINARY_/mesh",
+          "body": "neck_linkage",
+          "minimum_z_m": 0.3759430105033249,
+          "points": 11997
+        },
+        {
+          "collider": "/Assembly_261110_ik/head/collisions/head_Link/node_STL_BINARY_/mesh",
+          "body": "head",
+          "minimum_z_m": 0.3888034480262506,
+          "points": 122019
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_shoulder_linkage/collisions/Rshoulder_Link/node_STL_BINARY_/mesh",
+          "body": "right_shoulder_linkage",
+          "minimum_z_m": 0.3499387198318301,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_upper_arm/collisions/RU_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_upper_arm",
+          "minimum_z_m": 0.30196618726619384,
+          "points": 29832
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_elbow_linkage/collisions/RU_arm_t_Link/node_STL_BINARY_/mesh",
+          "body": "right_elbow_linkage",
+          "minimum_z_m": 0.2850513003202052,
+          "points": 6894
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_force_arm/collisions/Relbow_Link/node_STL_BINARY_/mesh",
+          "body": "right_force_arm",
+          "minimum_z_m": 0.2622319478080281,
+          "points": 12000
+        },
+        {
+          "collider": "/Assembly_261110_ik/right_hand/collisions/RS_arm_Link/node_STL_BINARY_/mesh",
+          "body": "right_hand",
+          "minimum_z_m": 0.18355991497290214,
+          "points": 12000
+        }
+      ]
+    }
+  ],
+  "collider_count": 31,
+  "scope": "All authored collision mesh vertices / cube corners transformed relative to owning rigid bodies then by actual first-frame Isaac FK. For convex-hull cooking, extrema equal the authored-point extrema. No exact cooked PhysX contact query or later-frame collision-free claim.",
+  "physics_steps": 0,
+  "ppo_steps": 0
+}

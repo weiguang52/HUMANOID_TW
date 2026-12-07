@@ -12,10 +12,10 @@ no numerical passing threshold has been invented.
 | Native dependencies / CTest |447 production meshes plus531 original policy/test files restored with blob hashes. Full23/23 CTest pass,79.98s. Original313-pair policy retained. |
 | Four actual clips |000113/000672/000433/000071 all native exit0,0 fallback events. Frozen QP avoidance on; separate swept guard off as selected profile requires. This is not full-motion collision certification or driver execution. |
 |50Hz motion FK|200/498/103/330 frames,1131 total x31 bodies. Pinocchio/TBC MuJoCo/Isaac pass1e-5m/1e-4rad gates. Isaac maxima3.092e-7m,3.368e-6rad. Mapping/export clipped_fraction0; ankle roll0. |
-| Initial sole height |Actual first-frame minima about0.984-1.041 micrometres above ground. Single initial grounding translation only. |
+| Initial sole height |All31 actual USD collider mesh-vertex/box-corner bounds at the first-frame FK are nonnegative, minima0.983-1.041 micrometres. Single initial grounding translation only. See initial_all_collider_heights.json. |
 | USD publication |Five LFS payloads independently read back with exact SHA256/size; pointers committed. USD layer/external geometry dependencies checked; installed SDK OmniPBR availability checked, not shader compilation. |
-| Actuator interface |Exact formula/saturation and10ms command/5ms sensor tests pass, actual PhysX armature/friction getters checked. |
-| Actual dynamics |All30 pulse cases and16 mirror pairs measured; static2s support Fz8.86124295N vs weight8.86124230N. Original boundary max position difference0.022335rad (1.280deg), interior0.003869rad (0.222deg). These are residuals for review, not exact equivalence. |
+| Actuator interface |Exact formula/saturation and10ms command/5ms sensor tests pass, actual PhysX armature/friction getters checked. Replay of1.8million recorded torque samples matches the same delayed DC law; max error1.11e-16Nm(MuJoCo),6.64e-8Nm(Isaac), within arithmetic roundoff. See actual_motor_law_replay.json. |
+| Actual dynamics |All30 pulse cases and16 mirror pairs measured; static2s support Fz8.86124295N vs weight8.86124230N; tail joint RMSE0.000755rad and max0.002294rad (right ankle pitch), final root-height difference1.055mm. Original boundary max position difference0.022335rad (1.280deg), interior0.003869rad (0.222deg). These are residuals for review, not exact equivalence. |
 
 [Current audit](stage0_current_audit.json) contains actual exported-NPZ checks,
 all4 CPU comparisons, hashes and remaining acceptance questions.

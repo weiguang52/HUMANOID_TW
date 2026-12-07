@@ -170,6 +170,7 @@
       ]
     }
   ],
+  "initial_all_31_colliders_passed": true,
   "usd_all_five_independent_remote_hashes_verified": true,
   "geometry_and_inertial_audit_passed": true,
   "static_support": {
@@ -181,7 +182,57 @@
     "weight_N": 8.861242303911528,
     "final_root_z_m": 0.27263298630714417,
     "finite": true,
-    "scope": "Actual floating-base nominal hold, same initial state/targets, force sensor on both terminal feet; report actual errors, not policy training"
+    "scope": "Actual floating-base nominal hold, same initial state/targets, force sensor on both terminal feet; report actual errors, not policy training",
+    "tail_joint_cross_engine_rmse_rad": 0.0007547285410190188,
+    "tail_joint_cross_engine_max_abs_rad": 0.0022943659277450124,
+    "tail_worst_joint": "right_ankle_pitch_joint",
+    "root_height_cross_engine_final_abs_m": 0.0010551374194763263
+  },
+  "actual_motor_law_replay": {
+    "passed": true,
+    "checks": [
+      {
+        "protocol": "servo_steps30",
+        "engine": "mujoco",
+        "torque_samples": 450000,
+        "max_law_error_Nm": 8.326672684688674e-17,
+        "arithmetic_roundoff_bound_Nm": 1.179623474923573e-14,
+        "max_cap_excess_Nm": 0.0,
+        "passed": true
+      },
+      {
+        "protocol": "servo_steps30",
+        "engine": "isaac",
+        "torque_samples": 450000,
+        "max_law_error_Nm": 6.474769603803665e-08,
+        "arithmetic_roundoff_bound_Nm": 6.3281209267868524e-06,
+        "max_cap_excess_Nm": 2.384185793236071e-08,
+        "passed": true
+      },
+      {
+        "protocol": "servo_steps30_interior",
+        "engine": "mujoco",
+        "torque_samples": 450000,
+        "max_law_error_Nm": 1.1102230246251565e-16,
+        "arithmetic_roundoff_bound_Nm": 1.9866420372425394e-14,
+        "max_cap_excess_Nm": 0.0,
+        "passed": true
+      },
+      {
+        "protocol": "servo_steps30_interior",
+        "engine": "isaac",
+        "torque_samples": 450000,
+        "max_law_error_Nm": 6.635047888892132e-08,
+        "arithmetic_roundoff_bound_Nm": 1.0648785563522136e-05,
+        "max_cap_excess_Nm": 2.384185793236071e-08,
+        "passed": true
+      }
+    ],
+    "command_delay_ticks": 10,
+    "dt_s": 0.001,
+    "scope": "Actual recorded motor torque replay at pre-step q/v with10ms command delay and name-based stall caps. Controller5ms sensing is a separate interface test; internal motor feedback is instantaneous per TBC. Does not assert identical physics-engine trajectories.",
+    "physics_steps_added": 0,
+    "ppo_steps": 0
   },
   "dynamic_position_max_abs_rad": {
     "original_zero_boundary": 0.022335373763966073,

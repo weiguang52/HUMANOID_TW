@@ -7,5 +7,9 @@
   "weight_N": 8.861242303911528,
   "final_root_z_m": 0.27263298630714417,
   "finite": true,
-  "scope": "Actual floating-base nominal hold, same initial state/targets, force sensor on both terminal feet; report actual errors, not policy training"
+  "scope": "Actual floating-base nominal hold, same initial state/targets, force sensor on both terminal feet; report actual errors, not policy training",
+  "tail_joint_cross_engine_rmse_rad": 0.0007547285410190188,
+  "tail_joint_cross_engine_max_abs_rad": 0.0022943659277450124,
+  "tail_worst_joint": "right_ankle_pitch_joint",
+  "root_height_cross_engine_final_abs_m": 0.0010551374194763263
 }

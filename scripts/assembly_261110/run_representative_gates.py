@@ -48,7 +48,8 @@ else:
 for cmd,logname in [
  ([str(isaac),str(ROOT/'scripts/assembly_261110/pin_motion_fk.py')],'pin_motion_fk.log'),
  *[([str(cpu),str(ROOT/'scripts/assembly_261110/audit_motion_cpu_fk.py'),x['clip']],x['clip']+'_cpu_motion_fk.log') for x in rows],
- ([str(isaac),str(ROOT/'scripts/assembly_261110/export_motion_isaac_fk.py')],'representative_motion_isaac.log')]:
+ ([str(isaac),str(ROOT/'scripts/assembly_261110/export_motion_isaac_fk.py')],'representative_motion_isaac.log'),
+ ([str(isaac),str(ROOT/'scripts/assembly_261110/audit_initial_collision_heights.py')],'initial_all_colliders.log')]:
  with (P/logname).open('w') as log:r=subprocess.run(cmd,env=env,stdout=log,stderr=subprocess.STDOUT,timeout=300)
  print('GATE',logname,r.returncode,flush=True)
  assert r.returncode==0,logname
@@ -56,4 +57,5 @@ for row in rows:
  assert json.loads((P/'motions50'/(row['clip']+'_cpu_audit.json')).read_text())['passed_cpu']
  assert json.loads((P/'motions50'/(row['clip']+'_isaac_audit.json')).read_text())['passed']
 assert json.loads((P/'representative_motion_isaac_audit.json').read_text())['passed']
+assert json.loads((P/'initial_all_collider_heights.json').read_text())['passed']
 print('REPRESENTATIVE_PIPELINE_FINISHED_PPO_0',flush=True)
