@@ -1,0 +1,22 @@
+{
+  "status": "incomplete_resource_transport",
+  "collision_commit": "43187af3fddf6bf0749723c411bd0d1622859671",
+  "verified_files": 445,
+  "required_files": 447,
+  "missing": [
+    "models/Assembly_261110/meshes/head_Link_bounded05.stl",
+    "models/Assembly_261110/meshes/waist_Link_bounded05.stl"
+  ],
+  "stopped_repeating_route": true,
+  "actual_ctest": {
+    "total": 23,
+    "passed": 20,
+    "failed": [
+      "self_collision_guard",
+      "collision_linearization",
+      "certified_guard_stream"
+    ]
+  },
+  "representative_pipeline": "implemented, syntax checked; not executed because complete collision-resource guard correctly blocks it",
+  "ppo_steps": 0
+}

@@ -1,0 +1,328 @@
+{
+  "repository": "weiguang52/tw_retargeting",
+  "commit": "14a9a99391fd279703379105a0b4661afea527f1",
+  "tree": [
+    {
+      "path": "IKRetargeting_V3/tools/audit_guard_rates.py",
+      "type": "blob",
+      "sha": "c5641390e5a87710283047245aeb5fbb1150e0db"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/audit_nominal_contacts.py",
+      "type": "blob",
+      "sha": "028fa7a200aa82cc47816dee24904c2c6be7d9c8"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/audit_output_limits.py",
+      "type": "blob",
+      "sha": "1f5ce10067a5f14b642c1b80bf66e364d5ec504b"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/audit_output_recovery.py",
+      "type": "blob",
+      "sha": "d99a79bf3ae4395b046720bbb4f2944872d8613e"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/compact_obj_meshes.py",
+      "type": "blob",
+      "sha": "c87654d52d8c55b944fcab17abdf5701b484ce22"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/config_profile.py",
+      "type": "blob",
+      "sha": "9e5dd9257d45d3fa2be5579d283c2c671d7eeee5"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/evaluate_clearance.py",
+      "type": "blob",
+      "sha": "432e504e27caacb7ebd31fe7a782f69e51b77369"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/evaluate_diagnostics.py",
+      "type": "blob",
+      "sha": "78faf1f909a57942cc063ec7b98dcd1eaefceb34"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/evaluate_guard.py",
+      "type": "blob",
+      "sha": "1a68b97f81b20ae1404c51f753373a1db1ada62a"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/guard_metrics.py",
+      "type": "blob",
+      "sha": "5ed7370fdd91d18a0fc6aabe994205fb343b0a93"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/prepare_assembly_261110.py",
+      "type": "blob",
+      "sha": "6ff6a153ef32b31007e530f967bcc39fb1807e65"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/probe_sector_feasibility.py",
+      "type": "blob",
+      "sha": "4c36487b9276d8de01ba7fe9de09f5211cddd484"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/regress_sector_geometry.py",
+      "type": "blob",
+      "sha": "726fffe25582e5cc8d437101d4ec28ec06df802f"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_assembly_v3_review.py",
+      "type": "blob",
+      "sha": "b5ee6669b2bba40abc8871bc540dba1aecbff2fa"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_comparisons.py",
+      "type": "blob",
+      "sha": "50e24957763b4d9ec0a3e73a7cd13a99d731ac2f"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_diagnostic_triplets.py",
+      "type": "blob",
+      "sha": "cceb02bad42f86ff68ccb3f9580a3d59777747a5"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_wrist_tracking.py",
+      "type": "blob",
+      "sha": "fea31eba3bca1c9a5b94ee9508c9277814874d92"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/review_interruptions.py",
+      "type": "blob",
+      "sha": "98679c3edc66f0e3661c2d1b4f44486aaeaafcb7"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/run_diagnostic.py",
+      "type": "blob",
+      "sha": "ecc9ce8e0476661b9f3379cb0844f525ac03c6e9"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/run_guard_batch_review.py",
+      "type": "blob",
+      "sha": "35e065db6ecf2e72ad20d2534ef5e08d14bc46f5"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/run_selected.py",
+      "type": "blob",
+      "sha": "3c7b3b25a792d0aa35cf57e1549bdc2e94a4cafb"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/runtime_sdk.py",
+      "type": "blob",
+      "sha": "fdb4a6ec11358a4042d20ddb40d1d8fdb99fe197"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/simulated_executor.py",
+      "type": "blob",
+      "sha": "d30fa58fa182a04faf2efcde5fe50a67104ddf9d"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/summarize_guard_review.py",
+      "type": "blob",
+      "sha": "5edfdc34bff6d56e508c712a2300a048cc1c1a87"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/test_guard_batch_configuration.py",
+      "type": "blob",
+      "sha": "253800c49ac9c094c51dd7444f555de0996083f8"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/test_guard_rates.py",
+      "type": "blob",
+      "sha": "93c3915211d00d8d397fbe85f61d612a4133eb9f"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/test_source_timing.py",
+      "type": "blob",
+      "sha": "56859e006dbefe3051e6f2d8e99c1b0cca7b8293"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/validate_assembly_261110.py",
+      "type": "blob",
+      "sha": "c21898f3729f9f1dc4c60304e9ce86e2273c98ea"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/validate_assembly_axis_geometry.py",
+      "type": "blob",
+      "sha": "7197d22fc47f433d0f3e2ae6a7a45960158887ec"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/validate_standalone.py",
+      "type": "blob",
+      "sha": "3b6729fa88080b0409c642d2f7e89bee238235ef"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/verify_guard_default.py",
+      "type": "blob",
+      "sha": "479a4efb7e0010ccef90a3cdf78037359463336e"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/waist_zero_alignment.py",
+      "type": "blob",
+      "sha": "b3179b3166af634fbf9e8cf7490835df892e46e7"
+    }
+  ],
+  "selected_blobs": [
+    {
+      "path": "IKRetargeting_V3/tools/audit_guard_rates.py",
+      "type": "blob",
+      "sha": "c5641390e5a87710283047245aeb5fbb1150e0db"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/audit_nominal_contacts.py",
+      "type": "blob",
+      "sha": "028fa7a200aa82cc47816dee24904c2c6be7d9c8"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/audit_output_limits.py",
+      "type": "blob",
+      "sha": "1f5ce10067a5f14b642c1b80bf66e364d5ec504b"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/audit_output_recovery.py",
+      "type": "blob",
+      "sha": "d99a79bf3ae4395b046720bbb4f2944872d8613e"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/compact_obj_meshes.py",
+      "type": "blob",
+      "sha": "c87654d52d8c55b944fcab17abdf5701b484ce22"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/config_profile.py",
+      "type": "blob",
+      "sha": "9e5dd9257d45d3fa2be5579d283c2c671d7eeee5"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/evaluate_clearance.py",
+      "type": "blob",
+      "sha": "432e504e27caacb7ebd31fe7a782f69e51b77369"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/evaluate_diagnostics.py",
+      "type": "blob",
+      "sha": "78faf1f909a57942cc063ec7b98dcd1eaefceb34"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/evaluate_guard.py",
+      "type": "blob",
+      "sha": "1a68b97f81b20ae1404c51f753373a1db1ada62a"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/guard_metrics.py",
+      "type": "blob",
+      "sha": "5ed7370fdd91d18a0fc6aabe994205fb343b0a93"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/prepare_assembly_261110.py",
+      "type": "blob",
+      "sha": "6ff6a153ef32b31007e530f967bcc39fb1807e65"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/probe_sector_feasibility.py",
+      "type": "blob",
+      "sha": "4c36487b9276d8de01ba7fe9de09f5211cddd484"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/regress_sector_geometry.py",
+      "type": "blob",
+      "sha": "726fffe25582e5cc8d437101d4ec28ec06df802f"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_assembly_v3_review.py",
+      "type": "blob",
+      "sha": "b5ee6669b2bba40abc8871bc540dba1aecbff2fa"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_comparisons.py",
+      "type": "blob",
+      "sha": "50e24957763b4d9ec0a3e73a7cd13a99d731ac2f"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_diagnostic_triplets.py",
+      "type": "blob",
+      "sha": "cceb02bad42f86ff68ccb3f9580a3d59777747a5"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/render_wrist_tracking.py",
+      "type": "blob",
+      "sha": "fea31eba3bca1c9a5b94ee9508c9277814874d92"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/review_interruptions.py",
+      "type": "blob",
+      "sha": "98679c3edc66f0e3661c2d1b4f44486aaeaafcb7"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/run_diagnostic.py",
+      "type": "blob",
+      "sha": "ecc9ce8e0476661b9f3379cb0844f525ac03c6e9"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/run_guard_batch_review.py",
+      "type": "blob",
+      "sha": "35e065db6ecf2e72ad20d2534ef5e08d14bc46f5"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/run_selected.py",
+      "type": "blob",
+      "sha": "3c7b3b25a792d0aa35cf57e1549bdc2e94a4cafb"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/runtime_sdk.py",
+      "type": "blob",
+      "sha": "fdb4a6ec11358a4042d20ddb40d1d8fdb99fe197"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/simulated_executor.py",
+      "type": "blob",
+      "sha": "d30fa58fa182a04faf2efcde5fe50a67104ddf9d"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/summarize_guard_review.py",
+      "type": "blob",
+      "sha": "5edfdc34bff6d56e508c712a2300a048cc1c1a87"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/test_guard_batch_configuration.py",
+      "type": "blob",
+      "sha": "253800c49ac9c094c51dd7444f555de0996083f8"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/test_guard_rates.py",
+      "type": "blob",
+      "sha": "93c3915211d00d8d397fbe85f61d612a4133eb9f"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/test_source_timing.py",
+      "type": "blob",
+      "sha": "56859e006dbefe3051e6f2d8e99c1b0cca7b8293"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/validate_assembly_261110.py",
+      "type": "blob",
+      "sha": "c21898f3729f9f1dc4c60304e9ce86e2273c98ea"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/validate_assembly_axis_geometry.py",
+      "type": "blob",
+      "sha": "7197d22fc47f433d0f3e2ae6a7a45960158887ec"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/validate_standalone.py",
+      "type": "blob",
+      "sha": "3b6729fa88080b0409c642d2f7e89bee238235ef"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/verify_guard_default.py",
+      "type": "blob",
+      "sha": "479a4efb7e0010ccef90a3cdf78037359463336e"
+    },
+    {
+      "path": "IKRetargeting_V3/tools/waist_zero_alignment.py",
+      "type": "blob",
+      "sha": "b3179b3166af634fbf9e8cf7490835df892e46e7"
+    }
+  ]
+}

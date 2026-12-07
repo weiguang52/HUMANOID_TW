@@ -198,3 +198,39 @@ Native full-target build exits0. CTest executes23 tests:19 pass,4 fail.
 Three require missing collision meshes; ik_iterations_interfaces needs pinned
 tools/runtime_sdk.py/run_selected.py not yet fetched. This is not full CTest pass.
 See native_ctest_summary.json and native_ctest.log.
+
+## 2026-12-08 resource recovery and remaining transport failure
+
+Pinned tools (32 files with Git blob hashes) are restored, and the frozen profile
+can resolve its original Collision_Detection path through a data-disk symlink.
+Full CTest rerun now passes20/23; only self_collision_guard,
+collision_linearization and certified_guard_stream fail on missing resources.
+Raw binary and a compressed response recover445/447 collision meshes with
+Git blob hash validation. Remaining pinned resources:
+- models/Assembly_261110/meshes/head_Link_bounded05.stl (13359584 bytes)
+- models/Assembly_261110/meshes/waist_Link_bounded05.stl (6659284 bytes)
+Original raw reads truncated. Compressed JSON still failed for head; a range
+probe proved raw download_url supports206 but actual ranged read later timed
+out. Stop this repeating network path and report the blocker rather than
+substitute meshes, turn off collision constraints or claim four clips passed.
+
+Prepared pin_motion_fk.py, audit_motion_cpu_fk.py, export_motion_isaac_fk.py
+and run_representative_gates.py, syntax-checked but NOT executed/validated.
+The runner requires all447 exact Git blob hashes before invoking native cpp,
+uses the frozen quality profile with guard off/QP avoidance on, and refuses
+existing output folders to preserve failed runs.
+50Hz export is explicitly fixed native solver base plus one initial sole-height
+translation; it does not claim reconstruction of human global locomotion.
+No original source angles, time, robot geometry or default training entrypoint
+are changed. representative_source_manifest.json identifies four exact source
+NPYs and their hashes. No PPO.
+
+Actual all30 position/torque traces (both boundary and interior) and corrected
+standing comparison are plotted below. The original failed standing trace is
+also shown, with its initialization cause recorded above.
+
+![Boundary positions](servo_steps30_joint_pos.png)
+![Boundary motor torque](servo_steps30_motor_torque.png)
+![Interior positions](servo_steps30_interior_joint_pos.png)
+![Interior motor torque](servo_steps30_interior_motor_torque.png)
+![Actual standing](standing_actual_comparison.png)
