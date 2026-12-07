@@ -4,21 +4,21 @@ If conda is desired please source setup_conda_env.sh in your python 3.11 conda e
 [INFO][AppLauncher]: Loading experience file: /root/gpufree-data/projects/IsaacLab/apps/isaaclab.python.headless.kit
 
 [36m========================================================================================================[0m
-[36m[1m[INFO][IsaacLab]: Logging to file: /root/gpufree-data/tmp/isaaclab/logs/isaaclab_2026-12-08_01-45-19.log[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /root/gpufree-data/tmp/isaaclab/logs/isaaclab_2026-12-08_02-00-57.log[0m
 [36m========================================================================================================[0m
 
-[33m01:45:19 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
-[33m01:45:20 [articulation.py] WARNING: Not all actuators are configured! Total number of actuated joints not equal to number of joints available: 0 != 30.[0m
+[33m02:00:57 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+[33m02:00:58 [articulation.py] WARNING: Not all actuators are configured! Total number of actuated joints not equal to number of joints available: 0 != 30.[0m
 MOTION_ISAAC_FK {'clip': '000113', 'frames': 200, 'fps': 50, 'clipped_fraction': 0.0, 'root_mode': 'fixed native solver base, single constant initial sole grounding translation; no human world-root reconstruction', 'root_height_m': 0.2971951378606766, 'initial_min_sole_height_m': 1.0289427407883522e-06, 'all_frame_min_sole_height_m': -0.0011026826563977927, 'checks': [{'pair': 'isaac_vs_pin_original_28', 'max_position_m': 1.7242026403692313e-07, 'max_rotation_rad': 3.0807869746776448e-06, 'passed': True}, {'pair': 'isaac_vs_pin_original_30', 'max_position_m': 1.7242026403692313e-07, 'max_rotation_rad': 3.0807869746776448e-06, 'passed': True}, {'pair': 'isaac_vs_pin_derived_30', 'max_position_m': 1.7242026403692313e-07, 'max_rotation_rad': 3.0807869746776448e-06, 'passed': True}], 'physics_steps': 0, 'ppo_steps': 0, 'passed': True}
 MOTION_ISAAC_FK {'clip': '000672', 'frames': 498, 'fps': 50, 'clipped_fraction': 0.0, 'root_mode': 'fixed native solver base, single constant initial sole grounding translation; no human world-root reconstruction', 'root_height_m': 0.24793247207073635, 'initial_min_sole_height_m': 9.83769629836831e-07, 'all_frame_min_sole_height_m': 9.83769629836831e-07, 'checks': [{'pair': 'isaac_vs_pin_original_28', 'max_position_m': 2.401127984695463e-07, 'max_rotation_rad': 2.862039712347539e-06, 'passed': True}, {'pair': 'isaac_vs_pin_original_30', 'max_position_m': 2.401127984695463e-07, 'max_rotation_rad': 2.862039712347539e-06, 'passed': True}, {'pair': 'isaac_vs_pin_derived_30', 'max_position_m': 2.401127984695463e-07, 'max_rotation_rad': 2.862039712347539e-06, 'passed': True}], 'physics_steps': 0, 'ppo_steps': 0, 'passed': True}
 MOTION_ISAAC_FK {'clip': '000433', 'frames': 103, 'fps': 50, 'clipped_fraction': 0.0, 'root_mode': 'fixed native solver base, single constant initial sole grounding translation; no human world-root reconstruction', 'root_height_m': 0.3017688506618685, 'initial_min_sole_height_m': 1.040492128900894e-06, 'all_frame_min_sole_height_m': -0.013914718456848447, 'checks': [{'pair': 'isaac_vs_pin_original_28', 'max_position_m': 3.091329019940499e-07, 'max_rotation_rad': 3.367678479435931e-06, 'passed': True}, {'pair': 'isaac_vs_pin_original_30', 'max_position_m': 3.091329019940499e-07, 'max_rotation_rad': 3.367678479435931e-06, 'passed': True}, {'pair': 'isaac_vs_pin_derived_30', 'max_position_m': 3.091329019940499e-07, 'max_rotation_rad': 3.367678479435931e-06, 'passed': True}], 'physics_steps': 0, 'ppo_steps': 0, 'passed': True}
 MOTION_ISAAC_FK {'clip': '000071', 'frames': 330, 'fps': 50, 'clipped_fraction': 0.0, 'root_mode': 'fixed native solver base, single constant initial sole grounding translation; no human world-root reconstruction', 'root_height_m': 0.2943821696703766, 'initial_min_sole_height_m': 1.0309820585134577e-06, 'all_frame_min_sole_height_m': -0.01566817417535104, 'checks': [{'pair': 'isaac_vs_pin_original_28', 'max_position_m': 1.8321942017225133e-07, 'max_rotation_rad': 3.1346866678898495e-06, 'passed': True}, {'pair': 'isaac_vs_pin_original_30', 'max_position_m': 1.8321942017225133e-07, 'max_rotation_rad': 3.1346866678898495e-06, 'passed': True}, {'pair': 'isaac_vs_pin_derived_30', 'max_position_m': 1.8321942017225133e-07, 'max_rotation_rad': 3.1346866678898495e-06, 'passed': True}], 'physics_steps': 0, 'ppo_steps': 0, 'passed': True}
 Loading user config located at: '/root/gpufree-data/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
-[Info] [carb] Logging to file: /root/gpufree-data/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261208_014513.log
-2026-12-07T17:45:14Z [372ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
-2026-12-07T17:45:14Z [1,050ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
-2026-12-07T17:45:15Z [1,395ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
-2026-12-07T17:45:18Z [5,055ms] [Warning] [carb.graphics-vulkan.plugin] Could not initialize nvperf_grfx_host library. PerfSDK disabled
+[Info] [carb] Logging to file: /root/gpufree-data/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261208_020051.log
+2026-12-07T18:00:52Z [372ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-07T18:00:52Z [1,038ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-12-07T18:00:53Z [1,385ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-07T18:00:56Z [5,189ms] [Warning] [carb.graphics-vulkan.plugin] Could not initialize nvperf_grfx_host library. PerfSDK disabled
 
 |---------------------------------------------------------------------------------------------|
 | Driver Version: 580.126.09    | Graphics API: Vulkan
@@ -37,6 +37,6 @@ Loading user config located at: '/root/gpufree-data/isaacsim/kit/data/Kit/Isaac-
 | Bare Metal Cores: 64 | Bare Metal Logical Cores: 128
 | Core Usage Quota: 14
 |---------------------------------------------------------------------------------------------|
-| Total Memory (MB): 51200 | Free Memory: 43243
+| Total Memory (MB): 51200 | Free Memory: 43178
 | Total Page/Swap (MB): 0 | Free Page/Swap: 0
 |---------------------------------------------------------------------------------------------|
