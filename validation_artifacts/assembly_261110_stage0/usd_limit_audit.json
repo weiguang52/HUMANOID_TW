@@ -1,0 +1,397 @@
+{
+  "passed": true,
+  "joint_count": 30,
+  "joints": [
+    {
+      "name": "left_hip_pitch_joint",
+      "expected_rad": [
+        -2.7925267219543457,
+        2.7925267219543457
+      ],
+      "actual_rad": [
+        -2.7925265368748184,
+        2.7925265368748184
+      ],
+      "max_error_rad": 1.8507952725954624e-07,
+      "passed": true
+    },
+    {
+      "name": "left_hip_roll_joint",
+      "expected_rad": [
+        -0.7900000214576721,
+        0.7900000214576721
+      ],
+      "actual_rad": [
+        -0.7899999726030508,
+        0.7899999726030508
+      ],
+      "max_error_rad": 4.885462134840424e-08,
+      "passed": true
+    },
+    {
+      "name": "left_hip_yaw_joint",
+      "expected_rad": [
+        -1.0499999523162842,
+        1.0499999523162842
+      ],
+      "actual_rad": [
+        -1.0499998624536335,
+        1.0499998624536335
+      ],
+      "max_error_rad": 8.986265065402677e-08,
+      "passed": true
+    },
+    {
+      "name": "left_knee_pitch_joint",
+      "expected_rad": [
+        -2.0899999141693115,
+        0.0
+      ],
+      "actual_rad": [
+        -2.0899998213301285,
+        0.0
+      ],
+      "max_error_rad": 9.283918300795335e-08,
+      "passed": true
+    },
+    {
+      "name": "left_ankle_yaw_joint",
+      "expected_rad": [
+        -0.8700000047683716,
+        0.8700000047683716
+      ],
+      "actual_rad": [
+        -0.8699999335894587,
+        0.8699999335894587
+      ],
+      "max_error_rad": 7.117891287489186e-08,
+      "passed": true
+    },
+    {
+      "name": "left_ankle_pitch_joint",
+      "expected_rad": [
+        -0.7900000214576721,
+        0.7900000214576721
+      ],
+      "actual_rad": [
+        -0.7899999726030508,
+        0.7899999726030508
+      ],
+      "max_error_rad": 4.885462134840424e-08,
+      "passed": true
+    },
+    {
+      "name": "Lfoot_joint",
+      "expected_rad": [
+        -0.79,
+        0.79
+      ],
+      "actual_rad": [
+        -0.7899999726030508,
+        0.7899999726030508
+      ],
+      "max_error_rad": 2.739694926479075e-08,
+      "passed": true
+    },
+    {
+      "name": "right_hip_pitch_joint",
+      "expected_rad": [
+        -2.7925267219543457,
+        2.7925267219543457
+      ],
+      "actual_rad": [
+        -2.7925265368748184,
+        2.7925265368748184
+      ],
+      "max_error_rad": 1.8507952725954624e-07,
+      "passed": true
+    },
+    {
+      "name": "right_hip_roll_joint",
+      "expected_rad": [
+        -0.7900000214576721,
+        0.7900000214576721
+      ],
+      "actual_rad": [
+        -0.7899999726030508,
+        0.7899999726030508
+      ],
+      "max_error_rad": 4.885462134840424e-08,
+      "passed": true
+    },
+    {
+      "name": "right_hip_yaw_joint",
+      "expected_rad": [
+        -1.0499999523162842,
+        1.0499999523162842
+      ],
+      "actual_rad": [
+        -1.0499998624536335,
+        1.0499998624536335
+      ],
+      "max_error_rad": 8.986265065402677e-08,
+      "passed": true
+    },
+    {
+      "name": "right_knee_pitch_joint",
+      "expected_rad": [
+        -2.0899999141693115,
+        0.0
+      ],
+      "actual_rad": [
+        -2.0899998213301285,
+        0.0
+      ],
+      "max_error_rad": 9.283918300795335e-08,
+      "passed": true
+    },
+    {
+      "name": "right_ankle_yaw_joint",
+      "expected_rad": [
+        -0.8700000047683716,
+        0.8700000047683716
+      ],
+      "actual_rad": [
+        -0.8699999335894587,
+        0.8699999335894587
+      ],
+      "max_error_rad": 7.117891287489186e-08,
+      "passed": true
+    },
+    {
+      "name": "right_ankle_pitch_joint",
+      "expected_rad": [
+        -0.7900000214576721,
+        0.7900000214576721
+      ],
+      "actual_rad": [
+        -0.7899999726030508,
+        0.7899999726030508
+      ],
+      "max_error_rad": 4.885462134840424e-08,
+      "passed": true
+    },
+    {
+      "name": "Rfoot_joint",
+      "expected_rad": [
+        -0.79,
+        0.79
+      ],
+      "actual_rad": [
+        -0.7899999726030508,
+        0.7899999726030508
+      ],
+      "max_error_rad": 2.739694926479075e-08,
+      "passed": true
+    },
+    {
+      "name": "waist_yaw_joint",
+      "expected_rad": [
+        -1.5700000524520874,
+        1.5700000524520874
+      ],
+      "actual_rad": [
+        -1.5699999084709084,
+        1.5699999084709084
+      ],
+      "max_error_rad": 1.439811789794021e-07,
+      "passed": true
+    },
+    {
+      "name": "waist_pitch_joint",
+      "expected_rad": [
+        -1.3962633609771729,
+        1.3962633609771729
+      ],
+      "actual_rad": [
+        -1.3962632684374092,
+        1.3962632684374092
+      ],
+      "max_error_rad": 9.253976362977312e-08,
+      "passed": true
+    },
+    {
+      "name": "waist_roll_joint",
+      "expected_rad": [
+        -0.5199999809265137,
+        0.5199999809265137
+      ],
+      "actual_rad": [
+        -0.5199999461487339,
+        0.5199999461487339
+      ],
+      "max_error_rad": 3.4777779767125594e-08,
+      "passed": true
+    },
+    {
+      "name": "left_shoulder_pitch_joint",
+      "expected_rad": [
+        -2.96705961227417,
+        0.7853981852531433
+      ],
+      "actual_rad": [
+        -2.967059462074251,
+        0.7853981633974483
+      ],
+      "max_error_rad": 1.5019991872478045e-07,
+      "passed": true
+    },
+    {
+      "name": "left_shoulder_roll_joint",
+      "expected_rad": [
+        -2.7925267219543457,
+        0.0
+      ],
+      "actual_rad": [
+        -2.7925265368748184,
+        0.0
+      ],
+      "max_error_rad": 1.8507952725954624e-07,
+      "passed": true
+    },
+    {
+      "name": "left_shoulder_yaw_joint",
+      "expected_rad": [
+        -1.0499999523162842,
+        1.0499999523162842
+      ],
+      "actual_rad": [
+        -1.0499998624536335,
+        1.0499998624536335
+      ],
+      "max_error_rad": 8.986265065402677e-08,
+      "passed": true
+    },
+    {
+      "name": "left_elbow_pitch_joint",
+      "expected_rad": [
+        -2.356194496154785,
+        0.0
+      ],
+      "actual_rad": [
+        -2.356194490192345,
+        0.0
+      ],
+      "max_error_rad": 5.962440319251527e-09,
+      "passed": true
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "expected_rad": [
+        -1.2200000286102295,
+        1.2200000286102295
+      ],
+      "actual_rad": [
+        -1.219999954319697,
+        1.219999954319697
+      ],
+      "max_error_rad": 7.429053239249583e-08,
+      "passed": true
+    },
+    {
+      "name": "neck_yaw_joint",
+      "expected_rad": [
+        -0.5235987901687622,
+        0.5235987901687622
+      ],
+      "actual_rad": [
+        -0.5235987755982988,
+        0.5235987755982988
+      ],
+      "max_error_rad": 1.4570463391372357e-08,
+      "passed": true
+    },
+    {
+      "name": "neck_roll_joint",
+      "expected_rad": [
+        -0.5235987901687622,
+        0.5235987901687622
+      ],
+      "actual_rad": [
+        -0.5235987755982988,
+        0.5235987755982988
+      ],
+      "max_error_rad": 1.4570463391372357e-08,
+      "passed": true
+    },
+    {
+      "name": "neck_pitch_joint",
+      "expected_rad": [
+        -0.5235987901687622,
+        0.5235987901687622
+      ],
+      "actual_rad": [
+        -0.5235987755982988,
+        0.5235987755982988
+      ],
+      "max_error_rad": 1.4570463391372357e-08,
+      "passed": true
+    },
+    {
+      "name": "right_shoulder_pitch_joint",
+      "expected_rad": [
+        -0.7853981852531433,
+        2.96705961227417
+      ],
+      "actual_rad": [
+        -0.7853981633974483,
+        2.967059462074251
+      ],
+      "max_error_rad": 1.5019991872478045e-07,
+      "passed": true
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "expected_rad": [
+        0.0,
+        2.7925267219543457
+      ],
+      "actual_rad": [
+        0.0,
+        2.7925265368748184
+      ],
+      "max_error_rad": 1.8507952725954624e-07,
+      "passed": true
+    },
+    {
+      "name": "right_shoulder_yaw_joint",
+      "expected_rad": [
+        -1.0499999523162842,
+        1.0499999523162842
+      ],
+      "actual_rad": [
+        -1.0499998624536335,
+        1.0499998624536335
+      ],
+      "max_error_rad": 8.986265065402677e-08,
+      "passed": true
+    },
+    {
+      "name": "right_elbow_pitch_joint",
+      "expected_rad": [
+        0.0,
+        2.356194496154785
+      ],
+      "actual_rad": [
+        0.0,
+        2.356194490192345
+      ],
+      "max_error_rad": 5.962440319251527e-09,
+      "passed": true
+    },
+    {
+      "name": "right_wrist_yaw_joint",
+      "expected_rad": [
+        -1.2200000286102295,
+        1.2200000286102295
+      ],
+      "actual_rad": [
+        -1.219999954319697,
+        1.219999954319697
+      ],
+      "max_error_rad": 7.429053239249583e-08,
+      "passed": true
+    }
+  ],
+  "scope": "Authored USD angular limits vs pinned C++ float32 bounds; not compiled dynamics"
+}

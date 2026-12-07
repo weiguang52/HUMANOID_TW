@@ -1,0 +1,319 @@
+{
+  "passed_structure_and_mass": true,
+  "body_count": 31,
+  "revolute_count": 30,
+  "mass_kg": 0.9032866875641048,
+  "stage_meters_per_unit": 1.0,
+  "bodies": [
+    {
+      "name": "base_link",
+      "path": "/Assembly_261110_ik/base_link",
+      "mass": 0.077936090528965
+    },
+    {
+      "name": "left_hip_linkage",
+      "path": "/Assembly_261110_ik/left_hip_linkage",
+      "mass": 0.004179166629910469
+    },
+    {
+      "name": "left_thigh",
+      "path": "/Assembly_261110_ik/left_thigh",
+      "mass": 0.04002208262681961
+    },
+    {
+      "name": "left_knee_linkage",
+      "path": "/Assembly_261110_ik/left_knee_linkage",
+      "mass": 0.003474033670499921
+    },
+    {
+      "name": "left_calf",
+      "path": "/Assembly_261110_ik/left_calf",
+      "mass": 0.011588792316615582
+    },
+    {
+      "name": "left_ankle",
+      "path": "/Assembly_261110_ik/left_ankle",
+      "mass": 0.012929246760904789
+    },
+    {
+      "name": "left_foot",
+      "path": "/Assembly_261110_ik/left_foot",
+      "mass": 0.005937003530561924
+    },
+    {
+      "name": "left_foot_terminal",
+      "path": "/Assembly_261110_ik/left_foot_terminal",
+      "mass": 0.012077288702130318
+    },
+    {
+      "name": "right_hip_linkage",
+      "path": "/Assembly_261110_ik/right_hip_linkage",
+      "mass": 0.004179166629910469
+    },
+    {
+      "name": "right_thigh",
+      "path": "/Assembly_261110_ik/right_thigh",
+      "mass": 0.04002208262681961
+    },
+    {
+      "name": "right_knee_linkage",
+      "path": "/Assembly_261110_ik/right_knee_linkage",
+      "mass": 0.003474033670499921
+    },
+    {
+      "name": "right_calf",
+      "path": "/Assembly_261110_ik/right_calf",
+      "mass": 0.011588792316615582
+    },
+    {
+      "name": "right_ankle",
+      "path": "/Assembly_261110_ik/right_ankle",
+      "mass": 0.012929246760904789
+    },
+    {
+      "name": "right_foot",
+      "path": "/Assembly_261110_ik/right_foot",
+      "mass": 0.005937003530561924
+    },
+    {
+      "name": "right_foot_terminal",
+      "path": "/Assembly_261110_ik/right_foot_terminal",
+      "mass": 0.012077288702130318
+    },
+    {
+      "name": "waist",
+      "path": "/Assembly_261110_ik/waist",
+      "mass": 0.016202325001358986
+    },
+    {
+      "name": "waist_gearbox",
+      "path": "/Assembly_261110_ik/waist_gearbox",
+      "mass": 0.002554540056735277
+    },
+    {
+      "name": "chest",
+      "path": "/Assembly_261110_ik/chest",
+      "mass": 0.09911933541297913
+    },
+    {
+      "name": "left_shoulder_linkage",
+      "path": "/Assembly_261110_ik/left_shoulder_linkage",
+      "mass": 0.004179166629910469
+    },
+    {
+      "name": "left_upper_arm",
+      "path": "/Assembly_261110_ik/left_upper_arm",
+      "mass": 0.011598054319620132
+    },
+    {
+      "name": "left_elbow_linkage",
+      "path": "/Assembly_261110_ik/left_elbow_linkage",
+      "mass": 0.002235690364614129
+    },
+    {
+      "name": "left_force_arm",
+      "path": "/Assembly_261110_ik/left_force_arm",
+      "mass": 0.0068789394572377205
+    },
+    {
+      "name": "left_hand",
+      "path": "/Assembly_261110_ik/left_hand",
+      "mass": 0.0276307612657547
+    },
+    {
+      "name": "neck",
+      "path": "/Assembly_261110_ik/neck",
+      "mass": 0.008141828700900078
+    },
+    {
+      "name": "neck_linkage",
+      "path": "/Assembly_261110_ik/neck_linkage",
+      "mass": 0.004791729152202606
+    },
+    {
+      "name": "head",
+      "path": "/Assembly_261110_ik/head",
+      "mass": 0.4090803861618042
+    },
+    {
+      "name": "right_shoulder_linkage",
+      "path": "/Assembly_261110_ik/right_shoulder_linkage",
+      "mass": 0.004179166629910469
+    },
+    {
+      "name": "right_upper_arm",
+      "path": "/Assembly_261110_ik/right_upper_arm",
+      "mass": 0.011598054319620132
+    },
+    {
+      "name": "right_elbow_linkage",
+      "path": "/Assembly_261110_ik/right_elbow_linkage",
+      "mass": 0.002235690364614129
+    },
+    {
+      "name": "right_force_arm",
+      "path": "/Assembly_261110_ik/right_force_arm",
+      "mass": 0.0068789394572377205
+    },
+    {
+      "name": "right_hand",
+      "path": "/Assembly_261110_ik/right_hand",
+      "mass": 0.0276307612657547
+    }
+  ],
+  "joints": [
+    {
+      "name": "left_hip_pitch_joint",
+      "lower_deg": -159.99998474121094,
+      "upper_deg": 159.99998474121094
+    },
+    {
+      "name": "left_hip_roll_joint",
+      "lower_deg": -45.26366424560547,
+      "upper_deg": 45.26366424560547
+    },
+    {
+      "name": "left_hip_yaw_joint",
+      "lower_deg": -60.160560607910156,
+      "upper_deg": 60.160560607910156
+    },
+    {
+      "name": "left_knee_pitch_joint",
+      "lower_deg": -119.7481689453125,
+      "upper_deg": 0.0
+    },
+    {
+      "name": "left_ankle_yaw_joint",
+      "lower_deg": -49.84732437133789,
+      "upper_deg": 49.84732437133789
+    },
+    {
+      "name": "left_ankle_pitch_joint",
+      "lower_deg": -45.26366424560547,
+      "upper_deg": 45.26366424560547
+    },
+    {
+      "name": "Lfoot_joint",
+      "lower_deg": -45.26366424560547,
+      "upper_deg": 45.26366424560547
+    },
+    {
+      "name": "right_hip_pitch_joint",
+      "lower_deg": -159.99998474121094,
+      "upper_deg": 159.99998474121094
+    },
+    {
+      "name": "right_hip_roll_joint",
+      "lower_deg": -45.26366424560547,
+      "upper_deg": 45.26366424560547
+    },
+    {
+      "name": "right_hip_yaw_joint",
+      "lower_deg": -60.160560607910156,
+      "upper_deg": 60.160560607910156
+    },
+    {
+      "name": "right_knee_pitch_joint",
+      "lower_deg": -119.7481689453125,
+      "upper_deg": 0.0
+    },
+    {
+      "name": "right_ankle_yaw_joint",
+      "lower_deg": -49.84732437133789,
+      "upper_deg": 49.84732437133789
+    },
+    {
+      "name": "right_ankle_pitch_joint",
+      "lower_deg": -45.26366424560547,
+      "upper_deg": 45.26366424560547
+    },
+    {
+      "name": "Rfoot_joint",
+      "lower_deg": -45.26366424560547,
+      "upper_deg": 45.26366424560547
+    },
+    {
+      "name": "waist_yaw_joint",
+      "lower_deg": -89.9543685913086,
+      "upper_deg": 89.9543685913086
+    },
+    {
+      "name": "waist_pitch_joint",
+      "lower_deg": -79.99999237060547,
+      "upper_deg": 79.99999237060547
+    },
+    {
+      "name": "waist_roll_joint",
+      "lower_deg": -29.79380226135254,
+      "upper_deg": 29.79380226135254
+    },
+    {
+      "name": "left_shoulder_pitch_joint",
+      "lower_deg": -169.99998474121094,
+      "upper_deg": 45.0
+    },
+    {
+      "name": "left_shoulder_roll_joint",
+      "lower_deg": -159.99998474121094,
+      "upper_deg": 0.0
+    },
+    {
+      "name": "left_shoulder_yaw_joint",
+      "lower_deg": -60.160560607910156,
+      "upper_deg": 60.160560607910156
+    },
+    {
+      "name": "left_elbow_pitch_joint",
+      "lower_deg": -135.0,
+      "upper_deg": 0.0
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "lower_deg": -69.90084838867188,
+      "upper_deg": 69.90084838867188
+    },
+    {
+      "name": "neck_yaw_joint",
+      "lower_deg": -30.0,
+      "upper_deg": 30.0
+    },
+    {
+      "name": "neck_roll_joint",
+      "lower_deg": -30.0,
+      "upper_deg": 30.0
+    },
+    {
+      "name": "neck_pitch_joint",
+      "lower_deg": -30.0,
+      "upper_deg": 30.0
+    },
+    {
+      "name": "right_shoulder_pitch_joint",
+      "lower_deg": -45.0,
+      "upper_deg": 169.99998474121094
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "lower_deg": 0.0,
+      "upper_deg": 159.99998474121094
+    },
+    {
+      "name": "right_shoulder_yaw_joint",
+      "lower_deg": -60.160560607910156,
+      "upper_deg": 60.160560607910156
+    },
+    {
+      "name": "right_elbow_pitch_joint",
+      "lower_deg": 0.0,
+      "upper_deg": 135.0
+    },
+    {
+      "name": "right_wrist_yaw_joint",
+      "lower_deg": -69.90084838867188,
+      "upper_deg": 69.90084838867188
+    }
+  ],
+  "usd_sha256": "e91b00dc265fd5a46918059badf8de9f58060f08564be8ce7ec888e7e22bdcee",
+  "scope": "Authored structure and mass only; FK, collision, full inertia, limits and dynamics still require independent verification",
+  "ppo_steps": 0
+}

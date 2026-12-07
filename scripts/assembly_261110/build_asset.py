@@ -59,7 +59,7 @@ def main():
   sole.append(dict(link=name,origin_xyz=np.asarray(g.pos).tolist(),origin_rpy=rpy.tolist(),dimensions_m=(2*np.asarray(g.size)).tolist()))
  mesh_records=[]
  for mesh in root.findall('.//mesh'):
-  old=src.parent/mesh.get('filename');new=ASSET/'meshes'/old.name;new.parent.mkdir(exist_ok=True)
+  old=src.parent/mesh.get('filename');new=ASSET/'meshes'/(re.sub(r'[^A-Za-z0-9_]', '_', old.stem)+old.suffix);new.parent.mkdir(exist_ok=True)
   if not new.exists():shutil.copyfile(old,new)
   assert sha(old)==sha(new);mesh.set('filename','meshes/'+new.name)
   if not any(x['name']==new.name for x in mesh_records):mesh_records.append(dict(name=new.name,sha256=sha(new),bytes=new.stat().st_size))

@@ -121,3 +121,23 @@ Both blocked openat syscalls target /dev/dri/renderD131. Device nodes exist and
 have read/write permissions; CUDA query works. Kernel logs/stack are inaccessible
 inside this container. This proves a device-open stall, not driver corruption.
 No restart has been performed or proven necessary. See drm_readonly_diagnostic.json.
+
+## 2026-12-08 restart and actual USD/FK progress
+
+After server restart Isaac opens and executes GPU physics; a standalone10-step
+smoke timed out during close, while USD conversion and static audit exit0.
+The importer initially returned0 but produced empty layers because hyphenated
+mesh basenames became invalid USD prim paths. Derived filenames now use safe
+identifiers, preserving source mesh bytes and all joint/inertial values.
+Conversion now produces a24.9MB base layer,31 rigid bodies/30 revolute joints,
+mass0.9032866876kg and all30 authored limits within1.86e-7rad of the contract.
+
+Actual Isaac forward-kinematics on the fixed100 samples/31 links passes against
+original28-axis Pinocchio (ankle roll0): max position3.96e-7m, rotation4.53e-6rad.
+This validates the importer axis alignment for that scope. No physics/PPO steps.
+Its close phase is tracked separately and must not be confused with failed FK.
+Full30-axis CPU Pinocchio/TBC MuJoCo sampling including ankle rolls also passes;
+Isaac full30 is queued after the first process terminates. Representative clips,
+full inertia/collision/servo dynamics and full Stage0 acceptance remain pending.
+USD binary assets remain server-side until separately published with LFS payloads;
+this code/evidence commit does not claim those payloads are uploaded.

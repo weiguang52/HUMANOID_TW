@@ -30,7 +30,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/waist-t_Link.stl" />
+        <mesh filename="meshes/waist_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -39,7 +39,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/waist-t_Link.stl" />
+        <mesh filename="meshes/waist_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -59,7 +59,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/waist-s_Link.stl" />
+        <mesh filename="meshes/waist_s_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.647058823529412 0.619607843137255 0.588235294117647 1" />
@@ -68,7 +68,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/waist-s_Link.stl" />
+        <mesh filename="meshes/waist_s_Link.stl" />
       </geometry>
       <origin xyz="0.011162082597600513 0.0039135975917318939 0" rpy="0 0 3.14159265358979" />
     </collision>
@@ -146,7 +146,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/LU-arm_Link.stl" />
+        <mesh filename="meshes/LU_arm_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -155,7 +155,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/LU-arm_Link.stl" />
+        <mesh filename="meshes/LU_arm_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -175,7 +175,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/LU-arm-t_Link.stl" />
+        <mesh filename="meshes/LU_arm_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
@@ -184,7 +184,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/LU-arm-t_Link.stl" />
+        <mesh filename="meshes/LU_arm_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -233,7 +233,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/LS-arm_Link.stl" />
+        <mesh filename="meshes/LS_arm_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -242,7 +242,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/LS-arm_Link.stl" />
+        <mesh filename="meshes/LS_arm_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -291,7 +291,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/RU-arm_Link.stl" />
+        <mesh filename="meshes/RU_arm_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -300,7 +300,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/RU-arm_Link.stl" />
+        <mesh filename="meshes/RU_arm_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -320,7 +320,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/RU-arm-t_Link.stl" />
+        <mesh filename="meshes/RU_arm_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
@@ -329,7 +329,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/RU-arm-t_Link.stl" />
+        <mesh filename="meshes/RU_arm_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -378,7 +378,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/RS-arm_Link.stl" />
+        <mesh filename="meshes/RS_arm_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -387,7 +387,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/RS-arm_Link.stl" />
+        <mesh filename="meshes/RS_arm_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -407,7 +407,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/neck-t_Link.stl" />
+        <mesh filename="meshes/neck_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -416,7 +416,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/neck-t_Link.stl" />
+        <mesh filename="meshes/neck_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -552,7 +552,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/Rleg-t_Link.stl" />
+        <mesh filename="meshes/Rleg_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -561,7 +561,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/Rleg-t_Link.stl" />
+        <mesh filename="meshes/Rleg_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -610,7 +610,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/Rcalf-t_Link.stl" />
+        <mesh filename="meshes/Rcalf_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -619,7 +619,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/Rcalf-t_Link.stl" />
+        <mesh filename="meshes/Rcalf_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -755,7 +755,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/Lleg-t_Link.stl" />
+        <mesh filename="meshes/Lleg_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -764,7 +764,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/Lleg-t_Link.stl" />
+        <mesh filename="meshes/Lleg_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
@@ -813,7 +813,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="meshes/Lcalf-t_Link.stl" />
+        <mesh filename="meshes/Lcalf_t_Link.stl" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -822,7 +822,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="meshes/Lcalf-t_Link.stl" />
+        <mesh filename="meshes/Lcalf_t_Link.stl" />
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0" />
     </collision>
