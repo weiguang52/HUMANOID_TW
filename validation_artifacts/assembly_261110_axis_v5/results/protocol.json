@@ -1,0 +1,71 @@
+{
+  "status": "started",
+  "checkpoint": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/axis_decomposed_v5_seed42_v1/model_final.pt",
+  "checkpoint_sha256": "efcf2c45ca859f2d56ee6ac1035a8821991edd70c990b1edf5acffaf4fc16b22",
+  "protocol": "first_episode_v1",
+  "seconds": 20.0,
+  "repetitions": 8,
+  "formal_gate_acceptance": false,
+  "seed": 42,
+  "cases": [
+    [
+      "stand",
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      "forward005",
+      0.05,
+      0.0,
+      0.0
+    ],
+    [
+      "forward010",
+      0.1,
+      0.0,
+      0.0
+    ],
+    [
+      "forward015",
+      0.15,
+      0.0,
+      0.0
+    ],
+    [
+      "forward020",
+      0.2,
+      0.0,
+      0.0
+    ],
+    [
+      "left005",
+      0.0,
+      0.05,
+      0.0
+    ],
+    [
+      "right005",
+      0.0,
+      -0.05,
+      0.0
+    ],
+    [
+      "turn_left03",
+      0.0,
+      0.0,
+      0.3
+    ],
+    [
+      "turn_right03",
+      0.0,
+      0.0,
+      -0.3
+    ]
+  ],
+  "limitations": [
+    "nominal model/no observation noise/no pushes",
+    "repetitions vary gait phase only, not independent training seeds",
+    "single-seed diagnostic; frozen formal Gate1 is not executed"
+  ]
+}
