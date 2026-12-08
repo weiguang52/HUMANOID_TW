@@ -1,0 +1,41 @@
+{
+  "video": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/lateral_v4_seed42_v1_evaluation/videos/right005_front_side.mp4",
+  "sha256": "d9f09285bfd3001699683789adb66257105ea4bcdcbe5d028623974bd5f7f18b",
+  "frames": 600,
+  "duration_s": 20.0,
+  "trial": {
+    "env": 48,
+    "case": "right005",
+    "phase": 0.0,
+    "survived_full_duration": true,
+    "first_failure_s": null,
+    "valid_duration_s": 20.0,
+    "failure_reasons": [],
+    "heading_change_deg": -1.917367252025808,
+    "heading_target_error_deg": -1.917367252025808,
+    "xy_velocity_mae_m_s": [
+      0.03136752173304558,
+      0.009469748474657536
+    ],
+    "yaw_rate_mae_rad_s": 0.0459340438246727,
+    "mean_velocity_m_s": [
+      0.031224040314555168,
+      -0.04105526953935623,
+      -0.00037055384018458426
+    ]
+  },
+  "asset_sha256": "8d2d3b9dbc961e4502adb67e4a90c924afc646e4c2303196f93f772904b45bab",
+  "trajectory_sha256": "d1bd4b15232583b49cb094357b6c685ba99d698e3dd5c04f039e3556bc97f4ba",
+  "encoding": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "20.000000",
+    "nb_read_frames": "600"
+  },
+  "visual_review": "Middle frame300 inspected: original mesh/cameras/labels visible. Not full manual playback or formal acceptance.",
+  "camera_semantics": "world-axis front+X and side+Y, camera translation tracks root XY; initial forward+X",
+  "scope": "exact saved link poses; original visual meshes; no dynamics"
+}

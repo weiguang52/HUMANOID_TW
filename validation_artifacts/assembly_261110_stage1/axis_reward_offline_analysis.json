@@ -1,0 +1,123 @@
+{
+  "scope": "Analytic immediate reward derivatives on fixed recorded states, not PPO policy gradients or a training-result prediction.",
+  "rows": [
+    {
+      "case": "stand",
+      "current_mean_score": 0.9521692991256714,
+      "additive_mean_score": 0.9757837057113647,
+      "current_abs_velocity_derivative": [
+        3.7446532249450684,
+        4.962987422943115
+      ],
+      "additive_abs_velocity_derivative": [
+        1.905582070350647,
+        2.5685176849365234
+      ]
+    },
+    {
+      "case": "forward005",
+      "current_mean_score": 0.8981558680534363,
+      "additive_mean_score": 0.9479154348373413,
+      "current_abs_velocity_derivative": [
+        3.616922378540039,
+        9.897860527038574
+      ],
+      "additive_abs_velocity_derivative": [
+        1.915775179862976,
+        5.158141136169434
+      ]
+    },
+    {
+      "case": "forward010",
+      "current_mean_score": 0.6281201839447021,
+      "additive_mean_score": 0.8020890355110168,
+      "current_abs_velocity_derivative": [
+        8.727347373962402,
+        7.749063491821289
+      ],
+      "additive_abs_velocity_derivative": [
+        4.745881080627441,
+        5.688398838043213
+      ]
+    },
+    {
+      "case": "forward015",
+      "current_mean_score": 0.27242034673690796,
+      "additive_mean_score": 0.6010919213294983,
+      "current_abs_velocity_derivative": [
+        6.798864841461182,
+        3.5328354835510254
+      ],
+      "additive_abs_velocity_derivative": [
+        3.767693042755127,
+        6.2177934646606445
+      ]
+    },
+    {
+      "case": "forward020",
+      "current_mean_score": 0.07127084583044052,
+      "additive_mean_score": 0.4830414354801178,
+      "current_abs_velocity_derivative": [
+        2.5682380199432373,
+        0.9013838171958923
+      ],
+      "additive_abs_velocity_derivative": [
+        1.418981671333313,
+        6.7012553215026855
+      ]
+    },
+    {
+      "case": "left005",
+      "current_mean_score": 0.9166179299354553,
+      "additive_mean_score": 0.9568513631820679,
+      "current_abs_velocity_derivative": [
+        3.7396533489227295,
+        7.964205265045166
+      ],
+      "additive_abs_velocity_derivative": [
+        1.9952049255371094,
+        4.162369251251221
+      ]
+    },
+    {
+      "case": "right005",
+      "current_mean_score": 0.7830305695533752,
+      "additive_mean_score": 0.8854109048843384,
+      "current_abs_velocity_derivative": [
+        7.389763832092285,
+        8.623600006103516
+      ],
+      "additive_abs_velocity_derivative": [
+        3.9885220527648926,
+        5.137993812561035
+      ]
+    },
+    {
+      "case": "turn_left03",
+      "current_mean_score": 0.951476514339447,
+      "additive_mean_score": 0.9754741191864014,
+      "current_abs_velocity_derivative": [
+        2.4751720428466797,
+        6.999264717102051
+      ],
+      "additive_abs_velocity_derivative": [
+        1.2769520282745361,
+        3.558046817779541
+      ]
+    },
+    {
+      "case": "turn_right03",
+      "current_mean_score": 0.957528829574585,
+      "additive_mean_score": 0.9785981774330139,
+      "current_abs_velocity_derivative": [
+        2.0301077365875244,
+        6.848811149597168
+      ],
+      "additive_abs_velocity_derivative": [
+        1.042500615119934,
+        3.4632256031036377
+      ]
+    }
+  ],
+  "decision": "Do not assume additive axis reward resolves the tradeoff; inspect derivative changes before spending another full run."
+}

@@ -263,3 +263,21 @@ The remaining issue is balancing simultaneous command capabilities. All
 variants, raw trajectories and final checkpoints remain preserved; no5seed or
 Sim-to-Sim acceptance is claimed. A proposed next axis-reward decomposition
 is only a hypothesis, not an established cause or completed improvement.
+
+## Review before further expansion
+
+The proposed arithmetic mean of axis Gaussian rewards was checked offline on
+fixed lateral_v4 states. For forward020, it raises mean score0.07127to0.48304
+while decreasing mean absolute forward reward derivative2.568to1.419. This is
+not PPO policy-gradient evidence or a training prediction, and does not justify
+claiming axis decomposition as a demonstrated fix. No new full run was launched.
+
+Diagnostic forward/left/right/standing clips are20s/600frames; frame300 of
+each was actually inspected. They disclose capability tradeoffs and are not
+full manual playback or formal acceptance evidence.
+
+Formal linear/angular tracking tolerances and per-command trial counts are
+not specified numerically in issue23. They must be fixed before formal tests,
+not chosen after observing outcomes. User clarification was requested. Existing
+fall<1% and straight heading<30deg requirements remain unchanged. Neither this
+request nor the current reports mean a policy passed all capabilities.
