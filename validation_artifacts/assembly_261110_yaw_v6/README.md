@@ -1,0 +1,4 @@
+# Authorized yaw_sharp_v6
+Source decision: issue23 comment7530443999. Only yaw reward width .4->.15 vs v5; weight2,heading fraction.8, mass_v2, seed42,4096envs,2500updates and all other reward/physics/PPO parameters unchanged. Fresh policy, no checkpoint loading.
+Complete cfg comparison normalizes only per-run audit path, seed/device/env count to the same requested values before asserting yaw.func is the sole difference. Initial smoke failed because these run fields differed in the comparison; it did not step/train. Fixed comparison retains the failed evidence.
+110-step zero-PPO preflight must pass before launch. tmux assembly23_yaw_v6 runs run_yaw_sharp_v6.sh, then automatically9commands x8even phases x20s first episodes,1kHz torque diagnostics and comparisons against v5/lateral_v4. No formal5seed/16random-phase Gate or policy promotion. Numerical data and checkpoints remain on remote data disk.
