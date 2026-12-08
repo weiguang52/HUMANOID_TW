@@ -1,0 +1,59 @@
+{
+  "scope": "Finite-difference sole-center velocity over20ms with both adjacent samples footFz>1N; includes rocking, not pure contact-point slip. No new dynamics.",
+  "rows": [
+    {
+      "run": "feasibility_seed42_v1_evaluation",
+      "case": "stand",
+      "loaded_threshold_N": 1.0,
+      "loaded_samples": 15984,
+      "mean_loaded_sole_center_speed_m_s": 0.00018712841405814956,
+      "p95_loaded_speed_m_s": 0.0004543265524868853,
+      "fraction_loaded_samples_over005_m_s": 0.0
+    },
+    {
+      "run": "feasibility_seed42_v1_evaluation",
+      "case": "forward010",
+      "loaded_threshold_N": 1.0,
+      "loaded_samples": 15984,
+      "mean_loaded_sole_center_speed_m_s": 0.0002169744968035681,
+      "p95_loaded_speed_m_s": 0.0005528119081514481,
+      "fraction_loaded_samples_over005_m_s": 0.0
+    },
+    {
+      "run": "feasibility_seed42_v1_evaluation",
+      "case": "forward020",
+      "loaded_threshold_N": 1.0,
+      "loaded_samples": 15984,
+      "mean_loaded_sole_center_speed_m_s": 0.00023778232047487583,
+      "p95_loaded_speed_m_s": 0.0005963564830658277,
+      "fraction_loaded_samples_over005_m_s": 0.0
+    },
+    {
+      "run": "support_load_v2_seed42_v1_evaluation",
+      "case": "stand",
+      "loaded_threshold_N": 1.0,
+      "loaded_samples": 8537,
+      "mean_loaded_sole_center_speed_m_s": 0.000130201512342533,
+      "p95_loaded_speed_m_s": 0.0003086261372730935,
+      "fraction_loaded_samples_over005_m_s": 0.0
+    },
+    {
+      "run": "support_load_v2_seed42_v1_evaluation",
+      "case": "forward010",
+      "loaded_threshold_N": 1.0,
+      "loaded_samples": 8331,
+      "mean_loaded_sole_center_speed_m_s": 0.00023457272528314211,
+      "p95_loaded_speed_m_s": 0.0006878811006835253,
+      "fraction_loaded_samples_over005_m_s": 0.00024006721882126995
+    },
+    {
+      "run": "support_load_v2_seed42_v1_evaluation",
+      "case": "forward020",
+      "loaded_threshold_N": 1.0,
+      "loaded_samples": 8871,
+      "mean_loaded_sole_center_speed_m_s": 0.0005128659964795529,
+      "p95_loaded_speed_m_s": 0.002488889874895996,
+      "fraction_loaded_samples_over005_m_s": 0.00022545372562281593
+    }
+  ]
+}

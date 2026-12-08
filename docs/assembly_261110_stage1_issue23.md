@@ -198,3 +198,15 @@ support_load_v2 final model checked763208 floating elements, all finite, iter999
 SHA256f2a672851eb74fef1a2093bcb6b124901e7129e304fd968201ec5c2885ae76ea
 exactly matches the checkpoint hashed by its deterministic evaluation. This
 checks file integrity only and is not a locomotion acceptance test.
+
+### Loaded-foot motion check
+
+Low sole clearance alone does not prove sliding. A diagnostic of sole-center
+finite-difference velocity, restricted to adjacent20ms samples with footFz>1N,
+found mean0.000513m/s and95th percentile0.00249m/s for support_load_v2 forward020
+(8871loaded samples). Only0.000225of loaded samples exceeded0.05m/s. This does
+not support describing the0.189m/s base motion as mainly loaded-foot sliding.
+The proxy includes rocking and is not an exact contact-point slip measurement.
+The evidence supports load transfer with low clearance;5mm is a diagnostic line,
+not an added formal gate. clearance_v3 tests increased clearance margin without
+changing the accepted model or retroactively changing formal acceptance.
