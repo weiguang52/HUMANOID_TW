@@ -16,7 +16,7 @@ NOM=rt.CONTRACT['nominal'];FEET=rt.FEET
 @configclass
 class SceneCfg(InteractiveSceneCfg):
  terrain=TerrainImporterCfg(prim_path='/World/ground',terrain_type='plane',collision_group=-1,physics_material=sim.RigidBodyMaterialCfg(static_friction=1.,dynamic_friction=1.,friction_combine_mode='multiply',restitution=0.))
- robot=ArticulationCfg(prim_path='{ENV_REGEX_NS}/Robot',spawn=sim.UsdFileCfg(usd_path=str(rt.ROOT/'assets/assembly_261110/usd/robot.usd'),activate_contact_sensors=True,articulation_props=sim.ArticulationRootPropertiesCfg(fix_root_link=False,enabled_self_collisions=False)),init_state=ArticulationCfg.InitialStateCfg(pos=(0.,0.,NOM['root_pos'][2]),rot=tuple(NOM['root_quat_wxyz']),joint_pos=dict(zip(rt.NAMES,NOM['joint_pos'])),joint_vel={'.*':0.}),actuators={'servo':rt.TrainingServoCfg(joint_names_expr=['.*'])})
+ robot=ArticulationCfg(prim_path='{ENV_REGEX_NS}/Robot',spawn=sim.UsdFileCfg(usd_path=str(rt.ROOT/'assets/assembly_261110_mass_v2/usd/robot.usd'),activate_contact_sensors=True,articulation_props=sim.ArticulationRootPropertiesCfg(fix_root_link=False,enabled_self_collisions=False)),init_state=ArticulationCfg.InitialStateCfg(pos=(0.,0.,NOM['root_pos'][2]),rot=tuple(NOM['root_quat_wxyz']),joint_pos=dict(zip(rt.NAMES,NOM['joint_pos'])),joint_vel={'.*':0.}),actuators={'servo':rt.TrainingServoCfg(joint_names_expr=['.*'])})
  contact_forces=ContactSensorCfg(prim_path='{ENV_REGEX_NS}/Robot/.*',history_length=3,track_air_time=True,update_period=.001)
  light=AssetBaseCfg(prim_path='/World/light',spawn=sim.DomeLightCfg(intensity=750.))
 @configclass

@@ -5,6 +5,8 @@ from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--checkpoint',type=Path,required=True)
 p.add_argument('--out',type=Path,required=True)
+p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5'],default='baseline')
+p.add_argument('--asset',choices=['original','mass_v2'],default='mass_v2')
 p.add_argument('--seconds',type=float,default=20.)
 p.add_argument('--repetitions',type=int,default=8)
 AppLauncher.add_app_launcher_args(p)
@@ -30,11 +32,17 @@ report={'status':'started','checkpoint':str(args.checkpoint),
  'formal_gate_acceptance':False,'seed':42,'cases':CASES,
  'limitations':['nominal model/no observation noise/no pushes',
  'repetitions vary gait phase only, not independent training seeds',
- 'speed error thresholds and statistical trial protocol pending formal agreement']}
+ 'single-seed diagnostic; frozen formal Gate1 is not executed']}
 (args.out/'protocol.json').write_text(json.dumps(report,indent=2)+'\n')
 env=None
 try:
  cfg=AssemblyPlayCfg();cfg.seed=42;cfg.sim.device=args.device
+ if args.asset=='original':cfg.scene.robot.spawn.usd_path=str(rt.ROOT/'assets/assembly_261110/usd/robot.usd')
+ if args.variant!='baseline':
+  import importlib
+  importlib.import_module('unitree_rl_lab.tasks.locomotion.robots.assembly261110.'+args.variant).configure(cfg)
+ report['variant']=args.variant
+ report['asset']=args.asset;report['usd_path']=cfg.scene.robot.spawn.usd_path
  n=len(CASES)*args.repetitions;cfg.scene.num_envs=n
  cfg.episode_length_s=max(21.,args.seconds+1.)
  cfg.audit_path=str(args.out/'timing_actuation.jsonl')
@@ -91,6 +99,19 @@ try:
       failure_reasons[idx].append(name)
   original_reset(ids)
  b._reset_idx=types.MethodType(capture_reset,b)
+ # Observe the existing actuator at every physics tick; do not alter returned controls.
+ actuator=robot.actuators['servo'];motor_compute=actuator.compute
+ motor_peak=torch.zeros_like(actuator.applied_effort)
+ motor_clip=torch.zeros_like(motor_peak,dtype=torch.long)
+ motor_ticks=torch.zeros(n,device=b.device,dtype=torch.long)
+ def observe_motor(*aa,**kw):
+  result=motor_compute(*aa,**kw)
+  tau=actuator.applied_effort.abs()
+  motor_peak.copy_(torch.maximum(motor_peak,torch.where(alive[:,None],tau,0.)))
+  motor_clip.add_(((tau>=actuator._stall*.999)&alive[:,None]).long())
+  motor_ticks.add_(alive.long())
+  return result
+ actuator.compute=observe_motor
  history={k:[] for k in snapshot()}
  history.update({'valid':[],'command':[],'action':[]})
  start=time.perf_counter()
@@ -134,7 +155,12 @@ try:
    'heading_target_error_deg':(actual_turn-target_turn)*180/np.pi,
    'xy_velocity_mae_m_s':np.abs(vel[:,:2]-desired[:2]).mean(0).tolist(),
    'yaw_rate_mae_rad_s':float(np.abs(data['root'][:count,i,12]-desired[2]).mean()),
-   'mean_velocity_m_s':vel.mean(0).tolist()})
+   'mean_velocity_m_s':vel.mean(0).tolist(),
+   'physics_motor_ticks':int(motor_ticks[i]),
+   'motor_joint_names':actuator.joint_names,
+   'motor_peak_Nm':motor_peak[i].cpu().tolist(),
+   'motor_stall_sample_percent':(motor_clip[i]/motor_ticks[i].clamp_min(1)*100).cpu().tolist(),
+   'motor_scope':'1kHz actual actuator output; first episode only, excludes reset-concatenated tails; threshold99.9% stall'})
  summaries=[]
  for case in CASES:
   rows=[t for t in trials if t['case']==case[0]]

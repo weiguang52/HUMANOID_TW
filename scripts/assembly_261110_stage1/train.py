@@ -4,7 +4,7 @@ import argparse,time,json,traceback
 from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--num-envs',type=int,default=4096);p.add_argument('--updates',type=int,default=10);p.add_argument('--seed',type=int,default=42);p.add_argument('--zero-steps',type=int,default=0);p.add_argument('--out',type=Path,required=True)
-p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4'],default='baseline')
+p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5'],default='baseline')
 AppLauncher.add_app_launcher_args(p);args=p.parse_args();app=AppLauncher(args).app
 import torch,gymnasium as gym,importlib.metadata
 import isaaclab.sim as su
@@ -28,7 +28,22 @@ try:
  if args.variant=='lateral_v4':
   from unitree_rl_lab.tasks.locomotion.robots.assembly261110.lateral_v4 import configure
   configure(cfg)
+ if args.variant=='axis_decomposed_v5':
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.axis_decomposed_v5 import configure
+  configure(cfg)
  report['variant']=args.variant
+ report['usd_path']=cfg.scene.robot.spawn.usd_path
+ report['nominal_mass_kg']=1.0942063020317092
+ if args.variant=='axis_decomposed_v5':
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.lateral_v4 import configure as lateral_configure
+  control=AssemblyEnvCfg();lateral_configure(control)
+  aa=cfg.rewards.to_dict();bb=control.rewards.to_dict()
+  changed=[k for k in aa if aa[k]!=bb[k]]
+  assert changed==['linear'],changed
+  assert cfg.rewards.linear.weight==control.rewards.linear.weight==3.
+  aa['linear'].pop('func');bb['linear'].pop('func');assert aa==bb
+  report['reward_diff_vs_lateral_v4']=['linear.func only; same weight3.0']
+  assert 'assembly_261110_mass_v2' in cfg.scene.robot.spawn.usd_path
  agent=AssemblyRunnerCfg();agent.seed=args.seed;agent.device=args.device;agent=handle_deprecated_rsl_rl_cfg(agent,importlib.metadata.version('rsl-rl-lib'));agent.max_iterations=args.updates
  dump_yaml(str(args.out/'env.yaml'),cfg);dump_yaml(str(args.out/'agent.yaml'),agent)
  start=time.perf_counter();env=gym.make(report['task'],cfg=cfg);base=env.unwrapped;obs,_=env.reset()
@@ -39,6 +54,19 @@ try:
  assert torch.abs(rt.heading_from_quat(q)).max()<1e-5
  assert torch.allclose(rt.canonical(torch.tensor([[0.,.1,0.]],device=base.device)),torch.tensor([[.1,0.,0.]],device=base.device))
  masses=a.root_physx_view.get_masses();materials=a.root_physx_view.get_material_properties()
+ if args.variant=='axis_decomposed_v5':
+  cmd=base.command_manager.get_command('base_velocity')
+  error=rt.true_velocity(base)[:,:2]-cmd[:,:2]
+  actual=base.reward_manager.get_term_cfg('linear').func(base)
+  expected=.5*torch.exp(-(error[:,0]/.08).square())+.5*torch.exp(-(error[:,1]/.04).square())
+  assert torch.allclose(actual,expected,atol=1e-7)
+  assert torch.allclose(torch.unique(act._stall).sort()[0],torch.tensor([.3,.6],device=base.device))
+  nominal=json.loads((rt.ROOT/'validation_artifacts/assembly_261110_mass_v2/asset_build.json').read_text())
+  spread=.05*(nominal['merged_base']['mass_kg']+.3)
+  assert masses.sum(1).min()>nominal['mass_kg']-spread-1e-5
+  assert masses.sum(1).max()<nominal['mass_kg']+spread+1e-5
+  report['xy_reward_formula_verified']=True;report['servo_caps_verified']=True
+
  report.update({'scene_setup_s':time.perf_counter()-start,'action_dim':30,'joint_order':term.joint_names,'foot_bodies':[a.body_names[i] for i in rids],'contact_sensor_feet':[base.scene['contact_forces'].body_names[i] for i in sids],'policy_observation_shape':list(obs['policy'].shape),'critic_observation_shape':list(obs['critic'].shape),'physics_dt_s':base.physics_dt,'policy_dt_s':base.step_dt,'total_mass_kg_minmax':[float(masses.sum(1).min()),float(masses.sum(1).max())],'material_friction_minmax':[float(materials[:,:,:2].min()),float(materials[:,:,:2].max())],'native_frame':'body +Y forward/-X left; control forward-left frame','action_scales_rad':rt.SCALES,'target_rate_limit_rad_s':3.,'gyro_bias_rad_s':.01,'heading_feedback':True,'rsl_rl_version':importlib.metadata.version('rsl-rl-lib')})
  (args.out/'preflight.json').write_text(json.dumps(report,indent=2)+'\n');print('ASSEMBLY_PREFLIGHT',report,flush=True);t=time.perf_counter()
  if args.zero_steps:

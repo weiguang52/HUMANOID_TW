@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-12-08T23:16:34.818149+08:00",
+  "source_comment": "https://github.com/weiguang52/HUMANOID_TW/issues/23#issuecomment-7521259390",
+  "approved_changes": [
+    "Stage1 Assembly USD -> mass_v2",
+    "XY product -> arithmetic mean with same3.0 weight",
+    "2500 updates"
+  ],
+  "unchanged": [
+    "TBC source/config/assets",
+    "legacy urdf0711 tasks",
+    "Stage0 historical evidence",
+    "other reward terms",
+    "PPO hyperparameters",
+    "4096 environments",
+    "seed42",
+    "action limits/servo caps/delays/randomization"
+  ],
+  "files": {
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/axis_decomposed_v5.py": "ac3b29e36494469d57678c9526ab8aa7003fadf00e986453b2ba3e6840882976",
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/env_cfg.py": "9843bf82d6e852f2fb650f12c36989b8f2c46268615332f12b1e03c8d3ddda91",
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/rsl_rl_cfg.py": "a34ef8f830e05e6c4a0e12355622f9db93540acb25ef00cb2a8607ccd7ccb309",
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/runtime.py": "0d6109d368b50384932ff501bcf0fcc302dd604b99c238ba38daef35f6a0b88d",
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/lateral_v4.py": "9c81a295255c6c7f4194c7713992c50872a794fbfa7ae60e39e0b2381a68e04f",
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/clearance_v3.py": "af7f4d1609273428ff292491837576d7b005028a47c7a6ed4b4653d4a8983561"
+  },
+  "ppo_started": false,
+  "formal_gate1_executed": false
+}
