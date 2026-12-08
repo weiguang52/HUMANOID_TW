@@ -1,6 +1,6 @@
 {
   "video": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/feasibility_seed42_v1_evaluation/videos/forward020_front_side.mp4",
-  "sha256": "dd4cb2ffb60282fc0c1ed1793a888b273c1cba7577ef1c62ff7265653e2e7931",
+  "sha256": "d974efb3e28bc86110f5da1f4034a54b066a4c6e15e3c0cb538334b408af8d93",
   "frames": 600,
   "duration_s": 20.0,
   "trial": {
@@ -24,7 +24,7 @@
       -0.0001530933368485421
     ]
   },
-  "asset_sha256": "0d7232f7fb33a97e73734c09c9c47f9ec260e2ae004a82569adfa49cf78bb818",
+  "asset_sha256": "8d2d3b9dbc961e4502adb67e4a90c924afc646e4c2303196f93f772904b45bab",
   "trajectory_sha256": "e167ace73ec92d30da3f30baa544a4ccb3edf4abaa4df2a4681768b7a159b611",
   "encoding": {
     "codec_name": "h264",
@@ -35,7 +35,7 @@
     "duration": "20.000000",
     "nb_read_frames": "600"
   },
-  "visual_review": "pending",
+  "visual_review": "Sampled frames0,300,599 inspected: full mesh, front/side, legible colors and labels, nearly stationary as metrics show. Not a full-clip manual motion review.",
   "camera_semantics": "fixed world front from+X and side from+Y; initial forward+X",
   "scope": "exact saved link poses; original visual meshes; no dynamics"
 }

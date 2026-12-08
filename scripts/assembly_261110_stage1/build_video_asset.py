@@ -10,8 +10,8 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 r=ET.parse(SOURCE).getroot();mj=ET.Element('mujoco',model='assembly261110_recorded_visuals')
 ET.SubElement(mj,'compiler',angle='radian')
 vis=ET.SubElement(mj,'visual');ET.SubElement(vis,'global',offwidth='960',offheight='540')
-asset=ET.SubElement(mj,'asset');world=ET.SubElement(mj,'worldbody')
-ET.SubElement(world,'light',pos='0 -1 2',dir='0 0 -1')
+asset=ET.SubElement(mj,'asset');ET.SubElement(asset,'texture',type='skybox',builtin='gradient',rgb1='.78 .82 .88',rgb2='.9 .92 .95',width='256',height='256');world=ET.SubElement(mj,'worldbody')
+ET.SubElement(world,'light',pos='0 -1 2',dir='0 0 -1',ambient='.6 .6 .6',diffuse='.7 .7 .7')
 ET.SubElement(world,'geom',name='floor',type='plane',size='10 10 .01',rgba='.85 .87 .9 1',contype='0',conaffinity='0')
 records=[]
 for link in r.findall('link'):
