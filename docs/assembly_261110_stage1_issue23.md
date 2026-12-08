@@ -189,3 +189,12 @@ translating with root XY, so a robot moving about4m stays visible. Original
 link poses and visual meshes are unchanged. Frames0/300/599 were inspected;
 full manual clip playback is not claimed. Exact metrics and encoding hashes
 are in the Stage1 validation directory.
+
+The clearance_v3 4096-environment10-update smoke completed in70.03s with finite
+state/actions/rewards/observations and measured10/5ms delays and normalized torque
+at most1. Matched1000-update seed42 training was launched2026-12-08 13:33 CST;
+results are pending, not accepted. Independent saved checkpoint audit of the
+support_load_v2 final model checked763208 floating elements, all finite, iter999;
+SHA256f2a672851eb74fef1a2093bcb6b124901e7129e304fd968201ec5c2885ae76ea
+exactly matches the checkpoint hashed by its deterministic evaluation. This
+checks file integrity only and is not a locomotion acceptance test.
