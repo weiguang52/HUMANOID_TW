@@ -210,3 +210,15 @@ The proxy includes rocking and is not an exact contact-point slip measurement.
 The evidence supports load transfer with low clearance;5mm is a diagnostic line,
 not an added formal gate. clearance_v3 tests increased clearance margin without
 changing the accepted model or retroactively changing formal acceptance.
+
+## clearance_v3 result: not promoted
+
+The final1000-update policy survived72/72 nominal20s diagnostic trials.
+Forward0.20 reached0.19285m/s and9.28mm peak sole height, compared with
+support_load_v2 at0.18911m/s and2.66mm. However lateral mean velocity during
+straight walking rose from0.00091to0.02594m/s. Right-turn yaw MAE worsened
+from0.06805to0.23805rad/s; left turn improved to0.08697. Side commands
+remain nearly stationary. This is not an overall better or accepted policy.
+Both variants are retained. Repeated side-command failure is an unresolved
+issue, not hidden by clearance/forward progress. Next hypotheses must be
+tested explicitly; no5seed or Sim-to-Sim acceptance is claimed.

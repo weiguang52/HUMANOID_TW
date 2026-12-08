@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-08T15:33:24.934987",
+  "decision": "not_promoted_due_to_lateral_and_right_turn_regressions",
+  "formal_acceptance": false,
+  "checkpoint_matches_evaluation": true,
+  "findings": [
+    "Forward clearance improves to9.28mm, vx0.20 achieves0.19285m/s",
+    "Forward lateral mean0.02594m/s vs baseline0.00091m/s",
+    "Right-turn yaw MAE0.23805 vs baseline0.06805rad/s",
+    "Side commands remain almost stationary"
+  ],
+  "next": "Preserve both variants; test single-term lateral tracking sensitivity without changing physics or action range."
+}
