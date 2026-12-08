@@ -237,3 +237,15 @@ of0.6766. Pure forward and zero-error scores are unchanged.4096env10updates
 completed71.13s, finite state/action/reward/observation and10/5ms delays/caps
 passed. This does not demonstrate improved side movement; a matched-budget
 final-checkpoint evaluation is still required. Physics/actions remain unchanged.
+
+### Additional diagnostic video evidence
+
+clearance_v3 stand,left005,turn_right03 were rendered from the predetermined
+first phase0 trial, not selected for best performance. Each is20s/600frames
+H264-yuv420p. Middle frame300 was visually inspected for model/camera/labels;
+full manual playback is not claimed. Preview labels disclose standing residual
+motion, failed side tracking and insufficient right turning.
+
+A mesh-face audit counted345766triangles in original visual sources, display
+parts and imported MuJoCo meshes, matching each mesh. Counts support absence
+of face loss, not by themselves complete vertex/transform equivalence.
