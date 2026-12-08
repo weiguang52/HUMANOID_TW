@@ -1,0 +1,179 @@
+Warning: running in conda env, please deactivate before executing this script
+If conda is desired please source setup_conda_env.sh in your python 3.11 conda env and run python normally
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /root/gpufree-data/projects/IsaacLab/apps/isaaclab.python.headless.kit
+
+========================================================================================================
+[INFO][IsaacLab]: Logging to file: /root/gpufree-data/tmp/isaaclab/logs/isaaclab_2026-12-08_08-16-30.log
+========================================================================================================
+
+08:16:30 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 42
+	Physics step-size     : 0.001
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: Time taken for scene creation : 1.073520 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 16
+	Environment spacing   : 1.2
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : ['/World/ground']
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+[INFO]: Time taken for simulation start : 0.772361 seconds
+[INFO] Command Manager:  <CommandManager> contains 1 active terms.
++-----------------------------------------+
+|           Active Command Terms          |
++-------+---------------+-----------------+
+| Index | Name          |       Type      |
++-------+---------------+-----------------+
+|   0   | base_velocity | AssemblyCommand |
++-------+---------------+-----------------+
+
+[INFO] Event Manager:  <EventManager> contains 3 active terms.
++----------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-------------+--------------------+
+|    Index    | Name               |
++-------------+--------------------+
+|      0      | material           |
+|      1      | mass               |
++-------------+--------------------+
++-------------------------------+
+| Active Event Terms in Mode: 'reset' |
++--------------+----------------+
+|    Index     | Name           |
++--------------+----------------+
+|      0       | root           |
+|      1       | joints         |
++--------------+----------------+
++--------------------------------------------+
+|   Active Event Terms in Mode: 'interval'   |
++--------+-------+---------------------------+
+| Index  | Name  |  Interval time range (s)  |
++--------+-------+---------------------------+
+|   0    | push  |        (8.0, 12.0)        |
++--------+-------+---------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO] Action Manager:  <ActionManager> contains 1 active terms.
++-------------------------------------+
+|   Active Action Terms (shape: 30)   |
++-------+-----------------+-----------+
+| Index | Name            | Dimension |
++-------+-----------------+-----------+
+|   0   | joint_positions |        30 |
++-------+-----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 2 groups.
++--------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (101,)) |
++------------+------------------------------+------------+
+|   Index    | Name                         |   Shape    |
++------------+------------------------------+------------+
+|     0      | gyro                         |    (3,)    |
+|     1      | gravity                      |    (3,)    |
+|     2      | commands                     |    (3,)    |
+|     3      | joint_pos                    |   (30,)    |
+|     4      | joint_vel                    |   (30,)    |
+|     5      | applied_action               |   (30,)    |
+|     6      | phase                        |    (2,)    |
++------------+------------------------------+------------+
++--------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (104,)) |
++------------+------------------------------+------------+
+|   Index    | Name                         |   Shape    |
++------------+------------------------------+------------+
+|     0      | velocity                     |    (3,)    |
+|     1      | gyro                         |    (3,)    |
+|     2      | gravity                      |    (3,)    |
+|     3      | commands                     |    (3,)    |
+|     4      | joint_pos                    |   (30,)    |
+|     5      | joint_vel                    |   (30,)    |
+|     6      | applied_action               |   (30,)    |
+|     7      | phase                        |    (2,)    |
++------------+------------------------------+------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 4 active terms.
++----------------------------------+
+|     Active Termination Terms     |
++-------+---------------+----------+
+| Index | Name          | Time Out |
++-------+---------------+----------+
+|   0   | time_out      |   True   |
+|   1   | low           |  False   |
+|   2   | tilt          |  False   |
+|   3   | torso_contact |  False   |
++-------+---------------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 17 active terms.
++----------------------------------------+
+|          Active Reward Terms           |
++-------+---------------------+----------+
+| Index | Name                |   Weight |
++-------+---------------------+----------+
+|   0   | linear              |      3.0 |
+|   1   | yaw                 |      2.0 |
+|   2   | alive               |      0.5 |
+|   3   | vertical            |     -2.0 |
+|   4   | roll_pitch_velocity |     -0.5 |
+|   5   | orientation         |     -2.0 |
+|   6   | height              |    -10.0 |
+|   7   | acceleration        | -2.5e-07 |
+|   8   | action_rate         |    -0.02 |
+|   9   | limits              |     -5.0 |
+|   10  | effort              |    -0.05 |
+|   11  | upper_deviation     |     -0.2 |
+|   12  | gait                |      0.5 |
+|   13  | clearance           |      0.5 |
+|   14  | foot_flat           |     -0.5 |
+|   15  | slip                |     -0.1 |
+|   16  | nonfoot_contact     |     -1.0 |
++-------+---------------------+----------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++----------------------+
+| Active Curriculum Terms |
++-----------+----------+
+|   Index   | Name     |
++-----------+----------+
++-----------+----------+
+
+[INFO]: Completed setting up the environment...
+RANDOMIZATION_AUDIT {'passed': True, 'num_envs': 16, 'mass_bodies': ['base_link', 'head'], 'mass_scale_minmax': [0.950292706489563, 1.0490179061889648], 'friction_static_minmax': [0.7064810395240784, 1.0924501419067383], 'friction_dynamic_minmax': [0.6237490773200989, 0.9821918606758118], 'max_gyro_bias_rad_s': 0.00988069549202919, 'max_push_velocity_delta_m_s': 0.03989320993423462, 'push_rows_affected': 16, 'post_push_control_steps': 24, 'ppo_updates': 0, 'scope': 'Startup ranges and actual interval push binding; not20s robustness acceptance.'}
+Loading user config located at: '/root/gpufree-data/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /root/gpufree-data/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261208_081625.log
+2026-12-08T00:16:25Z [372ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-08T00:16:26Z [1,020ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-12-08T00:16:26Z [1,365ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-08T00:16:30Z [5,062ms] [Warning] [carb.graphics-vulkan.plugin] Could not initialize nvperf_grfx_host library. PerfSDK disabled
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.126.09    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 4090          | Yes: 0 |     | 24810   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2684      | 319a7ebf.. |
+|     |                                  |        |     |            | e         |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 5.15.0-176-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101004 (1.21.1.4)
+| Processor: Intel(R) Xeon(R) Gold 6430
+| Bare Metal Cores: 64 | Bare Metal Logical Cores: 128
+| Core Usage Quota: 14
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 51200 | Free Memory: 42641
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|

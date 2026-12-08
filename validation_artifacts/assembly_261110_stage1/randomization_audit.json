@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "num_envs": 16,
+  "mass_bodies": [
+    "base_link",
+    "head"
+  ],
+  "mass_scale_minmax": [
+    0.950292706489563,
+    1.0490179061889648
+  ],
+  "friction_static_minmax": [
+    0.7064810395240784,
+    1.0924501419067383
+  ],
+  "friction_dynamic_minmax": [
+    0.6237490773200989,
+    0.9821918606758118
+  ],
+  "max_gyro_bias_rad_s": 0.00988069549202919,
+  "max_push_velocity_delta_m_s": 0.03989320993423462,
+  "push_rows_affected": 16,
+  "post_push_control_steps": 24,
+  "ppo_updates": 0,
+  "scope": "Startup ranges and actual interval push binding; not20s robustness acceptance."
+}

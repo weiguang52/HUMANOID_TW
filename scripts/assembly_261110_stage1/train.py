@@ -1,0 +1,55 @@
+"""Issue23 Step1A only: fresh opt-in task, no legacy experiment mutation."""
+from pathlib import Path
+import argparse,time,json,traceback
+from isaaclab.app import AppLauncher
+p=argparse.ArgumentParser()
+p.add_argument('--num-envs',type=int,default=4096);p.add_argument('--updates',type=int,default=10);p.add_argument('--seed',type=int,default=42);p.add_argument('--zero-steps',type=int,default=0);p.add_argument('--out',type=Path,required=True)
+AppLauncher.add_app_launcher_args(p);args=p.parse_args();app=AppLauncher(args).app
+import torch,gymnasium as gym,importlib.metadata
+import isaaclab.sim as su
+from isaaclab_rl.rsl_rl import RslRlVecEnvWrapper,handle_deprecated_rsl_rl_cfg
+from rsl_rl.runners import OnPolicyRunner
+from isaaclab.utils.io import dump_yaml
+import unitree_rl_lab.tasks
+from unitree_rl_lab.tasks.locomotion.robots.assembly261110.env_cfg import AssemblyEnvCfg
+from unitree_rl_lab.tasks.locomotion.robots.assembly261110.rsl_rl_cfg import AssemblyRunnerCfg
+from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import runtime as rt,rewards as rw
+args.out.mkdir(parents=True,exist_ok=True);env=None
+report={'status':'started','seed':args.seed,'requested_envs':args.num_envs,'requested_updates':args.updates,'task':'Unitree-TW-Assembly261110-Velocity'}
+try:
+ cfg=AssemblyEnvCfg();cfg.seed=args.seed;cfg.scene.num_envs=args.num_envs;cfg.sim.device=args.device;cfg.audit_path=str(args.out/'timing_actuation.jsonl')
+ agent=AssemblyRunnerCfg();agent.seed=args.seed;agent.device=args.device;agent=handle_deprecated_rsl_rl_cfg(agent,importlib.metadata.version('rsl-rl-lib'));agent.max_iterations=args.updates
+ dump_yaml(str(args.out/'env.yaml'),cfg);dump_yaml(str(args.out/'agent.yaml'),agent)
+ start=time.perf_counter();env=gym.make(report['task'],cfg=cfg);base=env.unwrapped;obs,_=env.reset()
+ a=base.scene['robot'];act=a.actuators['servo'];rids,sids=rw.foot_ids(base);term=base.action_manager.get_term('joint_positions')
+ assert term.joint_names==rt.NAMES and base.action_manager.total_action_dim==30 and a.num_joints==30
+ assert len(rids)==len(sids)==2 and abs(base.physics_dt-.001)<1e-10 and base.cfg.decimation==20
+ q=torch.tensor([[2**-.5,0.,0.,-2**-.5]],device=base.device)
+ assert torch.abs(rt.heading_from_quat(q)).max()<1e-5
+ assert torch.allclose(rt.canonical(torch.tensor([[0.,.1,0.]],device=base.device)),torch.tensor([[.1,0.,0.]],device=base.device))
+ masses=a.root_physx_view.get_masses();materials=a.root_physx_view.get_material_properties()
+ report.update({'scene_setup_s':time.perf_counter()-start,'action_dim':30,'joint_order':term.joint_names,'foot_bodies':[a.body_names[i] for i in rids],'contact_sensor_feet':[base.scene['contact_forces'].body_names[i] for i in sids],'policy_observation_shape':list(obs['policy'].shape),'critic_observation_shape':list(obs['critic'].shape),'physics_dt_s':base.physics_dt,'policy_dt_s':base.step_dt,'total_mass_kg_minmax':[float(masses.sum(1).min()),float(masses.sum(1).max())],'material_friction_minmax':[float(materials[:,:,:2].min()),float(materials[:,:,:2].max())],'native_frame':'body +Y forward/-X left; control forward-left frame','action_scales_rad':rt.SCALES,'target_rate_limit_rad_s':3.,'gyro_bias_rad_s':.01,'heading_feedback':True,'rsl_rl_version':importlib.metadata.version('rsl-rl-lib')})
+ (args.out/'preflight.json').write_text(json.dumps(report,indent=2)+'\n');print('ASSEMBLY_PREFLIGHT',report,flush=True);t=time.perf_counter()
+ if args.zero_steps:
+  for _ in range(args.zero_steps):
+   result=env.step(torch.zeros((args.num_envs,30),device=base.device));assert torch.isfinite(result[1]).all()
+  report['ppo_updates_completed']=0;report['zero_control_steps']=args.zero_steps
+ else:
+  wrapped=RslRlVecEnvWrapper(env,clip_actions=1.);runner=OnPolicyRunner(wrapped,agent.to_dict(),log_dir=str(args.out),device=args.device)
+  runner.learn(num_learning_iterations=args.updates,init_at_random_ep_len=True);runner.save(str(args.out/'model_final.pt'));report['ppo_updates_completed']=int(runner.current_learning_iteration)+1
+ report['run_wall_s']=time.perf_counter()-t
+ rows=[json.loads(x) for x in (args.out/'timing_actuation.jsonl').read_text().splitlines()]
+ assert rows and all(all(x[k] for k in ['finite_state','finite_action','finite_reward','finite_observation']) for x in rows)
+ assert all(x['command_delay_ms_max']<=10.00001 and x['sensor_delay_ms_max']<=5.00001 for x in rows)
+ assert any(abs(x['command_delay_ms_max']-10)<1e-5 for x in rows) and any(abs(x['sensor_delay_ms_max']-5)<1e-5 for x in rows)
+ assert max(x['max_normalized_torque'] for x in rows)<=1.000001
+ report.update({'status':'completed','audit_samples':len(rows),'finite':True,'latest_timing':rows[-1]})
+except BaseException as e:
+ report.update({'status':'failed','error':type(e).__name__+': '+str(e)});traceback.print_exc()
+finally:
+ (args.out/'result.json').write_text(json.dumps(report,indent=2)+'\n');print('ASSEMBLY_RESULT',report,flush=True)
+ context=su.SimulationContext.instance()
+ if context:su.SimulationContext.clear_instance()
+ if env is not None:env.close()
+ if context:context.stop()
+ app.close(wait_for_replicator=False)
