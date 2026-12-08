@@ -1,0 +1,41 @@
+{
+  "video": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/support_load_v2_seed42_v1_evaluation/videos/forward020_front_side.mp4",
+  "sha256": "e4a615e6a53295157dfcb3caea644b22b894bf84acf38881a981bf3d734e0d1c",
+  "frames": 600,
+  "duration_s": 20.0,
+  "trial": {
+    "env": 32,
+    "case": "forward020",
+    "phase": 0.0,
+    "survived_full_duration": true,
+    "first_failure_s": null,
+    "valid_duration_s": 20.0,
+    "failure_reasons": [],
+    "heading_change_deg": -1.1749566385400987,
+    "heading_target_error_deg": -1.1749566385400987,
+    "xy_velocity_mae_m_s": [
+      0.01821817085146904,
+      0.007186986971646547
+    ],
+    "yaw_rate_mae_rad_s": 0.042222633957862854,
+    "mean_velocity_m_s": [
+      0.1901499181985855,
+      0.0007820287137292325,
+      0.0006175634334795177
+    ]
+  },
+  "asset_sha256": "8d2d3b9dbc961e4502adb67e4a90c924afc646e4c2303196f93f772904b45bab",
+  "trajectory_sha256": "587708c4656d84c3cc579d68f25ccfc12f52994b0fa295c9c76cee8d577ed154",
+  "encoding": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "20.000000",
+    "nb_read_frames": "600"
+  },
+  "visual_review": "Frames0/300/599 inspected; world-axis cameras translate with root; low clearance corroborated by raw corner heights. Full manual clip review not claimed.",
+  "camera_semantics": "world-axis front+X and side+Y, camera translation tracks root XY; initial forward+X",
+  "scope": "exact saved link poses; original visual meshes; no dynamics"
+}

@@ -165,3 +165,27 @@ queue_support_report.sh waits for the support_load_v2 final evaluation, then
 writes support_load_v2_comparison.json and renders its forward020 saved states.
 It exits on training/evaluation failure and never selects intermediate weights.
 The comparison script loads each compressed trajectory array once.
+
+## support_load_v2 final result and clearance_v3 preflight
+
+The1000-update seed42 support-load run completed. All72 nominal20s diagnostic
+trials survived. Forward commands0.05/0.10/0.15/0.20m/s achieved means
+0.0460/0.1031/0.1561/0.1891m/s, with MAE0.00584/0.00870/0.01709/0.01867m/s.
+Worst straight heading error was4.63deg. This improves on stationary baseline
+but is NOT full Stage1 acceptance: lateral speeds remained near zero, turn
+MAE was0.1753/0.0680rad/s for left/right0.3rad/s targets, and sole height never
+exceeded5mm (maximum across cases about3.16mm). Standing drifts forward
+about0.0059m/s. Reported in issue comment7507094302.
+
+The follow-up opt-in --variant clearance_v3 changes only clearance function and
+weight0.5->2 over support_load_v2. Its score requires positive sole clearance
+and measured unloading, retaining original20mm target and all action/physics
+settings. Numerical check: ground0,2mm0.02369,20mm1,loaded20mm0. A4096-env
+10-update smoke must pass before a matched-budget run. No formal threshold
+is relaxed and no5-seed expansion is implied.
+
+Forward video is20s/600frames. Cameras retain world+X/+Y orientation while
+translating with root XY, so a robot moving about4m stays visible. Original
+link poses and visual meshes are unchanged. Frames0/300/599 were inspected;
+full manual clip playback is not claimed. Exact metrics and encoding hashes
+are in the Stage1 validation directory.

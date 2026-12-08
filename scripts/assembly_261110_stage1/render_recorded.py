@@ -36,15 +36,15 @@ try:
   canvas=Image.new('RGB',(960,540),'white');draw=ImageDraw.Draw(canvas)
   draw.text((8,2),a.case+' | recorded Isaac physics | t='+format((step+1)*.02,'.2f')+'s | phase='+str(trial['phase']),font=font,fill='black')
   for col,cam in enumerate(cameras):
-   renderer.update_scene(d,cam);renderer.scene.flags[mujoco.mjtRndFlag.mjRND_CULL_FACE]=False
+   cam.lookat[:2]=data['root'][step,idx,:2]-offset[:2];renderer.update_scene(d,cam);renderer.scene.flags[mujoco.mjtRndFlag.mjRND_CULL_FACE]=False
    canvas.paste(Image.fromarray(renderer.render()),(col*480,30))
-  draw.text((8,510),'Front (+X camera) / Side (+Y camera) | blue:left orange:right yellow:head green:torso',font=font,fill='black')
+  draw.text((8,510),'World +X / +Y views; cameras track root XY | blue:left orange:right yellow:head green:torso',font=font,fill='black')
   draw.text((8,525),'Saved link poses only; no resimulation. First failure: '+str(trial['first_failure_s'])+' | not walking acceptance',font=font,fill='black')
   writer.append_data(np.asarray(canvas))
   if frame in [0,frames//2,frames-1]:canvas.save(OUT/(a.case+'_'+str(frame)+'.jpg'))
 finally:writer.close();renderer.close()
 probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-count_frames','-show_entries','stream=codec_name,pix_fmt,width,height,nb_read_frames,r_frame_rate,duration','-of','json',str(video)]))
 stream=probe['streams'][0];assert int(stream['nb_read_frames'])==frames and stream['codec_name']=='h264' and stream['pix_fmt']=='yuv420p'
-receipt={'video':str(video),'sha256':sha(video),'frames':frames,'duration_s':duration,'trial':trial,'asset_sha256':sha(asset),'trajectory_sha256':sha(a.evaluation/'trajectory.npz'),'encoding':stream,'visual_review':'pending','camera_semantics':'fixed world front from+X and side from+Y; initial forward+X','scope':'exact saved link poses; original visual meshes; no dynamics'}
+receipt={'video':str(video),'sha256':sha(video),'frames':frames,'duration_s':duration,'trial':trial,'asset_sha256':sha(asset),'trajectory_sha256':sha(a.evaluation/'trajectory.npz'),'encoding':stream,'visual_review':'pending','camera_semantics':'world-axis front+X and side+Y, camera translation tracks root XY; initial forward+X','scope':'exact saved link poses; original visual meshes; no dynamics'}
 (OUT/(a.case+'_encoding.json')).write_text(json.dumps(receipt,indent=2)+'\n')
 print('VIDEO_ENCODED',str(video),frames,flush=True)

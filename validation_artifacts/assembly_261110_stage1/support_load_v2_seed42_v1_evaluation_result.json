@@ -1,0 +1,1727 @@
+{
+  "status": "completed",
+  "checkpoint": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/support_load_v2_seed42_v1/model_final.pt",
+  "checkpoint_sha256": "f2a672851eb74fef1a2093bcb6b124901e7129e304fd968201ec5c2885ae76ea",
+  "protocol": "first_episode_v1",
+  "seconds": 20.0,
+  "repetitions": 8,
+  "formal_gate_acceptance": false,
+  "seed": 42,
+  "cases": [
+    [
+      "stand",
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      "forward005",
+      0.05,
+      0.0,
+      0.0
+    ],
+    [
+      "forward010",
+      0.1,
+      0.0,
+      0.0
+    ],
+    [
+      "forward015",
+      0.15,
+      0.0,
+      0.0
+    ],
+    [
+      "forward020",
+      0.2,
+      0.0,
+      0.0
+    ],
+    [
+      "left005",
+      0.0,
+      0.05,
+      0.0
+    ],
+    [
+      "right005",
+      0.0,
+      -0.05,
+      0.0
+    ],
+    [
+      "turn_left03",
+      0.0,
+      0.0,
+      0.3
+    ],
+    [
+      "turn_right03",
+      0.0,
+      0.0,
+      -0.3
+    ]
+  ],
+  "limitations": [
+    "nominal model/no observation noise/no pushes",
+    "repetitions vary gait phase only, not independent training seeds",
+    "speed error thresholds and statistical trial protocol pending formal agreement"
+  ],
+  "wall_s": 157.47220847199787,
+  "finite": true,
+  "summaries": [
+    {
+      "case": "stand",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 3.197159933862957,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "forward005",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 1.3145717549618559,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "forward010",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 4.629333208938271,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "forward015",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 1.184973717937624,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "forward020",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 1.4899383893563471,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "left005",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 4.154658540397657,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "right005",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 2.033037432764793,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "turn_left03",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 220.82907949085526,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    },
+    {
+      "case": "turn_right03",
+      "trials": 8,
+      "survivors": 8,
+      "fall_rate": 0.0,
+      "max_survivor_heading_target_error_deg": 54.39419543466493,
+      "note": "early-terminated heading and speed errors are partial-duration diagnostics"
+    }
+  ],
+  "trials": [
+    {
+      "env": 0,
+      "case": "stand",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 2.9520065153046278,
+      "heading_target_error_deg": 2.9520065153046278,
+      "xy_velocity_mae_m_s": [
+        0.006730548106133938,
+        0.003081214614212513
+      ],
+      "yaw_rate_mae_rad_s": 0.0378127321600914,
+      "mean_velocity_m_s": [
+        0.006183105520904064,
+        -8.94272088771686e-05,
+        -5.4931981139816344e-05
+      ]
+    },
+    {
+      "env": 1,
+      "case": "stand",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 2.677640804552978,
+      "heading_target_error_deg": 2.677640804552978,
+      "xy_velocity_mae_m_s": [
+        0.006767531856894493,
+        0.0032960304524749517
+      ],
+      "yaw_rate_mae_rad_s": 0.03704854100942612,
+      "mean_velocity_m_s": [
+        0.006323839537799358,
+        -0.00035479114740155637,
+        6.211704749148339e-05
+      ]
+    },
+    {
+      "env": 2,
+      "case": "stand",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.021959818680018,
+      "heading_target_error_deg": 3.021959818680018,
+      "xy_velocity_mae_m_s": [
+        0.006986556574702263,
+        0.002676761709153652
+      ],
+      "yaw_rate_mae_rad_s": 0.03558172658085823,
+      "mean_velocity_m_s": [
+        0.006082986015826464,
+        -0.00041508773574605584,
+        4.100415935681667e-06
+      ]
+    },
+    {
+      "env": 3,
+      "case": "stand",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.197159933862957,
+      "heading_target_error_deg": 3.197159933862957,
+      "xy_velocity_mae_m_s": [
+        0.006844125688076019,
+        0.0032690572552382946
+      ],
+      "yaw_rate_mae_rad_s": 0.038980260491371155,
+      "mean_velocity_m_s": [
+        0.006063607521355152,
+        -0.0003258852520957589,
+        6.575888255611062e-05
+      ]
+    },
+    {
+      "env": 4,
+      "case": "stand",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 2.978841047893139,
+      "heading_target_error_deg": 2.978841047893139,
+      "xy_velocity_mae_m_s": [
+        0.007248592097312212,
+        0.0026849887799471617
+      ],
+      "yaw_rate_mae_rad_s": 0.03503204509615898,
+      "mean_velocity_m_s": [
+        0.00571870943531394,
+        -1.4242343240766786e-05,
+        4.167565566604026e-05
+      ]
+    },
+    {
+      "env": 5,
+      "case": "stand",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.171677138399874,
+      "heading_target_error_deg": 3.171677138399874,
+      "xy_velocity_mae_m_s": [
+        0.006571738515049219,
+        0.002963247010484338
+      ],
+      "yaw_rate_mae_rad_s": 0.03618895262479782,
+      "mean_velocity_m_s": [
+        0.005711417645215988,
+        -0.0002724046353250742,
+        -0.000302868866128847
+      ]
+    },
+    {
+      "env": 6,
+      "case": "stand",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.1418765961642854,
+      "heading_target_error_deg": 3.1418765961642854,
+      "xy_velocity_mae_m_s": [
+        0.0066395350731909275,
+        0.0032463103998452425
+      ],
+      "yaw_rate_mae_rad_s": 0.036485299468040466,
+      "mean_velocity_m_s": [
+        0.005073331296443939,
+        -0.00038799564936198294,
+        0.00017121991550084203
+      ]
+    },
+    {
+      "env": 7,
+      "case": "stand",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 2.841834283331853,
+      "heading_target_error_deg": 2.841834283331853,
+      "xy_velocity_mae_m_s": [
+        0.006922231987118721,
+        0.003297359449788928
+      ],
+      "yaw_rate_mae_rad_s": 0.03607688844203949,
+      "mean_velocity_m_s": [
+        0.006087927613407373,
+        -0.00018066714983433485,
+        5.143680755281821e-05
+      ]
+    },
+    {
+      "env": 8,
+      "case": "forward005",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.8774119004375366,
+      "heading_target_error_deg": 0.8774119004375366,
+      "xy_velocity_mae_m_s": [
+        0.005515044089406729,
+        0.003296580631285906
+      ],
+      "yaw_rate_mae_rad_s": 0.035225674510002136,
+      "mean_velocity_m_s": [
+        0.04625708982348442,
+        0.0003696464409586042,
+        6.682672392344102e-06
+      ]
+    },
+    {
+      "env": 9,
+      "case": "forward005",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.0497074776759279,
+      "heading_target_error_deg": 1.0497074776759279,
+      "xy_velocity_mae_m_s": [
+        0.005606118123978376,
+        0.003102901391685009
+      ],
+      "yaw_rate_mae_rad_s": 0.036022186279296875,
+      "mean_velocity_m_s": [
+        0.04630957916378975,
+        0.0002086761815007776,
+        0.00012045322364429012
+      ]
+    },
+    {
+      "env": 10,
+      "case": "forward005",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.7962350487910821,
+      "heading_target_error_deg": 0.7962350487910821,
+      "xy_velocity_mae_m_s": [
+        0.006365451496094465,
+        0.003148173913359642
+      ],
+      "yaw_rate_mae_rad_s": 0.03542528301477432,
+      "mean_velocity_m_s": [
+        0.04548182338476181,
+        0.00011404328688513488,
+        0.00038202936411835253
+      ]
+    },
+    {
+      "env": 11,
+      "case": "forward005",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.7477380910021999,
+      "heading_target_error_deg": 0.7477380910021999,
+      "xy_velocity_mae_m_s": [
+        0.0057053277269005775,
+        0.003418395994231105
+      ],
+      "yaw_rate_mae_rad_s": 0.03536650165915489,
+      "mean_velocity_m_s": [
+        0.04637816175818443,
+        0.00028666850994341075,
+        0.00011180177534697577
+      ]
+    },
+    {
+      "env": 12,
+      "case": "forward005",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.4388546585781415,
+      "heading_target_error_deg": 0.4388546585781415,
+      "xy_velocity_mae_m_s": [
+        0.0058658127672970295,
+        0.0030921711586415768
+      ],
+      "yaw_rate_mae_rad_s": 0.035033050924539566,
+      "mean_velocity_m_s": [
+        0.0459958016872406,
+        0.00018910874496214092,
+        3.1378542189486325e-05
+      ]
+    },
+    {
+      "env": 13,
+      "case": "forward005",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.3145717549618559,
+      "heading_target_error_deg": 1.3145717549618559,
+      "xy_velocity_mae_m_s": [
+        0.005743453279137611,
+        0.0031985745299607515
+      ],
+      "yaw_rate_mae_rad_s": 0.038300931453704834,
+      "mean_velocity_m_s": [
+        0.046183113008737564,
+        8.373519813176244e-05,
+        0.00013104530808050185
+      ]
+    },
+    {
+      "env": 14,
+      "case": "forward005",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.692501283967249,
+      "heading_target_error_deg": 0.692501283967249,
+      "xy_velocity_mae_m_s": [
+        0.0056716324761509895,
+        0.0031953267753124237
+      ],
+      "yaw_rate_mae_rad_s": 0.034502092748880386,
+      "mean_velocity_m_s": [
+        0.046044886112213135,
+        0.00028077210299670696,
+        6.94131595082581e-05
+      ]
+    },
+    {
+      "env": 15,
+      "case": "forward005",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.33634288396593237,
+      "heading_target_error_deg": 0.33634288396593237,
+      "xy_velocity_mae_m_s": [
+        0.006244133226573467,
+        0.0030725353863090277
+      ],
+      "yaw_rate_mae_rad_s": 0.03858829662203789,
+      "mean_velocity_m_s": [
+        0.0454527884721756,
+        0.00029180553974583745,
+        0.00021136211580596864
+      ]
+    },
+    {
+      "env": 16,
+      "case": "forward010",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.3625008844223943,
+      "heading_target_error_deg": 3.3625008844223943,
+      "xy_velocity_mae_m_s": [
+        0.008403455838561058,
+        0.004612195771187544
+      ],
+      "yaw_rate_mae_rad_s": 0.04466923326253891,
+      "mean_velocity_m_s": [
+        0.1021808311343193,
+        0.0001751894160406664,
+        0.0005311329732649028
+      ]
+    },
+    {
+      "env": 17,
+      "case": "forward010",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.625326990571308,
+      "heading_target_error_deg": 3.625326990571308,
+      "xy_velocity_mae_m_s": [
+        0.00924097653478384,
+        0.005105904303491116
+      ],
+      "yaw_rate_mae_rad_s": 0.046415358781814575,
+      "mean_velocity_m_s": [
+        0.10278451442718506,
+        0.000279406231129542,
+        0.0008462290861643851
+      ]
+    },
+    {
+      "env": 18,
+      "case": "forward010",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.340915138767627,
+      "heading_target_error_deg": 3.340915138767627,
+      "xy_velocity_mae_m_s": [
+        0.008693967945873737,
+        0.004800404421985149
+      ],
+      "yaw_rate_mae_rad_s": 0.0430871956050396,
+      "mean_velocity_m_s": [
+        0.10289520770311356,
+        0.0006814570515416563,
+        0.0009572712588123977
+      ]
+    },
+    {
+      "env": 19,
+      "case": "forward010",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.396372859733545,
+      "heading_target_error_deg": 3.396372859733545,
+      "xy_velocity_mae_m_s": [
+        0.00828251801431179,
+        0.004477054346352816
+      ],
+      "yaw_rate_mae_rad_s": 0.04203594848513603,
+      "mean_velocity_m_s": [
+        0.10271263122558594,
+        0.0003629783750511706,
+        0.0002559793647378683
+      ]
+    },
+    {
+      "env": 20,
+      "case": "forward010",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 4.629333208938271,
+      "heading_target_error_deg": 4.629333208938271,
+      "xy_velocity_mae_m_s": [
+        0.008941281586885452,
+        0.004681840073317289
+      ],
+      "yaw_rate_mae_rad_s": 0.03614255040884018,
+      "mean_velocity_m_s": [
+        0.10517214238643646,
+        0.0007434843573719263,
+        0.001061498885974288
+      ]
+    },
+    {
+      "env": 21,
+      "case": "forward010",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.5107571839901026,
+      "heading_target_error_deg": 3.5107571839901026,
+      "xy_velocity_mae_m_s": [
+        0.008038539439439774,
+        0.004445746541023254
+      ],
+      "yaw_rate_mae_rad_s": 0.04334760829806328,
+      "mean_velocity_m_s": [
+        0.103118896484375,
+        0.00046427836059592664,
+        0.0005173947429284453
+      ]
+    },
+    {
+      "env": 22,
+      "case": "forward010",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 4.38843499823286,
+      "heading_target_error_deg": 4.38843499823286,
+      "xy_velocity_mae_m_s": [
+        0.009317480027675629,
+        0.004518373403698206
+      ],
+      "yaw_rate_mae_rad_s": 0.03750510513782501,
+      "mean_velocity_m_s": [
+        0.10450822860002518,
+        0.0006354930810630322,
+        0.0010908464901149273
+      ]
+    },
+    {
+      "env": 23,
+      "case": "forward010",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.5165472634155694,
+      "heading_target_error_deg": 3.5165472634155694,
+      "xy_velocity_mae_m_s": [
+        0.008685339242219925,
+        0.004875238984823227
+      ],
+      "yaw_rate_mae_rad_s": 0.04242385923862457,
+      "mean_velocity_m_s": [
+        0.10167942941188812,
+        0.00028811104129999876,
+        0.0002870485186576843
+      ]
+    },
+    {
+      "env": 24,
+      "case": "forward015",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.184973717937624,
+      "heading_target_error_deg": 1.184973717937624,
+      "xy_velocity_mae_m_s": [
+        0.016663843765854836,
+        0.005919839721173048
+      ],
+      "yaw_rate_mae_rad_s": 0.030267713591456413,
+      "mean_velocity_m_s": [
+        0.1562642604112625,
+        8.535625238437206e-05,
+        0.0004082548839505762
+      ]
+    },
+    {
+      "env": 25,
+      "case": "forward015",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.8063215840087513,
+      "heading_target_error_deg": 0.8063215840087513,
+      "xy_velocity_mae_m_s": [
+        0.01668260246515274,
+        0.0062119560316205025
+      ],
+      "yaw_rate_mae_rad_s": 0.030133172869682312,
+      "mean_velocity_m_s": [
+        0.1560257226228714,
+        5.302695353748277e-05,
+        8.802232332527637e-05
+      ]
+    },
+    {
+      "env": 26,
+      "case": "forward015",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.7944326259021393,
+      "heading_target_error_deg": 0.7944326259021393,
+      "xy_velocity_mae_m_s": [
+        0.018305547535419464,
+        0.00666380487382412
+      ],
+      "yaw_rate_mae_rad_s": 0.04405202716588974,
+      "mean_velocity_m_s": [
+        0.15609191358089447,
+        -0.0007918814662843943,
+        0.0008072204072959721
+      ]
+    },
+    {
+      "env": 27,
+      "case": "forward015",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.9813250110879354,
+      "heading_target_error_deg": 0.9813250110879354,
+      "xy_velocity_mae_m_s": [
+        0.017949232831597328,
+        0.006687364540994167
+      ],
+      "yaw_rate_mae_rad_s": 0.04190311208367348,
+      "mean_velocity_m_s": [
+        0.15637251734733582,
+        -0.000973668007645756,
+        0.0007715582032687962
+      ]
+    },
+    {
+      "env": 28,
+      "case": "forward015",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.912244691265838,
+      "heading_target_error_deg": 0.912244691265838,
+      "xy_velocity_mae_m_s": [
+        0.016721464693546295,
+        0.0057267663069069386
+      ],
+      "yaw_rate_mae_rad_s": 0.026870232075452805,
+      "mean_velocity_m_s": [
+        0.15608318150043488,
+        0.0003560759068932384,
+        0.0009072143584489822
+      ]
+    },
+    {
+      "env": 29,
+      "case": "forward015",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.987323624726499,
+      "heading_target_error_deg": 0.987323624726499,
+      "xy_velocity_mae_m_s": [
+        0.016383685171604156,
+        0.006156756542623043
+      ],
+      "yaw_rate_mae_rad_s": 0.02989025041460991,
+      "mean_velocity_m_s": [
+        0.15651065111160278,
+        0.0005870267632417381,
+        0.0002032096090260893
+      ]
+    },
+    {
+      "env": 30,
+      "case": "forward015",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.9462923305047053,
+      "heading_target_error_deg": 0.9462923305047053,
+      "xy_velocity_mae_m_s": [
+        0.017419252544641495,
+        0.006568158511072397
+      ],
+      "yaw_rate_mae_rad_s": 0.0316845178604126,
+      "mean_velocity_m_s": [
+        0.15611249208450317,
+        -0.00025228477898053825,
+        0.0002504796430002898
+      ]
+    },
+    {
+      "env": 31,
+      "case": "forward015",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 0.8180230854391584,
+      "heading_target_error_deg": 0.8180230854391584,
+      "xy_velocity_mae_m_s": [
+        0.016593217849731445,
+        0.005932968109846115
+      ],
+      "yaw_rate_mae_rad_s": 0.0307778213173151,
+      "mean_velocity_m_s": [
+        0.15561214089393616,
+        8.818596688797697e-05,
+        0.000113828202302102
+      ]
+    },
+    {
+      "env": 32,
+      "case": "forward020",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -1.1749566385400987,
+      "heading_target_error_deg": -1.1749566385400987,
+      "xy_velocity_mae_m_s": [
+        0.01821817085146904,
+        0.007186986971646547
+      ],
+      "yaw_rate_mae_rad_s": 0.042222633957862854,
+      "mean_velocity_m_s": [
+        0.1901499181985855,
+        0.0007820287137292325,
+        0.0006175634334795177
+      ]
+    },
+    {
+      "env": 33,
+      "case": "forward020",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -1.3223821096282984,
+      "heading_target_error_deg": -1.3223821096282984,
+      "xy_velocity_mae_m_s": [
+        0.018990395590662956,
+        0.006743369624018669
+      ],
+      "yaw_rate_mae_rad_s": 0.03533472493290901,
+      "mean_velocity_m_s": [
+        0.18819281458854675,
+        0.001236490672454238,
+        0.001139849773608148
+      ]
+    },
+    {
+      "env": 34,
+      "case": "forward020",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -1.4899383893563471,
+      "heading_target_error_deg": -1.4899383893563471,
+      "xy_velocity_mae_m_s": [
+        0.018709653988480568,
+        0.007332376204431057
+      ],
+      "yaw_rate_mae_rad_s": 0.045520033687353134,
+      "mean_velocity_m_s": [
+        0.18952856957912445,
+        0.0007272146176546812,
+        0.0008398102363571525
+      ]
+    },
+    {
+      "env": 35,
+      "case": "forward020",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -1.3261708369052456,
+      "heading_target_error_deg": -1.3261708369052456,
+      "xy_velocity_mae_m_s": [
+        0.01971234567463398,
+        0.007376744877547026
+      ],
+      "yaw_rate_mae_rad_s": 0.04443556070327759,
+      "mean_velocity_m_s": [
+        0.18745243549346924,
+        0.0009267248096875846,
+        0.001023351214826107
+      ]
+    },
+    {
+      "env": 36,
+      "case": "forward020",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -1.2427681440021605,
+      "heading_target_error_deg": -1.2427681440021605,
+      "xy_velocity_mae_m_s": [
+        0.018306542187929153,
+        0.007206536829471588
+      ],
+      "yaw_rate_mae_rad_s": 0.04386601969599724,
+      "mean_velocity_m_s": [
+        0.18973127007484436,
+        0.0006259861984290183,
+        0.0007489185081794858
+      ]
+    },
+    {
+      "env": 37,
+      "case": "forward020",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -0.8558456648446072,
+      "heading_target_error_deg": -0.8558456648446072,
+      "xy_velocity_mae_m_s": [
+        0.018761493265628815,
+        0.00671360781416297
+      ],
+      "yaw_rate_mae_rad_s": 0.03434471786022186,
+      "mean_velocity_m_s": [
+        0.18833152949810028,
+        0.0013712908839806914,
+        0.0009685773984529078
+      ]
+    },
+    {
+      "env": 38,
+      "case": "forward020",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -0.8440049449490084,
+      "heading_target_error_deg": -0.8440049449490084,
+      "xy_velocity_mae_m_s": [
+        0.018199436366558075,
+        0.006663625594228506
+      ],
+      "yaw_rate_mae_rad_s": 0.032765038311481476,
+      "mean_velocity_m_s": [
+        0.19072212278842926,
+        0.0006901480373926461,
+        0.00022164828260429204
+      ]
+    },
+    {
+      "env": 39,
+      "case": "forward020",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -1.3567632541977328,
+      "heading_target_error_deg": -1.3567632541977328,
+      "xy_velocity_mae_m_s": [
+        0.018458828330039978,
+        0.006112180184572935
+      ],
+      "yaw_rate_mae_rad_s": 0.035883642733097076,
+      "mean_velocity_m_s": [
+        0.18879207968711853,
+        0.0009075698326341808,
+        0.0003639427595771849
+      ]
+    },
+    {
+      "env": 40,
+      "case": "left005",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.9137825278070486,
+      "heading_target_error_deg": 3.9137825278070486,
+      "xy_velocity_mae_m_s": [
+        0.005894330330193043,
+        0.04930388927459717
+      ],
+      "yaw_rate_mae_rad_s": 0.0354490801692009,
+      "mean_velocity_m_s": [
+        0.004153298679739237,
+        0.0006961270701140165,
+        -4.332307435106486e-05
+      ]
+    },
+    {
+      "env": 41,
+      "case": "left005",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.6773973645957234,
+      "heading_target_error_deg": 3.6773973645957234,
+      "xy_velocity_mae_m_s": [
+        0.0051265256479382515,
+        0.04938552901148796
+      ],
+      "yaw_rate_mae_rad_s": 0.033700890839099884,
+      "mean_velocity_m_s": [
+        0.004137325566262007,
+        0.000614490476436913,
+        -0.00012822108692489564
+      ]
+    },
+    {
+      "env": 42,
+      "case": "left005",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 4.154658540397657,
+      "heading_target_error_deg": 4.154658540397657,
+      "xy_velocity_mae_m_s": [
+        0.005891883280128241,
+        0.049463625997304916
+      ],
+      "yaw_rate_mae_rad_s": 0.034252677112817764,
+      "mean_velocity_m_s": [
+        0.00526182958856225,
+        0.0005363464588299394,
+        6.76025592838414e-05
+      ]
+    },
+    {
+      "env": 43,
+      "case": "left005",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.9008943877300575,
+      "heading_target_error_deg": 3.9008943877300575,
+      "xy_velocity_mae_m_s": [
+        0.005693091079592705,
+        0.049359604716300964
+      ],
+      "yaw_rate_mae_rad_s": 0.034627750515937805,
+      "mean_velocity_m_s": [
+        0.0042632524855434895,
+        0.0006403774605132639,
+        -3.6920471757184714e-05
+      ]
+    },
+    {
+      "env": 44,
+      "case": "left005",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 4.1479098866108615,
+      "heading_target_error_deg": 4.1479098866108615,
+      "xy_velocity_mae_m_s": [
+        0.0063057527877390385,
+        0.04921973496675491
+      ],
+      "yaw_rate_mae_rad_s": 0.03435923159122467,
+      "mean_velocity_m_s": [
+        0.004415174480527639,
+        0.0007802617037668824,
+        0.00019454698485787958
+      ]
+    },
+    {
+      "env": 45,
+      "case": "left005",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.982243221405379,
+      "heading_target_error_deg": 3.982243221405379,
+      "xy_velocity_mae_m_s": [
+        0.0055717648938298225,
+        0.049463722854852676
+      ],
+      "yaw_rate_mae_rad_s": 0.03586113825440407,
+      "mean_velocity_m_s": [
+        0.003277990035712719,
+        0.0005362966912798584,
+        4.47616730525624e-05
+      ]
+    },
+    {
+      "env": 46,
+      "case": "left005",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 3.9185666484338193,
+      "heading_target_error_deg": 3.9185666484338193,
+      "xy_velocity_mae_m_s": [
+        0.005418845452368259,
+        0.04963816702365875
+      ],
+      "yaw_rate_mae_rad_s": 0.03202582523226738,
+      "mean_velocity_m_s": [
+        0.004317288752645254,
+        0.00036181320319883525,
+        -0.0002009904565056786
+      ]
+    },
+    {
+      "env": 47,
+      "case": "left005",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 4.0431010606838385,
+      "heading_target_error_deg": 4.0431010606838385,
+      "xy_velocity_mae_m_s": [
+        0.005562680307775736,
+        0.04974956810474396
+      ],
+      "yaw_rate_mae_rad_s": 0.03560703247785568,
+      "mean_velocity_m_s": [
+        0.004330000374466181,
+        0.000250437471549958,
+        0.00017409020802006125
+      ]
+    },
+    {
+      "env": 48,
+      "case": "right005",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.9153718429422792,
+      "heading_target_error_deg": 1.9153718429422792,
+      "xy_velocity_mae_m_s": [
+        0.007888761349022388,
+        0.04897657036781311
+      ],
+      "yaw_rate_mae_rad_s": 0.03576335683465004,
+      "mean_velocity_m_s": [
+        0.006886863149702549,
+        -0.0010234282817691565,
+        -0.00011545192683115602
+      ]
+    },
+    {
+      "env": 49,
+      "case": "right005",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.6428432396339507,
+      "heading_target_error_deg": 1.6428432396339507,
+      "xy_velocity_mae_m_s": [
+        0.008375715464353561,
+        0.04879137873649597
+      ],
+      "yaw_rate_mae_rad_s": 0.03580358996987343,
+      "mean_velocity_m_s": [
+        0.007374956272542477,
+        -0.0012086729984730482,
+        -4.748102946905419e-05
+      ]
+    },
+    {
+      "env": 50,
+      "case": "right005",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.7564351552250808,
+      "heading_target_error_deg": 1.7564351552250808,
+      "xy_velocity_mae_m_s": [
+        0.007859159260988235,
+        0.04887424781918526
+      ],
+      "yaw_rate_mae_rad_s": 0.03884229436516762,
+      "mean_velocity_m_s": [
+        0.006929464638233185,
+        -0.0011257437290623784,
+        -0.0003769959439523518
+      ]
+    },
+    {
+      "env": 51,
+      "case": "right005",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.9538706310858793,
+      "heading_target_error_deg": 1.9538706310858793,
+      "xy_velocity_mae_m_s": [
+        0.007642589509487152,
+        0.04869196191430092
+      ],
+      "yaw_rate_mae_rad_s": 0.03692847490310669,
+      "mean_velocity_m_s": [
+        0.007243491243571043,
+        -0.0013080521021038294,
+        0.00011668202205328271
+      ]
+    },
+    {
+      "env": 52,
+      "case": "right005",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 2.0117140090628363,
+      "heading_target_error_deg": 2.0117140090628363,
+      "xy_velocity_mae_m_s": [
+        0.00834311731159687,
+        0.048900894820690155
+      ],
+      "yaw_rate_mae_rad_s": 0.03505144640803337,
+      "mean_velocity_m_s": [
+        0.006944331340491772,
+        -0.0010991417802870274,
+        -3.5598604881670326e-06
+      ]
+    },
+    {
+      "env": 53,
+      "case": "right005",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 2.033037432764793,
+      "heading_target_error_deg": 2.033037432764793,
+      "xy_velocity_mae_m_s": [
+        0.007938113063573837,
+        0.04870006442070007
+      ],
+      "yaw_rate_mae_rad_s": 0.03605565056204796,
+      "mean_velocity_m_s": [
+        0.006670712027698755,
+        -0.0012999374885112047,
+        0.00021426260354928672
+      ]
+    },
+    {
+      "env": 54,
+      "case": "right005",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.6972953219662907,
+      "heading_target_error_deg": 1.6972953219662907,
+      "xy_velocity_mae_m_s": [
+        0.007598091382533312,
+        0.04917711764574051
+      ],
+      "yaw_rate_mae_rad_s": 0.036219656467437744,
+      "mean_velocity_m_s": [
+        0.006866398733109236,
+        -0.0008228424121625721,
+        -0.00020099557877983898
+      ]
+    },
+    {
+      "env": 55,
+      "case": "right005",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 1.8764788248175226,
+      "heading_target_error_deg": 1.8764788248175226,
+      "xy_velocity_mae_m_s": [
+        0.007757644169032574,
+        0.048990581184625626
+      ],
+      "yaw_rate_mae_rad_s": 0.03783103823661804,
+      "mean_velocity_m_s": [
+        0.007219841703772545,
+        -0.0010094173485413194,
+        -0.00018977954459842294
+      ]
+    },
+    {
+      "env": 56,
+      "case": "turn_left03",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 123.9478732068247,
+      "heading_target_error_deg": -219.82681753204758,
+      "xy_velocity_mae_m_s": [
+        0.004437130410224199,
+        0.0042246123775839806
+      ],
+      "yaw_rate_mae_rad_s": 0.17786677181720734,
+      "mean_velocity_m_s": [
+        0.0019029582617804408,
+        0.002995835617184639,
+        -0.00047532975440844893
+      ]
+    },
+    {
+      "env": 57,
+      "case": "turn_left03",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 122.94561124801702,
+      "heading_target_error_deg": -220.82907949085526,
+      "xy_velocity_mae_m_s": [
+        0.004964914172887802,
+        0.004484625067561865
+      ],
+      "yaw_rate_mae_rad_s": 0.17355705797672272,
+      "mean_velocity_m_s": [
+        0.0018780551617965102,
+        0.003064502030611038,
+        -4.048556729685515e-05
+      ]
+    },
+    {
+      "env": 58,
+      "case": "turn_left03",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 123.21134658786553,
+      "heading_target_error_deg": -220.56334415100673,
+      "xy_velocity_mae_m_s": [
+        0.004735304042696953,
+        0.004429866559803486
+      ],
+      "yaw_rate_mae_rad_s": 0.17293713986873627,
+      "mean_velocity_m_s": [
+        0.001688210992142558,
+        0.00314231775701046,
+        -4.389601599541493e-05
+      ]
+    },
+    {
+      "env": 59,
+      "case": "turn_left03",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 125.58959113610729,
+      "heading_target_error_deg": -218.18509960276498,
+      "xy_velocity_mae_m_s": [
+        0.0049822162836790085,
+        0.0043500554747879505
+      ],
+      "yaw_rate_mae_rad_s": 0.17506499588489532,
+      "mean_velocity_m_s": [
+        0.001599912066012621,
+        0.0029520990792661905,
+        0.00019973533926531672
+      ]
+    },
+    {
+      "env": 60,
+      "case": "turn_left03",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 124.6211795948262,
+      "heading_target_error_deg": -219.15351114404606,
+      "xy_velocity_mae_m_s": [
+        0.004587049596011639,
+        0.004581662360578775
+      ],
+      "yaw_rate_mae_rad_s": 0.1761905699968338,
+      "mean_velocity_m_s": [
+        0.002011103555560112,
+        0.0034480951726436615,
+        -0.0002665003703441471
+      ]
+    },
+    {
+      "env": 61,
+      "case": "turn_left03",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 123.53512487528081,
+      "heading_target_error_deg": -220.23956586359145,
+      "xy_velocity_mae_m_s": [
+        0.004965678788721561,
+        0.0045397523790597916
+      ],
+      "yaw_rate_mae_rad_s": 0.17365190386772156,
+      "mean_velocity_m_s": [
+        0.001600252347998321,
+        0.0032042982056736946,
+        -8.347255061380565e-05
+      ]
+    },
+    {
+      "env": 62,
+      "case": "turn_left03",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 123.98377268110228,
+      "heading_target_error_deg": -219.79091805777,
+      "xy_velocity_mae_m_s": [
+        0.004798936191946268,
+        0.004526911303400993
+      ],
+      "yaw_rate_mae_rad_s": 0.17814916372299194,
+      "mean_velocity_m_s": [
+        0.0015761764952912927,
+        0.0031754153314977884,
+        -0.00045342615339905024
+      ]
+    },
+    {
+      "env": 63,
+      "case": "turn_left03",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": 124.40340584332952,
+      "heading_target_error_deg": -219.37128489554277,
+      "xy_velocity_mae_m_s": [
+        0.005251189693808556,
+        0.004160532262176275
+      ],
+      "yaw_rate_mae_rad_s": 0.1751980483531952,
+      "mean_velocity_m_s": [
+        0.0014877747744321823,
+        0.0029360793996602297,
+        0.0001491209550295025
+      ]
+    },
+    {
+      "env": 64,
+      "case": "turn_right03",
+      "phase": 0.0,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -290.10458414868793,
+      "heading_target_error_deg": 53.67010659018437,
+      "xy_velocity_mae_m_s": [
+        0.004875015001744032,
+        0.011606874875724316
+      ],
+      "yaw_rate_mae_rad_s": 0.07099860161542892,
+      "mean_velocity_m_s": [
+        0.00352132017724216,
+        -0.009747520089149475,
+        -0.0002592065720818937
+      ]
+    },
+    {
+      "env": 65,
+      "case": "turn_right03",
+      "phase": 0.125,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -291.4377619425935,
+      "heading_target_error_deg": 52.33692879627875,
+      "xy_velocity_mae_m_s": [
+        0.00478728162124753,
+        0.011797158978879452
+      ],
+      "yaw_rate_mae_rad_s": 0.06444674730300903,
+      "mean_velocity_m_s": [
+        0.00303863943554461,
+        -0.009885162115097046,
+        0.0003395280218683183
+      ]
+    },
+    {
+      "env": 66,
+      "case": "turn_right03",
+      "phase": 0.25,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -294.56215001614584,
+      "heading_target_error_deg": 49.21254072272646,
+      "xy_velocity_mae_m_s": [
+        0.005825563799589872,
+        0.011961312964558601
+      ],
+      "yaw_rate_mae_rad_s": 0.06814640760421753,
+      "mean_velocity_m_s": [
+        0.0048768226988613605,
+        -0.010236022993922234,
+        0.00041517807403579354
+      ]
+    },
+    {
+      "env": 67,
+      "case": "turn_right03",
+      "phase": 0.375,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -294.34956037822917,
+      "heading_target_error_deg": 49.4251303606431,
+      "xy_velocity_mae_m_s": [
+        0.005613008048385382,
+        0.011823905631899834
+      ],
+      "yaw_rate_mae_rad_s": 0.0679277703166008,
+      "mean_velocity_m_s": [
+        0.004949623718857765,
+        -0.010092165321111679,
+        0.00045627765939570963
+      ]
+    },
+    {
+      "env": 68,
+      "case": "turn_right03",
+      "phase": 0.5,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -293.2205710895611,
+      "heading_target_error_deg": 50.55411964931119,
+      "xy_velocity_mae_m_s": [
+        0.005526949185878038,
+        0.012095026671886444
+      ],
+      "yaw_rate_mae_rad_s": 0.06529194861650467,
+      "mean_velocity_m_s": [
+        0.004679328761994839,
+        -0.010134474374353886,
+        0.0002148776693502441
+      ]
+    },
+    {
+      "env": 69,
+      "case": "turn_right03",
+      "phase": 0.625,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -294.18063613967644,
+      "heading_target_error_deg": 49.59405459919586,
+      "xy_velocity_mae_m_s": [
+        0.006013696081936359,
+        0.011917926371097565
+      ],
+      "yaw_rate_mae_rad_s": 0.0696229413151741,
+      "mean_velocity_m_s": [
+        0.005243699532002211,
+        -0.010045805014669895,
+        0.000260763248661533
+      ]
+    },
+    {
+      "env": 70,
+      "case": "turn_right03",
+      "phase": 0.75,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -293.9763178608447,
+      "heading_target_error_deg": 49.79837287802762,
+      "xy_velocity_mae_m_s": [
+        0.005612103268504143,
+        0.012073760852217674
+      ],
+      "yaw_rate_mae_rad_s": 0.06645866483449936,
+      "mean_velocity_m_s": [
+        0.004799912683665752,
+        -0.010245372541248798,
+        0.0003952585975639522
+      ]
+    },
+    {
+      "env": 71,
+      "case": "turn_right03",
+      "phase": 0.875,
+      "survived_full_duration": true,
+      "first_failure_s": null,
+      "valid_duration_s": 20.0,
+      "failure_reasons": [],
+      "heading_change_deg": -289.38049530420733,
+      "heading_target_error_deg": 54.39419543466493,
+      "xy_velocity_mae_m_s": [
+        0.005235554184764624,
+        0.011613542214035988
+      ],
+      "yaw_rate_mae_rad_s": 0.07147612422704697,
+      "mean_velocity_m_s": [
+        0.003155277343466878,
+        -0.009731890633702278,
+        -0.00014187212218530476
+      ]
+    }
+  ],
+  "body_names": [
+    "base_link",
+    "left_hip_linkage",
+    "right_hip_linkage",
+    "waist",
+    "left_thigh",
+    "right_thigh",
+    "waist_gearbox",
+    "left_knee_linkage",
+    "right_knee_linkage",
+    "chest",
+    "left_calf",
+    "right_calf",
+    "left_shoulder_linkage",
+    "neck",
+    "right_shoulder_linkage",
+    "left_ankle",
+    "right_ankle",
+    "left_upper_arm",
+    "neck_linkage",
+    "right_upper_arm",
+    "left_foot",
+    "right_foot",
+    "left_elbow_linkage",
+    "head",
+    "right_elbow_linkage",
+    "left_foot_terminal",
+    "right_foot_terminal",
+    "left_force_arm",
+    "right_force_arm",
+    "left_hand",
+    "right_hand"
+  ],
+  "joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_pitch_joint",
+    "left_ankle_yaw_joint",
+    "left_ankle_pitch_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_pitch_joint",
+    "right_ankle_yaw_joint",
+    "right_ankle_pitch_joint",
+    "waist_yaw_joint",
+    "waist_pitch_joint",
+    "waist_roll_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_pitch_joint",
+    "right_wrist_yaw_joint",
+    "neck_yaw_joint",
+    "neck_roll_joint",
+    "neck_pitch_joint",
+    "Lfoot_joint",
+    "Rfoot_joint"
+  ],
+  "policy_updates": 1000
+}

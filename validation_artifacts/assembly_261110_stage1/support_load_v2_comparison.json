@@ -1,0 +1,486 @@
+{
+  "baseline": {
+    "checkpoint_sha256": "2902172d50e6bea45f50af6d9e9f2db0ff9792661c84a045c0144b6ea818c96e",
+    "seconds": 20.0,
+    "repetitions": 8,
+    "rows": [
+      {
+        "case": "stand",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0007477412218577228,
+          -0.00020237883472873364,
+          -0.0001478069298173068
+        ],
+        "xy_mae_m_s": [
+          0.0013023079081904143,
+          0.0025793742679525167
+        ],
+        "yaw_mae_rad_s": 0.004668739042244852,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 1.2403984384935784e-07,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 0.31647389702089834
+      },
+      {
+        "case": "forward005",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0008294206709251739,
+          -0.00028926163213327527,
+          -0.00014261097749113105
+        ],
+        "xy_mae_m_s": [
+          0.049170592334121466,
+          0.002724835940171033
+        ],
+        "yaw_mae_rad_s": 0.005031219101510942,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 2.8370590669964113e-07,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 0.2938174658528785
+      },
+      {
+        "case": "forward010",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0009207554103340954,
+          -0.0003570649787434377,
+          -0.00014345710224006325
+        ],
+        "xy_mae_m_s": [
+          0.09907921683043242,
+          0.002827313815942034
+        ],
+        "yaw_mae_rad_s": 0.005087960860691965,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 3.906696519392211e-07,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 0.25060678099689526
+      },
+      {
+        "case": "forward015",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0010199780517723411,
+          -0.00043154892046004534,
+          -0.0001473968859500019
+        ],
+        "xy_mae_m_s": [
+          0.14898005686700344,
+          0.002852910110959783
+        ],
+        "yaw_mae_rad_s": 0.005071962543297559,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 3.803256188560089e-07,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 0.1325454470790241
+      },
+      {
+        "case": "forward020",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0011158279667142779,
+          -0.0005057775233581197,
+          -0.00015231499310175423
+        ],
+        "xy_mae_m_s": [
+          0.19888410530984402,
+          0.002850758843123913
+        ],
+        "yaw_mae_rad_s": 0.005289674212690443,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 5.446016752182203e-07,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 0.45115297446770475
+      },
+      {
+        "case": "left005",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0007349234074354172,
+          -0.00017249397023988422,
+          -0.00013558443424699362
+        ],
+        "xy_mae_m_s": [
+          0.0011583667801460251,
+          0.05017250031232834
+        ],
+        "yaw_mae_rad_s": 0.004607167618814856,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 7.027660990140822e-07,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 0.4469238067109975
+      },
+      {
+        "case": "right005",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0006765206562704407,
+          -0.000258771102380706,
+          -0.00013269605551613495
+        ],
+        "xy_mae_m_s": [
+          0.0014530978514812887,
+          0.04974124114960432
+        ],
+        "yaw_mae_rad_s": 0.005561988626141101,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 9.231220105387211e-07,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 1.4054456409504101
+      },
+      {
+        "case": "turn_left03",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0010367498034611344,
+          -0.00020456176025618333,
+          -0.00018487227498553693
+        ],
+        "xy_mae_m_s": [
+          0.001561707496875897,
+          0.0009677206326159649
+        ],
+        "yaw_mae_rad_s": 0.29686862230300903,
+        "unloaded_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 1.0753285655286382e-06,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 333.23023270869
+      },
+      {
+        "case": "turn_right03",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          -7.871355819588643e-05,
+          -0.0005426355128292926,
+          0.00011767540036089486
+        ],
+        "xy_mae_m_s": [
+          0.002073505980661139,
+          0.0006783153876313008
+        ],
+        "yaw_mae_rad_s": 0.2976822406053543,
+        "unloaded_fraction_per_foot": [
+          0.001375,
+          0.0
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 2.7941901287343446e-06,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 334.60799036690577
+      }
+    ]
+  },
+  "candidate": {
+    "checkpoint_sha256": "f2a672851eb74fef1a2093bcb6b124901e7129e304fd968201ec5c2885ae76ea",
+    "seconds": 20.0,
+    "repetitions": 8,
+    "rows": [
+      {
+        "case": "stand",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.005905615573283285,
+          -0.0002550626402353373,
+          4.813484679289104e-06
+        ],
+        "xy_mae_m_s": [
+          0.006838857487309724,
+          0.003064371208893135
+        ],
+        "yaw_mae_rad_s": 0.03665080573409796,
+        "unloaded_fraction_per_foot": [
+          0.40525,
+          0.379875
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.002887161521294663,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 3.197159933862957
+      },
+      {
+        "case": "forward005",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.046012905426323414,
+          0.0002280570006405469,
+          0.00013302077013577218
+        ],
+        "xy_mae_m_s": [
+          0.005839621648192406,
+          0.00319058247259818
+        ],
+        "yaw_mae_rad_s": 0.03605800215154886,
+        "unloaded_fraction_per_foot": [
+          0.41,
+          0.403125
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.0028494418648050517,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 1.3145717549618559
+      },
+      {
+        "case": "forward010",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.10313148517161608,
+          0.0004537997392617399,
+          0.0006934251650818624
+        ],
+        "xy_mae_m_s": [
+          0.0087004448287189,
+          0.004689594730734825
+        ],
+        "yaw_mae_rad_s": 0.04195335740223527,
+        "unloaded_fraction_per_foot": [
+          0.423375,
+          0.42275
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.0024747991567173836,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 4.629333208938271
+      },
+      {
+        "case": "forward015",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.15613410994410515,
+          -0.00010602030124573503,
+          0.00044372345382726053
+        ],
+        "xy_mae_m_s": [
+          0.01708985585719347,
+          0.006233451829757541
+        ],
+        "yaw_mae_rad_s": 0.033197355922311544,
+        "unloaded_fraction_per_foot": [
+          0.41375,
+          0.428875
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.0026858717863408026,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 1.184973717937624
+      },
+      {
+        "case": "forward020",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.1891125924885273,
+          0.0009084317207452841,
+          0.0007404577008855995
+        ],
+        "xy_mae_m_s": [
+          0.01866960828192532,
+          0.006916928512509912
+        ],
+        "yaw_mae_rad_s": 0.03929654648527503,
+        "unloaded_fraction_per_foot": [
+          0.337875,
+          0.40525
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.00265940955455329,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 1.4899383893563471
+      },
+      {
+        "case": "left005",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.004269519995432347,
+          0.0005520188169612084,
+          8.943291959440103e-06
+        ],
+        "xy_mae_m_s": [
+          0.005683109222445637,
+          0.049447980243712664
+        ],
+        "yaw_mae_rad_s": 0.03448545327410102,
+        "unloaded_fraction_per_foot": [
+          0.395375,
+          0.398125
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.003052967428859429,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 4.154658540397657
+      },
+      {
+        "case": "right005",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.007017007388640195,
+          -0.001112154517613817,
+          -7.541490731455269e-05
+        ],
+        "xy_mae_m_s": [
+          0.007925398938823491,
+          0.04888785211369395
+        ],
+        "yaw_mae_rad_s": 0.03656193846836686,
+        "unloaded_fraction_per_foot": [
+          0.405375,
+          0.372625
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.0029170266507982535,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 2.033037432764793
+      },
+      {
+        "case": "turn_left03",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.0017180554568767548,
+          0.0031148303241934627,
+          -0.00012678176472036284
+        ],
+        "xy_mae_m_s": [
+          0.004840302397496998,
+          0.00441225222311914
+        ],
+        "yaw_mae_rad_s": 0.17532695643603802,
+        "unloaded_fraction_per_foot": [
+          0.39875,
+          0.383375
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.0027173400403204904,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 220.82907949085526
+      },
+      {
+        "case": "turn_right03",
+        "survivors": 8,
+        "trials": 8,
+        "mean_actual_velocity_m_s": [
+          0.004283078043954447,
+          -0.010014801635406911,
+          0.00021010057207604405
+        ],
+        "xy_mae_m_s": [
+          0.0054361463990062475,
+          0.011861188570037484
+        ],
+        "yaw_mae_rad_s": 0.06804615072906017,
+        "unloaded_fraction_per_foot": [
+          0.41125,
+          0.446
+        ],
+        "raised_over5mm_fraction_per_foot": [
+          0.0,
+          0.0
+        ],
+        "max_valid_sole_height_m": 0.0031590927342150816,
+        "mean_valid_duration_s": 20.0,
+        "survivor_heading_target_error_deg_max": 54.39419543466493
+      }
+    ]
+  },
+  "formal_acceptance": false,
+  "scope": "All original first-episode samples; early failures retain partial duration. Phase repeats are not independent training seeds. No checkpoint selection."
+}
