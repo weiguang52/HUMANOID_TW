@@ -249,3 +249,17 @@ motion, failed side tracking and insufficient right turning.
 A mesh-face audit counted345766triangles in original visual sources, display
 parts and imported MuJoCo meshes, matching each mesh. Counts support absence
 of face loss, not by themselves complete vertex/transform equivalence.
+
+## lateral_v4 result: side improvement, forward regression
+
+All72 nominal20s trials survived. Side commands+/-0.05m/s achieved
++0.04483/-0.04109m/s (MAE0.00745/0.00943), but right side also moved forward
+0.03128m/s. Forward0.20 achieved only0.06405m/s versus clearance_v3 0.19285;
+forward0.10/0.15 achieved0.05145/0.05918. Standing drifted backward0.00989m/s.
+Turn yaw MAE0.10651/0.11956rad/s and integrated target error31.0/171.8deg
+remain insufficient. This variant is not an overall best or accepted policy.
+
+The remaining issue is balancing simultaneous command capabilities. All
+variants, raw trajectories and final checkpoints remain preserved; no5seed or
+Sim-to-Sim acceptance is claimed. A proposed next axis-reward decomposition
+is only a hypothesis, not an established cause or completed improvement.

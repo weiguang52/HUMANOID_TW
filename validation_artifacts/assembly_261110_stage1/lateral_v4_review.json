@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-08T19:40:45.993730",
+  "decision": "not_promoted_due_to_forward_and_standing_regression",
+  "formal_acceptance": false,
+  "checkpoint_matches_evaluation": true,
+  "findings": [
+    "Side speeds+0.04483/-0.04109m/s for+/-0.05 targets",
+    "Forward0.20 achieves0.06405 vs previous0.19285m/s",
+    "Standing vx-0.00989m/s",
+    "All72 nominal trials survive20s; formal5seed and Sim-to-Sim incomplete"
+  ],
+  "next": "Report tradeoff and preserve variants; investigate balanced command tracking before further expansion."
+}
