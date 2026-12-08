@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-08T22:40:24.151273+08:00",
+  "checks": [
+    {
+      "id": "A_seed0_cap0.6",
+      "expected_physics_ticks": 2000,
+      "actual_physics_ticks": 2000,
+      "control_ticks": 400,
+      "saved_torque_metrics_recomputed": true,
+      "finite": true,
+      "completed_ss_count": 3
+    },
+    {
+      "id": "A_seed42_cap0.6",
+      "expected_physics_ticks": 2000,
+      "actual_physics_ticks": 2000,
+      "control_ticks": 400,
+      "saved_torque_metrics_recomputed": true,
+      "finite": true,
+      "completed_ss_count": 3
+    },
+    {
+      "id": "A_seed123_cap0.6",
+      "expected_physics_ticks": 2000,
+      "actual_physics_ticks": 2000,
+      "control_ticks": 400,
+      "saved_torque_metrics_recomputed": true,
+      "finite": true,
+      "completed_ss_count": 3
+    },
+    {
+      "id": "B_seed0_cap0.6",
+      "expected_physics_ticks": 20000,
+      "actual_physics_ticks": 20000,
+      "control_ticks": 4000,
+      "saved_torque_metrics_recomputed": true,
+      "finite": true,
+      "completed_ss_count": 48
+    },
+    {
+      "id": "B_seed42_cap0.6",
+      "expected_physics_ticks": 20000,
+      "actual_physics_ticks": 20000,
+      "control_ticks": 4000,
+      "saved_torque_metrics_recomputed": true,
+      "finite": true,
+      "completed_ss_count": 48
+    },
+    {
+      "id": "B_seed123_cap0.6",
+      "expected_physics_ticks": 20000,
+      "actual_physics_ticks": 20000,
+      "control_ticks": 4000,
+      "saved_torque_metrics_recomputed": true,
+      "finite": true,
+      "completed_ss_count": 48
+    }
+  ],
+  "tbc_core_unchanged": true,
+  "ppo_steps": 0
+}

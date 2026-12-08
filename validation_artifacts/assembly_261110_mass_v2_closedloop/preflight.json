@@ -1,0 +1,83 @@
+{
+  "source_model": "/root/gpufree-data/projects/Traditional_Balance_Control/results/reference/silicone_sole_74x33_20261205/models/S74x33/robot.xml",
+  "source_model_sha256": "1baf4856b5ea385a75cc4e945d3e918544ef950c859abf9689a5e64e8c533aa2",
+  "new_model_sha256": "f66be025365862d300056e577caa66cdb4c8eb5fd13e9f76b26de3c2fd3d227f",
+  "total_mass_kg": 1.094206302031709,
+  "changed_fields": "31 link inertials only; mesh references made absolute without changing payloads",
+  "geometry_and_physics_arrays_unchanged": [
+    "geom_size",
+    "geom_pos",
+    "geom_quat",
+    "geom_type",
+    "geom_contype",
+    "geom_conaffinity",
+    "geom_friction",
+    "jnt_range",
+    "jnt_axis",
+    "jnt_pos",
+    "dof_armature",
+    "dof_damping",
+    "dof_frictionloss",
+    "site_pos",
+    "site_quat",
+    "actuator_trnid"
+  ],
+  "random100_fk_position_m": 1.1361045172743668e-07,
+  "random100_fk_angle_rad": 7.3254364224191675e-09,
+  "tbc_commit": "05e2b807463316c72b0ca4a4fe7e05afae11e3bf",
+  "tbc_core_sha256": {
+    "tbc/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tbc/balance.py": "34d59d99d47eb60b93c9008f39f487d0da44e62ee3272415d27f62a721e9b204",
+    "tbc/compliance.py": "cc3363ba250c651e1221f326bf4455f858f7a78b685185ffaec2e223e1d554e4",
+    "tbc/config.py": "c001cba21b8943d220affd44071656ef9a8fb666768845f2c4e004a0b0448740",
+    "tbc/controller.py": "6323bec1bf0d9b1f8eb6f5d0fa5a74272e87004a7fd7386e8fe804b8fec096e6",
+    "tbc/emergency.py": "1cc90c61cc8978667fa74dd4ce934ddc709c388cb7e59283952740c1e7502d06",
+    "tbc/estimator.py": "b5f59e53333bc91cec1fa4b9f0cc86245f761dcd4baef4ecdc9c183ac4b684f2",
+    "tbc/gait.py": "ed1ab12566c47ea45ef12e95de69ef1e05a8236daa70cd4e08de6dcb4aead839",
+    "tbc/ik.py": "f2ac9ddb6cb12d55804ef245254ec355bf7bd2afc4c1f3e61916ec37964f716a",
+    "tbc/kinematics.py": "b19c4668c82b2fb7dcae71588ca635012aadaa4e9a81247d5ce5b22b980a8b8f",
+    "tbc/model_builder.py": "f8f5a1da6ea555b1f9bc188b47dffbe7331538b7e0e7f9ffec4761f8ad6c8c66",
+    "tbc/motion.py": "e0b52e30421b7e1d0a4bc8306771f14598b837044939ed6ff7073d76d294a485",
+    "tbc/nominal_controller.py": "558002621a1f897db00b816c3e6956657a4158da79e77a59efc3cc726ff76053",
+    "tbc/plotting.py": "d76f43680c0c3a0d6adfad235b17f8d445d9714d45c7ca7c77dfb6f9d2890e8f",
+    "tbc/reference_controller.py": "c3bcfde44ec01c1ecfeaaba016d2624a83bdf917e2c4223825c66cc9fe124af3",
+    "tbc/reference_geometry.py": "8a3e9ffcdba5848b8acefc6207679969a6bd9b219fa3d17c004f491f29b15c27",
+    "tbc/reference_policy.py": "4564e62a4658dd118ae85ac48d9cb9ac1d497a65cce198b6a91812896a3b5fb7",
+    "tbc/reference_precheck.py": "1e7b8a844bfe8b1c09b0712a655739ff08c3aec6a5453a79bf947dec819bac4b",
+    "tbc/sequence.py": "af23c7f706563b25d68462f5d29020675e6995251dfd33273caef5948a5346fa",
+    "tbc/sim.py": "c3260384b57bb30ba625e6c2a09f8488de5d21af623563521f69422719118362",
+    "tbc/upper_feedforward.py": "c03793ebda1f3106a1e293602b785cec955b7266d6abade500bcbc541e1853bc"
+  },
+  "tbc_tracked_status_before": "",
+  "nominal_source": "/root/gpufree-data/projects/Traditional_Balance_Control/results/reference/upper_standing_20261204/knee_tolerance_standing/derived_reference.npz",
+  "nominal_sha256": "5faf068709efd6fbc2556596421959c6459af318dc801151ef9fa86e7e4ea7cd",
+  "seeds": [
+    0,
+    42,
+    123
+  ],
+  "ppo_steps": 0,
+  "conditions": [
+    {
+      "id": "A",
+      "duration_s": 2,
+      "speed_m_s": 0,
+      "steps": 100
+    },
+    {
+      "id": "B",
+      "duration_s": 20,
+      "speed_m_s": 0.05,
+      "steps": 100
+    }
+  ],
+  "controller": "Unmodified NominalWalkingController; nominal first frame, step_min_lateral=.042, default balance gains; upper references disabled/zero, optional upper FFs off",
+  "torque_stall_Nm": 0.6,
+  "torque_saturation_threshold_fraction": 0.999,
+  "conditional_controls": [
+    0.8,
+    1.0
+  ],
+  "conditional_control_rule": "Only if baseline falls with clear prefall torque clipping evidence; correlation is not a proven unique cause. Never promote cap automatically.",
+  "source_comment": "https://github.com/weiguang52/HUMANOID_TW/issues/23#issuecomment-7520200293"
+}

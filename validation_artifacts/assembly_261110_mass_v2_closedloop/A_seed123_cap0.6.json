@@ -1,0 +1,325 @@
+{
+  "id": "A_seed123_cap0.6",
+  "condition": {
+    "id": "A",
+    "duration_s": 2,
+    "speed_m_s": 0,
+    "steps": 100
+  },
+  "seed": 123,
+  "leg_stall_Nm": 0.6,
+  "upper_stall_Nm": 0.3,
+  "ppo_steps": 0,
+  "mass_kg": 1.094206302031709,
+  "summary": {
+    "fallen": false,
+    "t_end": 1.995,
+    "t_fall": null,
+    "com_displacement": [
+      -0.028,
+      -0.012,
+      -0.001
+    ],
+    "max_tilt_deg": 4.8400483140706205,
+    "leg_torque_peak": {
+      "left_hip_pitch_joint": 0.279,
+      "left_hip_roll_joint": 0.337,
+      "left_hip_yaw_joint": 0.07,
+      "left_knee_pitch_joint": 0.253,
+      "left_ankle_yaw_joint": 0.064,
+      "left_ankle_pitch_joint": 0.522,
+      "Lfoot_joint": 0.231,
+      "right_hip_pitch_joint": 0.267,
+      "right_hip_roll_joint": 0.337,
+      "right_hip_yaw_joint": 0.073,
+      "right_knee_pitch_joint": 0.234,
+      "right_ankle_yaw_joint": 0.069,
+      "right_ankle_pitch_joint": 0.554,
+      "Rfoot_joint": 0.204
+    },
+    "leg_saturation_ratio": 0.0,
+    "steps": 3
+  },
+  "recorded_duration_s": 1.9999999999998905,
+  "full_duration_no_fall": true,
+  "first_failure_cause": null,
+  "motor_scope": "1kHz strictly before first original TBC fall gate, or full duration when no fall; excludes retained0.8s postfall tail",
+  "prefall_motor_ticks": 2000,
+  "joint_metrics": [
+    {
+      "joint": "left_hip_pitch_joint",
+      "peak_Nm": 0.42432408202961047,
+      "peak_percent_of_stall": 70.72068033826841,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 2.1
+    },
+    {
+      "joint": "left_hip_roll_joint",
+      "peak_Nm": 0.3665435011168073,
+      "peak_percent_of_stall": 61.09058351946788,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    },
+    {
+      "joint": "left_hip_yaw_joint",
+      "peak_Nm": 0.07857759692159003,
+      "peak_percent_of_stall": 13.096266153598338,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    },
+    {
+      "joint": "left_knee_pitch_joint",
+      "peak_Nm": 0.42442827172319614,
+      "peak_percent_of_stall": 70.73804528719936,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 13.3
+    },
+    {
+      "joint": "left_ankle_yaw_joint",
+      "peak_Nm": 0.0804129731035918,
+      "peak_percent_of_stall": 13.402162183931967,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    },
+    {
+      "joint": "left_ankle_pitch_joint",
+      "peak_Nm": 0.5665581890897199,
+      "peak_percent_of_stall": 94.42636484828665,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.65
+    },
+    {
+      "joint": "Lfoot_joint",
+      "peak_Nm": 0.321253071335518,
+      "peak_percent_of_stall": 53.542178555919676,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    },
+    {
+      "joint": "right_hip_pitch_joint",
+      "peak_Nm": 0.49573813432192904,
+      "peak_percent_of_stall": 82.62302238698818,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 4.25
+    },
+    {
+      "joint": "right_hip_roll_joint",
+      "peak_Nm": 0.3424095450941078,
+      "peak_percent_of_stall": 57.06825751568464,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    },
+    {
+      "joint": "right_hip_yaw_joint",
+      "peak_Nm": 0.07469194055584853,
+      "peak_percent_of_stall": 12.44865675930809,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    },
+    {
+      "joint": "right_knee_pitch_joint",
+      "peak_Nm": 0.41627732159340175,
+      "peak_percent_of_stall": 69.37955359890029,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 17.95
+    },
+    {
+      "joint": "right_ankle_yaw_joint",
+      "peak_Nm": 0.07504041937047255,
+      "peak_percent_of_stall": 12.506736561745427,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    },
+    {
+      "joint": "right_ankle_pitch_joint",
+      "peak_Nm": 0.5774690633433391,
+      "peak_percent_of_stall": 96.24484389055652,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 1.8499999999999999
+    },
+    {
+      "joint": "Rfoot_joint",
+      "peak_Nm": 0.33528406986799153,
+      "peak_percent_of_stall": 55.88067831133192,
+      "stall_sample_percent": 0.0,
+      "pwm_full_duty_sample_percent": 0.0
+    }
+  ],
+  "leg_stall_sample_percent": 0.0,
+  "leg_any_joint_stall_tick_percent": 0.0,
+  "actual_mean_velocity_prefall_xy_m_s": [
+    -0.013878916780652235,
+    -0.006111942114935534
+  ],
+  "initial_qpos": [
+    -0.006781363411146959,
+    -0.0006898550661037547,
+    0.29480479081285815,
+    0.7071012160807286,
+    0.00027827763577975264,
+    8.986914609578886e-05,
+    -0.7071122857808699,
+    -0.06822773814201355,
+    -0.10267551988363266,
+    -0.023064468055963516,
+    -0.14595279097557068,
+    -0.14559406042099,
+    0.7642630934715271,
+    -0.30119141936302185,
+    0.0,
+    0.0452415831387043,
+    0.17937706410884857,
+    -0.634307861328125,
+    0.4679102599620819,
+    0.0,
+    -0.1252632737159729,
+    0.1815398782491684,
+    0.4348630905151367,
+    -0.0799028777730618,
+    0.020667026786401237,
+    0.007997872967882893,
+    0.0,
+    -0.006473818803410785,
+    0.07126661846386761,
+    -0.02026526221963797,
+    0.0721394689698242,
+    -0.025509789160531204,
+    -0.009068501728393298,
+    -0.010051364568537287,
+    0.007329954551760198,
+    -0.07864229289976052,
+    0.026026680256593465
+  ],
+  "final_root_height_m": 0.29287643744606534,
+  "nominal_source": {
+    "frame": 0,
+    "time": 0.0,
+    "root_frame": "base_link",
+    "supports": [
+      "left",
+      "right"
+    ],
+    "com_height_above_reference_soles_m": 0.2978853277325119
+  },
+  "complete_single_support_phases": [
+    {
+      "stance": 1.0,
+      "t0": 0.65,
+      "t1": 0.95,
+      "complete_planned_phase": true,
+      "phase_duration_s": 0.29999999999999993,
+      "physical_single_support_fraction": 0.9633333333333334,
+      "swing_sole_peak_z_m": 0.013514343899309843
+    },
+    {
+      "stance": -1.0,
+      "t0": 1.05,
+      "t1": 1.35,
+      "complete_planned_phase": true,
+      "phase_duration_s": 0.30000000000000004,
+      "physical_single_support_fraction": 0.96,
+      "swing_sole_peak_z_m": 0.014800809559068352
+    },
+    {
+      "stance": 1.0,
+      "t0": 1.455,
+      "t1": 1.7550000000000001,
+      "complete_planned_phase": true,
+      "phase_duration_s": 0.30000000000000004,
+      "physical_single_support_fraction": 0.7766666666666666,
+      "swing_sole_peak_z_m": 0.013371393641720422
+    },
+    {
+      "stance": -1.0,
+      "t0": 1.86,
+      "t1": 2.16,
+      "complete_planned_phase": false,
+      "phase_duration_s": 0.30000000000000004,
+      "physical_single_support_fraction": 0.7122302158273381,
+      "swing_sole_peak_z_m": 0.006853773002107482
+    }
+  ],
+  "controller_params": {
+    "control_dt": 0.005,
+    "physics_dt": 0.001,
+    "ik_iters": 3,
+    "compliance_gain": 1.0,
+    "gait": {
+      "com_height": 0.2978853277325119,
+      "foot_spacing": 0.05,
+      "t_ss": 0.3,
+      "t_ds": 0.1,
+      "t_start": 0.5,
+      "step_height": 0.015,
+      "zmp_offset_x": 0.005,
+      "max_step_x": 0.04,
+      "max_step_y": 0.02,
+      "max_step_yaw": 0.3,
+      "horizon_steps": 4
+    },
+    "gains": {
+      "k_dcm": 2.0,
+      "k_com_adm": 3.0,
+      "com_adm_leak": 2.0,
+      "com_adm_limit": 0.015,
+      "k_gyro_ankle": 0.025,
+      "k_gyro_hip": 0.015,
+      "gyro_lpf_hz": 30.0,
+      "gyro_offset_limit": 0.15,
+      "k_foot_cop": 2.0,
+      "foot_cop_leak": 3.0,
+      "foot_tilt_limit": 0.12,
+      "zmp_margin": 0.004,
+      "step_adjust_deadband": 0.006,
+      "step_adjust_gain_x": 0.5,
+      "step_adjust_max_x": 0.035,
+      "step_adjust_max_y": 0.025,
+      "step_min_lateral": 0.042,
+      "step_adjust_until": 0.7,
+      "enable_step_adjust": true,
+      "enable_dcm": true,
+      "enable_com_adm": true,
+      "enable_gyro": true,
+      "enable_foot_cop": true,
+      "enable_upper_ff": false,
+      "enable_upper_compliance": false,
+      "enable_upper_dcm_ff": false,
+      "upper_ff_dcm_limit": 0.02,
+      "upper_ff_lpf_hz": 5.0,
+      "upper_ff_zmp_limit": 0.01
+    }
+  },
+  "actuation_params": {
+    "leg": {
+      "stall_torque": 0.6,
+      "no_load_speed": 6.5,
+      "full_duty_error": 0.06981317007977318,
+      "kd_u": 0.0,
+      "armature": 0.0002,
+      "frictionloss": 0.01,
+      "damping": 0.002,
+      "backlash": 0.0
+    },
+    "upper": {
+      "stall_torque": 0.3,
+      "no_load_speed": 6.5,
+      "full_duty_error": 0.06981317007977318,
+      "kd_u": 0.0,
+      "armature": 0.0002,
+      "frictionloss": 0.01,
+      "damping": 0.002,
+      "backlash": 0.0
+    },
+    "cmd_delay": 0.01,
+    "sense_delay": 0.005,
+    "encoder_resolution": 0.0015339807878856412
+  },
+  "sensor_noise": {
+    "gyro_std": 0.02,
+    "gyro_bias": 0.01,
+    "accel_std": 0.1,
+    "foot_force_std": 0.05,
+    "seed": 123
+  },
+  "source_model_sha256": "f66be025365862d300056e577caa66cdb4c8eb5fd13e9f76b26de3c2fd3d227f"
+}
