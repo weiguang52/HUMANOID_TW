@@ -4,7 +4,7 @@ import argparse,time,json,traceback
 from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--num-envs',type=int,default=4096);p.add_argument('--updates',type=int,default=10);p.add_argument('--seed',type=int,default=42);p.add_argument('--zero-steps',type=int,default=0);p.add_argument('--out',type=Path,required=True)
-p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3'],default='baseline')
+p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4'],default='baseline')
 AppLauncher.add_app_launcher_args(p);args=p.parse_args();app=AppLauncher(args).app
 import torch,gymnasium as gym,importlib.metadata
 import isaaclab.sim as su
@@ -24,6 +24,9 @@ try:
   configure(cfg)
  if args.variant=='clearance_v3':
   from unitree_rl_lab.tasks.locomotion.robots.assembly261110.clearance_v3 import configure
+  configure(cfg)
+ if args.variant=='lateral_v4':
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.lateral_v4 import configure
   configure(cfg)
  report['variant']=args.variant
  agent=AssemblyRunnerCfg();agent.seed=args.seed;agent.device=args.device;agent=handle_deprecated_rsl_rl_cfg(agent,importlib.metadata.version('rsl-rl-lib'));agent.max_iterations=args.updates

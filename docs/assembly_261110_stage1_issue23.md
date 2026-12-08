@@ -222,3 +222,18 @@ remain nearly stationary. This is not an overall better or accepted policy.
 Both variants are retained. Repeated side-command failure is an unresolved
 issue, not hidden by clearance/forward progress. Next hypotheses must be
 tested explicitly; no5seed or Sim-to-Sim acceptance is claimed.
+
+## lateral_v4 single-term experiment
+
+Recorded side commands are +/-0.05m/s and exported actors respond differently
+to left/right commands at a constructed nominal phase0 observation; there is
+no evidence here of a completely disconnected lateral command. This is not
+a proof of all-state interface correctness or causal diagnosis.
+
+Explicit --variant lateral_v4 keeps clearance_v3 settings and changes only
+linear tracking lateral scale0.08to0.04m/s, preserving forward0.08 and weight3.
+A0.026m/s lateral error scores0.6554instead of0.8998;0.05scores0.2096instead
+of0.6766. Pure forward and zero-error scores are unchanged.4096env10updates
+completed71.13s, finite state/action/reward/observation and10/5ms delays/caps
+passed. This does not demonstrate improved side movement; a matched-budget
+final-checkpoint evaluation is still required. Physics/actions remain unchanged.
