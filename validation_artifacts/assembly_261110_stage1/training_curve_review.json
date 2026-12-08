@@ -1,0 +1,194 @@
+{
+  "scope": "Training-log trends, not proof of convergence, policy-gradient attribution or deterministic performance. Equal1000update budgets, one seed per variant.",
+  "runs": [
+    {
+      "variant": "support_load_v2",
+      "scalar_tags": 35,
+      "all_finite": true,
+      "summary": [
+        {
+          "tag": "Episode_Reward/linear",
+          "points": 1000,
+          "previous100_mean": 2.2465010154247285,
+          "last100_mean": 2.2684687900543214,
+          "last100_std": 0.06958184761368509,
+          "last": 2.3474464416503906
+        },
+        {
+          "tag": "Episode_Reward/yaw",
+          "points": 1000,
+          "previous100_mean": 1.812473222017288,
+          "last100_mean": 1.8075373792648315,
+          "last100_std": 0.021688438676667074,
+          "last": 1.8018927574157715
+        },
+        {
+          "tag": "Episode_Reward/gait",
+          "points": 1000,
+          "previous100_mean": 1.1936606866121293,
+          "last100_mean": 1.2029723197221756,
+          "last100_std": 0.08299542525218881,
+          "last": 1.2521295547485352
+        },
+        {
+          "tag": "Episode_Reward/clearance",
+          "points": 1000,
+          "previous100_mean": 0.15965616308152675,
+          "last100_mean": 0.1603506661951542,
+          "last100_std": 0.011037080594290115,
+          "last": 0.16757743060588837
+        },
+        {
+          "tag": "Loss/learning_rate",
+          "points": 1000,
+          "previous100_mean": 4.477499955100939e-05,
+          "last100_mean": 4.0406249463558195e-05,
+          "last100_std": 1.07788042667125e-05,
+          "last": 2.2500000341096893e-05
+        },
+        {
+          "tag": "Train/mean_reward",
+          "points": 1000,
+          "previous100_mean": 115.9023722076416,
+          "last100_mean": 116.25259895324707,
+          "last100_std": 1.3520771312265705,
+          "last": 116.89107513427734
+        },
+        {
+          "tag": "Train/mean_reward/time",
+          "points": 1000,
+          "previous100_mean": 115.9023722076416,
+          "last100_mean": 116.25259895324707,
+          "last100_std": 1.3520771312265705,
+          "last": 116.89107513427734
+        }
+      ]
+    },
+    {
+      "variant": "clearance_v3",
+      "scalar_tags": 35,
+      "all_finite": true,
+      "summary": [
+        {
+          "tag": "Episode_Reward/linear",
+          "points": 1000,
+          "previous100_mean": 2.204113692045212,
+          "last100_mean": 2.2257881569862366,
+          "last100_std": 0.06165764206814073,
+          "last": 2.2387661933898926
+        },
+        {
+          "tag": "Episode_Reward/yaw",
+          "points": 1000,
+          "previous100_mean": 1.763361575603485,
+          "last100_mean": 1.7712346911430359,
+          "last100_std": 0.027093956882914823,
+          "last": 1.7533493041992188
+        },
+        {
+          "tag": "Episode_Reward/gait",
+          "points": 1000,
+          "previous100_mean": 1.1808722716569902,
+          "last100_mean": 1.173532561659813,
+          "last100_std": 0.06825524528888967,
+          "last": 1.1747097969055176
+        },
+        {
+          "tag": "Episode_Reward/clearance",
+          "points": 1000,
+          "previous100_mean": 0.17145057320594786,
+          "last100_mean": 0.17579251617193223,
+          "last100_std": 0.014201532344369864,
+          "last": 0.15540191531181335
+        },
+        {
+          "tag": "Loss/learning_rate",
+          "points": 1000,
+          "previous100_mean": 3.4780063560901905e-05,
+          "last100_mean": 3.3879663487823566e-05,
+          "last100_std": 8.628568528267644e-06,
+          "last": 2.2500000341096893e-05
+        },
+        {
+          "tag": "Train/mean_reward",
+          "points": 1000,
+          "previous100_mean": 113.47055931091309,
+          "last100_mean": 113.87661460876465,
+          "last100_std": 1.542164434991058,
+          "last": 113.3571548461914
+        },
+        {
+          "tag": "Train/mean_reward/time",
+          "points": 1000,
+          "previous100_mean": 113.47055931091309,
+          "last100_mean": 113.87661460876465,
+          "last100_std": 1.542164434991058,
+          "last": 113.3571548461914
+        }
+      ]
+    },
+    {
+      "variant": "lateral_v4",
+      "scalar_tags": 35,
+      "all_finite": true,
+      "summary": [
+        {
+          "tag": "Episode_Reward/linear",
+          "points": 1000,
+          "previous100_mean": 1.593956309556961,
+          "last100_mean": 1.68601997256279,
+          "last100_std": 0.12352184466262373,
+          "last": 1.9068422317504883
+        },
+        {
+          "tag": "Episode_Reward/yaw",
+          "points": 1000,
+          "previous100_mean": 1.8120669770240783,
+          "last100_mean": 1.7843052089214324,
+          "last100_std": 0.03595140973639563,
+          "last": 1.783555030822754
+        },
+        {
+          "tag": "Episode_Reward/gait",
+          "points": 1000,
+          "previous100_mean": 1.2528425484895707,
+          "last100_mean": 1.2560654652118683,
+          "last100_std": 0.10698751156752936,
+          "last": 1.1373552083969116
+        },
+        {
+          "tag": "Episode_Reward/clearance",
+          "points": 1000,
+          "previous100_mean": 0.11729046635329723,
+          "last100_mean": 0.1261251662671566,
+          "last100_std": 0.011707876884796391,
+          "last": 0.11377798020839691
+        },
+        {
+          "tag": "Loss/learning_rate",
+          "points": 1000,
+          "previous100_mean": 4.2562499493215e-05,
+          "last100_mean": 4.423124955792446e-05,
+          "last100_std": 9.64521245075203e-06,
+          "last": 1.4999999621068127e-05
+        },
+        {
+          "tag": "Train/mean_reward",
+          "points": 1000,
+          "previous100_mean": 103.12132202148437,
+          "last100_mean": 104.41922340393066,
+          "last100_std": 1.307156176028517,
+          "last": 105.68778991699219
+        },
+        {
+          "tag": "Train/mean_reward/time",
+          "points": 1000,
+          "previous100_mean": 103.12132202148437,
+          "last100_mean": 104.41922340393066,
+          "last100_std": 1.307156176028517,
+          "last": 105.68778991699219
+        }
+      ]
+    }
+  ]
+}

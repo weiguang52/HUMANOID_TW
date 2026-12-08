@@ -281,3 +281,20 @@ not specified numerically in issue23. They must be fixed before formal tests,
 not chosen after observing outcomes. User clarification was requested. Existing
 fall<1% and straight heading<30deg requirements remain unchanged. Neither this
 request nor the current reports mean a policy passed all capabilities.
+
+## Training-curve evidence and review boundary
+
+All35scalar tags across1000updates for each of support_load_v2,clearance_v3
+and lateral_v4 were finite. Complete scalar exports are preserved as gzip with
+original and compressed SHA256 receipts. lateral_v4 linear reward mean rose
+from1.59396(previous100) to1.68602(last100), about5.8%; sufficient convergence
+is not proven. Thus final-policy tradeoffs are demonstrated only at equal
+1000-update budgets and one seed, not as an inevitable capability conflict.
+Longer training is not guaranteed to fix this either. Different reward
+definitions make total-reward ranking across variants invalid.
+
+Following the user's instruction to stop repeated unresolved tuning and report
+to the issue, no new full training is currently running. A stage review is
+needed before further expansion; formal tracking tolerances/trial counts were
+requested, and the issue requires confirmation before five-seed/Sim-to-Sim
+work. The full Stage1 goal remains incomplete and no policy is promoted.
