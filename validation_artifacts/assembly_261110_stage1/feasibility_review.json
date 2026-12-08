@@ -1,0 +1,98 @@
+{
+  "time": "2026-12-08T10:45:55.756263",
+  "status": "failed_locomotion_feasibility",
+  "gate1_pass": false,
+  "evidence": [
+    {
+      "case": "stand",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0007477412218577228,
+        -0.00020237883472873364
+      ],
+      "yaw_mae": 0.004668739042244852
+    },
+    {
+      "case": "forward005",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0008294206709251739,
+        -0.00028926163213327527
+      ],
+      "yaw_mae": 0.005031219101510942
+    },
+    {
+      "case": "forward010",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0009207554103340954,
+        -0.0003570649787434377
+      ],
+      "yaw_mae": 0.005087960860691965
+    },
+    {
+      "case": "forward015",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0010199780517723411,
+        -0.00043154892046004534
+      ],
+      "yaw_mae": 0.005071962543297559
+    },
+    {
+      "case": "forward020",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0011158279667142779,
+        -0.0005057775233581197
+      ],
+      "yaw_mae": 0.005289674212690443
+    },
+    {
+      "case": "left005",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0007349234074354172,
+        -0.00017249397023988422
+      ],
+      "yaw_mae": 0.004607167618814856
+    },
+    {
+      "case": "right005",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0006765206562704407,
+        -0.000258771102380706
+      ],
+      "yaw_mae": 0.005561988626141101
+    },
+    {
+      "case": "turn_left03",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        0.0010367498034611344,
+        -0.00020456176025618333
+      ],
+      "yaw_mae": 0.29686862230300903
+    },
+    {
+      "case": "turn_right03",
+      "survivors": 8,
+      "trials": 8,
+      "mean_vxy": [
+        -7.871355819588643e-05,
+        -0.0005426355128292926
+      ],
+      "yaw_mae": 0.2976822406053543
+    }
+  ],
+  "conclusion": "Survival without command tracking; no five-seed expansion. Inspect reward/action/contact before further training."
+}

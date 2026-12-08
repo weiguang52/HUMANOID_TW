@@ -1,0 +1,38 @@
+{
+  "scope": "Static nominal geometry only, not dynamic support criterion",
+  "com_world_m": [
+    -5.661325409377493e-05,
+    0.0019206461524862966,
+    0.30442930144694114
+  ],
+  "feet": [
+    {
+      "support_foot": "left",
+      "sole_center_world_m": [
+        -1.3554307494124604e-05,
+        0.024996670085762358,
+        0.0018689362501723805
+      ],
+      "com_to_sole_center_xy_m": [
+        -4.305894659965033e-05,
+        -0.02307602393327606
+      ],
+      "com_inside_single_sole": false,
+      "max_outside_edge_distance_m": 0.006575885692038055
+    },
+    {
+      "support_foot": "right",
+      "sole_center_world_m": [
+        -1.3708785643299845e-05,
+        -0.024998480752649866,
+        0.0018686303853650051
+      ],
+      "com_to_sole_center_xy_m": [
+        -4.290446845047509e-05,
+        0.026919126905136162
+      ],
+      "com_inside_single_sole": false,
+      "max_outside_edge_distance_m": 0.010418951127424471
+    }
+  ]
+}

@@ -90,3 +90,64 @@ it refuses an existing output directory. Its worker_status.json checks the actua
 result manifest because Isaac may exit0 even after a Python exception.
 Run audit_preflight.py to independently check saved weights/curves/frozen inputs.
 No large files are written to the system disk or copied to the local computer.
+
+## Single-seed feasibility continuation (2026-12-08)
+
+The user explicitly authorized a long-term goal and continuation. The first
+feasibility run uses the unchanged preflight task/agent configuration: 4096
+environments, seed 42, 1000 fresh PPO updates, save interval 100. It is launched
+with `run_feasibility.sh` in tmux `assembly23_seed42`. This is Step 1A exploration,
+not the five-seed formal study. Outputs stay on the data disk under
+`assembly261110_stage1_issue23/feasibility_seed42_v1`.
+
+`evaluate.py` defines `first_episode_v1`: fixed stand; forward 0.05, 0.10,
+0.15, 0.20 m/s; left/right 0.05 m/s; left/right turn 0.3 rad/s. It uses the nominal
+model without observation corruption, mass/friction randomization, or pushes;
+the actual actuator and 10/5 ms delays remain enabled. Straight and lateral
+commands retain heading feedback; turns retain the specified yaw rate.
+Eight deterministic starting gait phases per command are diagnostics, not
+independent seeds or a statistical demonstration of <1% fall probability.
+
+Every first termination is recorded, including the pre-reset physical state.
+Only the original episode contributes to each metric; subsequent automatic
+resets never repair a failed trial. Terminated trajectories are labelled with
+their actual duration and must not be compared as full 20-second successes.
+All cases save raw root/joint/body pose, actions, contacts and torques for later
+review/rendering. Heading errors for turns are relative to integrated commanded
+yaw, while straight commands target the initial heading. Speed MAE includes
+startup and all valid samples; no transient is discarded. No speed acceptance
+threshold is invented here. Formal statistical trial counts and speed thresholds
+must be fixed before Gate 1A, which remains unclaimed.
+
+The inference policy is deterministic (RSL-RL 5.0.1 MLPModel default
+`stochastic_output=False`). The evaluated checkpoint is hashed and exported to
+TorchScript. `queue_feasibility_evaluation.sh` waits for a successful **final**
+1000-update checkpoint, evaluates it without checkpoint selection, and leaves
+status `diagnostics_complete_pending_review`. It does not launch further seeds,
+declare acceptance, or modify TBC.
+
+## Feasibility failure and controlled support-load experiment
+
+The seed42 1000-update final policy survived all72 nominal20s diagnostic trials
+but did not track commands: vx0.20 produced about0.001116m/s, and turn yaw MAE
+was about0.297rad/s for0.3rad/s commands. This fails locomotion feasibility.
+Both terminal feet remained loaded throughout straight-command trajectories.
+Existing gait_contact rewards partial phase matches even in permanent double
+support; clearance does not require unloading. These are plausible local-optimum
+factors, not a proof of the sole cause.
+
+Hard-limit-constrained FK found14.3/14.7mm flat-ish sole clearance within the
+existing action box; these are feasible samples, not certified maxima. Open-loop
+ServoBank lift ramps failed tilt at1.715/1.881s and barely cleared the floor.
+Nominal CoM projection lies outside either single-foot sole by6.6/10.4mm. Static
+geometry does not impose a static-stability requirement on dynamic walking.
+
+Explicit --variant support_load_v2 replaces ONLY the gait reward term with
+continuous measured vertical load-fraction matching to the existing0.4s phase
+and changes its weight0.5 to2. It multiplies by total load/body weight, capped1,
+so flight cannot score as good support. All other rewards, scales, commands and
+physics are unchanged; baseline remains default. Numerical checks score correct
+single support1, equal double support0.135335, wrong single support0.000335,
+flight0. A4096-env10-update smoke is required before the same1000-update seed42
+comparison. No5-seed expansion or formal acceptance is authorized by survival
+alone. See issue23 failure report7504001354 and the saved diagnostic JSONs.

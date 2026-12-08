@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-12-08T10:47:22.597877",
+  "evidence": [
+    {
+      "case": "stand",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.3140953481197357,
+      "max_joint_excursion_rad": 0.11101594567298889
+    },
+    {
+      "case": "forward005",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.3014134168624878,
+      "max_joint_excursion_rad": 0.11646534502506256
+    },
+    {
+      "case": "forward010",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.3004854917526245,
+      "max_joint_excursion_rad": 0.12128019332885742
+    },
+    {
+      "case": "forward015",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.30548495054244995,
+      "max_joint_excursion_rad": 0.12626901268959045
+    },
+    {
+      "case": "forward020",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.3020920157432556,
+      "max_joint_excursion_rad": 0.1306643933057785
+    },
+    {
+      "case": "left005",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.3239046037197113,
+      "max_joint_excursion_rad": 0.10934752225875854
+    },
+    {
+      "case": "right005",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.334649920463562,
+      "max_joint_excursion_rad": 0.10529379546642303
+    },
+    {
+      "case": "turn_left03",
+      "loaded_fraction_per_foot": [
+        1.0,
+        1.0
+      ],
+      "peak_torque_Nm": 0.4129026234149933,
+      "max_joint_excursion_rad": 0.16211116313934326
+    },
+    {
+      "case": "turn_right03",
+      "loaded_fraction_per_foot": [
+        0.998625,
+        1.0
+      ],
+      "peak_torque_Nm": 0.6000000238418579,
+      "max_joint_excursion_rad": 0.0950162410736084
+    }
+  ],
+  "finding": "Both terminal feet remain loaded; policy never forms swing phase. Servo is not continuously torque saturated.",
+  "reward_code_findings": [
+    "gait_contact gives partial reward for permanently double support",
+    "clearance gives positive score at ground height without unloading requirement"
+  ],
+  "next": "Verify geometric reachable clearance within current action box before changing reward or action scales; retain accepted physics."
+}

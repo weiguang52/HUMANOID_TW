@@ -1,0 +1,13 @@
+{
+  "train_source_commit": "9ae46f97aaffe0933bdeaf46c51c3e238b543e89",
+  "seed": 42,
+  "environments": 4096,
+  "updates": 1000,
+  "evaluation": "fixed first_episode_v1,20s,9 commands,8 phases",
+  "scripts": {
+    "scripts/assembly_261110_stage1/audit_preflight.py": "672a3b949ac031fbfc83793b3c7debdaa7f569f3bd0a6e9149683566df054790",
+    "scripts/assembly_261110_stage1/train.py": "dcfc699633b815ebc66f3203eb04af6fe6e0ef2be3d60a19231877b896f31e3c",
+    "scripts/assembly_261110_stage1/evaluate.py": "f60bf7f278b0465f8754662eab5317bb201a7fb353ff29489432c831d71a9f64",
+    "scripts/assembly_261110_stage1/audit_randomization.py": "aa3f5f0c6c8869033123b92f3cf967eaa9d38095f32f2e6af72e5e5e99d4de36"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Open-loop one-foot lift diagnostic, not policy evaluation; identical ServoBank/10ms delay; no feedback policy uses sensors so5ms sensor latency not exercised.",
+  "results": [
+    {
+      "side": "left",
+      "max_sole_height_after_ramp_start_m": 0.00228076794805835,
+      "first_failure_s": 1.715,
+      "tail_sole_height_mean_m": 0.0003117573373818668,
+      "peak_torque_Nm": 0.3920857520663933,
+      "finite": true
+    },
+    {
+      "side": "right",
+      "max_sole_height_after_ramp_start_m": 7.402139226390936e-07,
+      "first_failure_s": 1.881,
+      "tail_sole_height_mean_m": -0.0014432150094703783,
+      "peak_torque_Nm": 0.3974593157920185,
+      "finite": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "scope": "Kinematic reachability only; fixed nominal base and opposite leg. No dynamic balance proof. Existing action scales unchanged.",
+  "results": [
+    {
+      "side": "left",
+      "hard_limits_verified": true,
+      "max_clearance_found_m": 0.014307218184427345,
+      "sole_vertical_spread_m": 0.003000016820398993,
+      "joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_pitch_joint",
+        "left_ankle_yaw_joint",
+        "left_ankle_pitch_joint",
+        "Lfoot_joint"
+      ],
+      "normalized_action": [
+        -0.507575424228309,
+        0.9535378403303242,
+        -0.14380911108732644,
+        -0.994448420920779,
+        -0.7615472878254216,
+        -0.9787922988837774,
+        -0.31272550017202544
+      ],
+      "joint_delta_rad": [
+        -0.10151508484566181,
+        0.09535378403303242,
+        -0.014380911108732644,
+        -0.24861210523019475,
+        -0.07615472878254216,
+        -0.1468188448325666,
+        -0.03127255001720255
+      ]
+    },
+    {
+      "side": "right",
+      "hard_limits_verified": true,
+      "max_clearance_found_m": 0.014659202736488262,
+      "sole_vertical_spread_m": 0.003008422874596465,
+      "joint_names": [
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_pitch_joint",
+        "right_ankle_yaw_joint",
+        "right_ankle_pitch_joint",
+        "Rfoot_joint"
+      ],
+      "normalized_action": [
+        0.5993936206584602,
+        0.9572563338227482,
+        -0.9615032021667547,
+        -0.9984796136071264,
+        -0.9099599706205281,
+        0.9989008874687535,
+        -0.8057798894921221
+      ],
+      "joint_delta_rad": [
+        0.11987872413169205,
+        0.09572563338227483,
+        -0.09615032021667547,
+        -0.2496199034017816,
+        -0.09099599706205282,
+        0.14983513312031302,
+        -0.08057798894921221
+      ]
+    }
+  ],
+  "method": "differential_evolution seed42; soft penalty for sole corner height spread above3mm"
+}
