@@ -151,3 +151,17 @@ single support1, equal double support0.135335, wrong single support0.000335,
 flight0. A4096-env10-update smoke is required before the same1000-update seed42
 comparison. No5-seed expansion or formal acceptance is authorized by survival
 alone. See issue23 failure report7504001354 and the saved diagnostic JSONs.
+
+## Final-checkpoint comparison
+
+compare_trials.py reconstructs the exact sole-corner heights from saved link
+poses and reports first-episode command tracking, unloading fractions and height
+above5mm alongside survival. It excludes all post-failure resets, labels partial
+durations, and does not invent formal acceptance thresholds. A baseline self-
+comparison was executed for all9 cases and matched exactly. The forward0.20
+baseline had zero unloading and zero samples above5mm.
+
+queue_support_report.sh waits for the support_load_v2 final evaluation, then
+writes support_load_v2_comparison.json and renders its forward020 saved states.
+It exits on training/evaluation failure and never selects intermediate weights.
+The comparison script loads each compressed trajectory array once.
