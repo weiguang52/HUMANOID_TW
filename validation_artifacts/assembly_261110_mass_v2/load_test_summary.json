@@ -1,0 +1,653 @@
+{
+  "ppo_steps": 0,
+  "load_gate_passed": false,
+  "new_model_training_authorized": false,
+  "standing": [
+    {
+      "physics_steps": 2000,
+      "ppo_steps": 0,
+      "mass_kg": 1.094206302031709,
+      "weight_N": 10.734163822931066,
+      "initial_contact_min_m": 0.0,
+      "tail_foot_fz_mean_N": 10.733945410754277,
+      "final_root_z_m": 0.27115846177597175,
+      "finite": true,
+      "scope": "Uncontrolled floating-base hold of common nominal joint targets; record falls instead of changing controller",
+      "joint_torque_metrics": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_Nm": 0.01971509666198042,
+          "tail_mean_abs_Nm": 0.009749388638313558,
+          "peak_percent_of_leg_cap": 3.2858494436634036,
+          "tail_mean_abs_percent_of_leg_stall": 1.624898106385593,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_Nm": 0.033901388480554746,
+          "tail_mean_abs_Nm": 0.029428139526207986,
+          "peak_percent_of_leg_cap": 5.650231413425791,
+          "tail_mean_abs_percent_of_leg_stall": 4.904689921034665,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_yaw_joint",
+          "peak_Nm": 0.010842887606133438,
+          "tail_mean_abs_Nm": 0.005852968264648558,
+          "peak_percent_of_leg_cap": 1.807147934355573,
+          "tail_mean_abs_percent_of_leg_stall": 0.9754947107747597,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_knee_pitch_joint",
+          "peak_Nm": 0.2384878999834509,
+          "tail_mean_abs_Nm": 0.18187207310619613,
+          "peak_percent_of_leg_cap": 39.74798333057515,
+          "tail_mean_abs_percent_of_leg_stall": 30.312012184366022,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_yaw_joint",
+          "peak_Nm": 0.014167938618256316,
+          "tail_mean_abs_Nm": 0.011060500661107711,
+          "peak_percent_of_leg_cap": 2.3613231030427193,
+          "tail_mean_abs_percent_of_leg_stall": 1.8434167768512852,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_Nm": 0.17366762316771353,
+          "tail_mean_abs_Nm": 0.14106721079465148,
+          "peak_percent_of_leg_cap": 28.94460386128559,
+          "tail_mean_abs_percent_of_leg_stall": 23.51120179910858,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_Nm": 0.0208075745962536,
+          "tail_mean_abs_Nm": 0.008242909771367733,
+          "peak_percent_of_leg_cap": 3.4679290993756005,
+          "tail_mean_abs_percent_of_leg_stall": 1.3738182952279556,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_Nm": 0.009191222132785854,
+          "tail_mean_abs_Nm": 0.004471623251442539,
+          "peak_percent_of_leg_cap": 1.5318703554643092,
+          "tail_mean_abs_percent_of_leg_stall": 0.7452705419070899,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_yaw_joint",
+          "peak_Nm": 0.014388149878139427,
+          "tail_mean_abs_Nm": 0.01078029936599928,
+          "peak_percent_of_leg_cap": 2.3980249796899047,
+          "tail_mean_abs_percent_of_leg_stall": 1.79671656099988,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_knee_pitch_joint",
+          "peak_Nm": 0.23873688803904336,
+          "tail_mean_abs_Nm": 0.14268413466372767,
+          "peak_percent_of_leg_cap": 39.78948133984056,
+          "tail_mean_abs_percent_of_leg_stall": 23.78068911062128,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_yaw_joint",
+          "peak_Nm": 0.014044572113003239,
+          "tail_mean_abs_Nm": 0.003768020501555066,
+          "peak_percent_of_leg_cap": 2.340762018833873,
+          "tail_mean_abs_percent_of_leg_stall": 0.6280034169258444,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_Nm": 0.17354448516657,
+          "tail_mean_abs_Nm": 0.10904244461236258,
+          "peak_percent_of_leg_cap": 28.924080861095003,
+          "tail_mean_abs_percent_of_leg_stall": 18.173740768727097,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Lfoot_joint",
+          "peak_Nm": 0.019528083638967717,
+          "tail_mean_abs_Nm": 0.01353367031464004,
+          "peak_percent_of_leg_cap": 3.25468060649462,
+          "tail_mean_abs_percent_of_leg_stall": 2.255611719106674,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Rfoot_joint",
+          "peak_Nm": 0.017850513938532566,
+          "tail_mean_abs_Nm": 0.010218895696949275,
+          "peak_percent_of_leg_cap": 2.9750856564220944,
+          "tail_mean_abs_percent_of_leg_stall": 1.703149282824879,
+          "near_stall_fraction": 0.0
+        }
+      ],
+      "root_height_change_m": -0.0026805487672558748,
+      "root_height_retained_fraction": 0.9902112238795402,
+      "joint_tail_rms_target_error_rad": 0.006306510823922464,
+      "engine": "mujoco"
+    },
+    {
+      "physics_steps": 2000,
+      "ppo_steps": 0,
+      "floating_base_verified": true,
+      "tail_foot_fz_mean_N": 10.73416175365448,
+      "mujoco_tail_foot_fz_mean_N": 10.733945410754277,
+      "weight_N": 10.734163822931066,
+      "final_root_z_m": 0.2724471092224121,
+      "finite": true,
+      "scope": "Actual floating-base nominal hold, same initial state/targets, force sensor on both terminal feet; report actual errors, not policy training",
+      "joint_torque_metrics": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_Nm": 0.02849135734140873,
+          "tail_mean_abs_Nm": 0.006157706491649151,
+          "peak_percent_of_leg_cap": 4.748559556901455,
+          "tail_mean_abs_percent_of_leg_stall": 1.0262844152748585,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_Nm": 0.014314641244709492,
+          "tail_mean_abs_Nm": 0.014151706360280514,
+          "peak_percent_of_leg_cap": 2.3857735407849154,
+          "tail_mean_abs_percent_of_leg_stall": 2.358617726713419,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_yaw_joint",
+          "peak_Nm": 0.003151936223730445,
+          "tail_mean_abs_Nm": 0.0006094524869695306,
+          "peak_percent_of_leg_cap": 0.5253227039550742,
+          "tail_mean_abs_percent_of_leg_stall": 0.10157541449492177,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_knee_pitch_joint",
+          "peak_Nm": 0.219258651137352,
+          "tail_mean_abs_Nm": 0.17784051597118378,
+          "peak_percent_of_leg_cap": 36.543108522892,
+          "tail_mean_abs_percent_of_leg_stall": 29.640085995197296,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_yaw_joint",
+          "peak_Nm": 0.019131764769554138,
+          "tail_mean_abs_Nm": 0.018177449703216553,
+          "peak_percent_of_leg_cap": 3.1886274615923567,
+          "tail_mean_abs_percent_of_leg_stall": 3.0295749505360923,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_Nm": 0.14322887361049652,
+          "tail_mean_abs_Nm": 0.13352671265602112,
+          "peak_percent_of_leg_cap": 23.871478935082756,
+          "tail_mean_abs_percent_of_leg_stall": 22.254452109336853,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_Nm": 0.028069499880075455,
+          "tail_mean_abs_Nm": 0.009897345677018166,
+          "peak_percent_of_leg_cap": 4.678249980012576,
+          "tail_mean_abs_percent_of_leg_stall": 1.649557612836361,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_Nm": 0.0029101306572556496,
+          "tail_mean_abs_Nm": 0.0021110554225742817,
+          "peak_percent_of_leg_cap": 0.48502177620927495,
+          "tail_mean_abs_percent_of_leg_stall": 0.351842570429047,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_yaw_joint",
+          "peak_Nm": 0.014913621358573437,
+          "tail_mean_abs_Nm": 0.012979147955775261,
+          "peak_percent_of_leg_cap": 2.4856035597622395,
+          "tail_mean_abs_percent_of_leg_stall": 2.1631913259625435,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_knee_pitch_joint",
+          "peak_Nm": 0.2206638902425766,
+          "tail_mean_abs_Nm": 0.16741427779197693,
+          "peak_percent_of_leg_cap": 36.777315040429436,
+          "tail_mean_abs_percent_of_leg_stall": 27.902379631996155,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_yaw_joint",
+          "peak_Nm": 0.010742122307419777,
+          "tail_mean_abs_Nm": 0.010552497580647469,
+          "peak_percent_of_leg_cap": 1.7903537179032962,
+          "tail_mean_abs_percent_of_leg_stall": 1.758749596774578,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_Nm": 0.14451058208942413,
+          "tail_mean_abs_Nm": 0.1271115094423294,
+          "peak_percent_of_leg_cap": 24.085097014904022,
+          "tail_mean_abs_percent_of_leg_stall": 21.18525157372157,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Lfoot_joint",
+          "peak_Nm": 0.038454048335552216,
+          "tail_mean_abs_Nm": 0.0038952254690229893,
+          "peak_percent_of_leg_cap": 6.409008055925369,
+          "tail_mean_abs_percent_of_leg_stall": 0.6492042448371649,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Rfoot_joint",
+          "peak_Nm": 0.043530434370040894,
+          "tail_mean_abs_Nm": 0.02745427004992962,
+          "peak_percent_of_leg_cap": 7.255072395006816,
+          "tail_mean_abs_percent_of_leg_stall": 4.57571167498827,
+          "near_stall_fraction": 0.0
+        }
+      ],
+      "root_height_change_m": -0.001391901320815514,
+      "root_height_retained_fraction": 0.9949170816895141,
+      "joint_tail_rms_target_error_rad": 0.006622958678523969,
+      "engine": "isaac"
+    }
+  ],
+  "support_transfer": [
+    {
+      "engine": "mujoco",
+      "support": "left",
+      "diagnostic_loss_time_s": 2.5100000000000002,
+      "first_near_stall_time_s": null,
+      "leg_peak_before_loss_Nm": 0.5320263986084632,
+      "leg_near_stall_before_loss": false,
+      "retained_posture": false,
+      "pre_loss_joint_metrics": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_Nm": 0.06912062810574073,
+          "peak_percent_of_leg_stall": 11.520104684290121,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_Nm": 0.24607452885605985,
+          "peak_percent_of_leg_stall": 41.012421476009976,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_yaw_joint",
+          "peak_Nm": 0.11753900690495891,
+          "peak_percent_of_leg_stall": 19.58983448415982,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_knee_pitch_joint",
+          "peak_Nm": 0.5320263986084632,
+          "peak_percent_of_leg_stall": 88.67106643474388,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_yaw_joint",
+          "peak_Nm": 0.07141245881013893,
+          "peak_percent_of_leg_stall": 11.902076468356489,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_Nm": 0.17366762316771353,
+          "peak_percent_of_leg_stall": 28.94460386128559,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_Nm": 0.0896055706703132,
+          "peak_percent_of_leg_stall": 14.934261778385535,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_Nm": 0.036135429564435606,
+          "peak_percent_of_leg_stall": 6.022571594072601,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_yaw_joint",
+          "peak_Nm": 0.02515123517357359,
+          "peak_percent_of_leg_stall": 4.191872528928932,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_knee_pitch_joint",
+          "peak_Nm": 0.23873688803904336,
+          "peak_percent_of_leg_stall": 39.78948133984056,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_yaw_joint",
+          "peak_Nm": 0.017598849476988726,
+          "peak_percent_of_leg_stall": 2.933141579498121,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_Nm": 0.17354448516657,
+          "peak_percent_of_leg_stall": 28.924080861095003,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Lfoot_joint",
+          "peak_Nm": 0.16190894140327752,
+          "peak_percent_of_leg_stall": 26.984823567212924,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Rfoot_joint",
+          "peak_Nm": 0.03333708051849537,
+          "peak_percent_of_leg_stall": 5.556180086415895,
+          "near_stall_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "engine": "mujoco",
+      "support": "right",
+      "diagnostic_loss_time_s": 2.575,
+      "first_near_stall_time_s": null,
+      "leg_peak_before_loss_Nm": 0.5238713311784965,
+      "leg_near_stall_before_loss": false,
+      "retained_posture": false,
+      "pre_loss_joint_metrics": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_Nm": 0.09468319621503822,
+          "peak_percent_of_leg_stall": 15.78053270250637,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_Nm": 0.03895869215584088,
+          "peak_percent_of_leg_stall": 6.493115359306813,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_yaw_joint",
+          "peak_Nm": 0.027420207242737235,
+          "peak_percent_of_leg_stall": 4.570034540456206,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_knee_pitch_joint",
+          "peak_Nm": 0.2384878999834509,
+          "peak_percent_of_leg_stall": 39.74798333057515,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_yaw_joint",
+          "peak_Nm": 0.018070805520225688,
+          "peak_percent_of_leg_stall": 3.0118009200376146,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_Nm": 0.17366762316771353,
+          "peak_percent_of_leg_stall": 28.94460386128559,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_Nm": 0.058068766649134684,
+          "peak_percent_of_leg_stall": 9.678127774855781,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_Nm": 0.24879876430279463,
+          "peak_percent_of_leg_stall": 41.46646071713244,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_yaw_joint",
+          "peak_Nm": 0.11796527443858765,
+          "peak_percent_of_leg_stall": 19.66087907309794,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_knee_pitch_joint",
+          "peak_Nm": 0.5238713311784965,
+          "peak_percent_of_leg_stall": 87.31188852974941,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_yaw_joint",
+          "peak_Nm": 0.06972789873011495,
+          "peak_percent_of_leg_stall": 11.621316455019159,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_Nm": 0.17354448516657,
+          "peak_percent_of_leg_stall": 28.924080861095003,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Lfoot_joint",
+          "peak_Nm": 0.032415307487185845,
+          "peak_percent_of_leg_stall": 5.402551247864308,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Rfoot_joint",
+          "peak_Nm": 0.16124279254569984,
+          "peak_percent_of_leg_stall": 26.87379875761664,
+          "near_stall_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "engine": "isaac",
+      "support": "left",
+      "diagnostic_loss_time_s": 3.637,
+      "first_near_stall_time_s": 3.848,
+      "leg_peak_before_loss_Nm": 0.5797540545463562,
+      "leg_near_stall_before_loss": false,
+      "retained_posture": false,
+      "pre_loss_joint_metrics": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_Nm": 0.07677529752254486,
+          "peak_percent_of_leg_stall": 12.795882225036621,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_Nm": 0.2817766070365906,
+          "peak_percent_of_leg_stall": 46.962764739990234,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_yaw_joint",
+          "peak_Nm": 0.1191718652844429,
+          "peak_percent_of_leg_stall": 19.861976623535156,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_knee_pitch_joint",
+          "peak_Nm": 0.5797540545463562,
+          "peak_percent_of_leg_stall": 96.62567138671875,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_yaw_joint",
+          "peak_Nm": 0.09344840794801712,
+          "peak_percent_of_leg_stall": 15.57473373413086,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_Nm": 0.17814061045646667,
+          "peak_percent_of_leg_stall": 29.690101623535156,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_Nm": 0.1372651308774948,
+          "peak_percent_of_leg_stall": 22.877519607543945,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_Nm": 0.05707395449280739,
+          "peak_percent_of_leg_stall": 9.512325286865234,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_yaw_joint",
+          "peak_Nm": 0.03176378086209297,
+          "peak_percent_of_leg_stall": 5.2939629554748535,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_knee_pitch_joint",
+          "peak_Nm": 0.2206638902425766,
+          "peak_percent_of_leg_stall": 36.777313232421875,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_yaw_joint",
+          "peak_Nm": 0.01723620854318142,
+          "peak_percent_of_leg_stall": 2.872701406478882,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_Nm": 0.14451058208942413,
+          "peak_percent_of_leg_stall": 24.08509635925293,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Lfoot_joint",
+          "peak_Nm": 0.1743239462375641,
+          "peak_percent_of_leg_stall": 29.05398941040039,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Rfoot_joint",
+          "peak_Nm": 0.05938231199979782,
+          "peak_percent_of_leg_stall": 9.897051811218262,
+          "near_stall_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "engine": "isaac",
+      "support": "right",
+      "diagnostic_loss_time_s": 3.613,
+      "first_near_stall_time_s": 3.827,
+      "leg_peak_before_loss_Nm": 0.5853087902069092,
+      "leg_near_stall_before_loss": false,
+      "retained_posture": false,
+      "pre_loss_joint_metrics": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_Nm": 0.13481850922107697,
+          "peak_percent_of_leg_stall": 22.469749450683594,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_Nm": 0.06054142117500305,
+          "peak_percent_of_leg_stall": 10.09023666381836,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_hip_yaw_joint",
+          "peak_Nm": 0.03749766945838928,
+          "peak_percent_of_leg_stall": 6.2496113777160645,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_knee_pitch_joint",
+          "peak_Nm": 0.219258651137352,
+          "peak_percent_of_leg_stall": 36.54310607910156,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_yaw_joint",
+          "peak_Nm": 0.02438744157552719,
+          "peak_percent_of_leg_stall": 4.064573287963867,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_Nm": 0.14358144998550415,
+          "peak_percent_of_leg_stall": 23.930240631103516,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_Nm": 0.07625634968280792,
+          "peak_percent_of_leg_stall": 12.709390640258789,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_Nm": 0.2881464958190918,
+          "peak_percent_of_leg_stall": 48.0244140625,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_hip_yaw_joint",
+          "peak_Nm": 0.11632188409566879,
+          "peak_percent_of_leg_stall": 19.386980056762695,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_knee_pitch_joint",
+          "peak_Nm": 0.5853087902069092,
+          "peak_percent_of_leg_stall": 97.55146026611328,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_yaw_joint",
+          "peak_Nm": 0.09274350106716156,
+          "peak_percent_of_leg_stall": 15.457250595092773,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_Nm": 0.16215568780899048,
+          "peak_percent_of_leg_stall": 27.02594757080078,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Lfoot_joint",
+          "peak_Nm": 0.05964045226573944,
+          "peak_percent_of_leg_stall": 9.940074920654297,
+          "near_stall_fraction": 0.0
+        },
+        {
+          "joint": "Rfoot_joint",
+          "peak_Nm": 0.17375296354293823,
+          "peak_percent_of_leg_stall": 28.95882797241211,
+          "near_stall_fraction": 0.0
+        }
+      ]
+    }
+  ],
+  "actual_isaac_cpu_com_error_m": 9.22887376699953e-08,
+  "mass_error_kg": 2.6954727050387817e-07,
+  "diagnostic_loss_definition": "First root tilt >30 deg OR root z <80% nominal. Used only for failure chronology, not a new acceptance gate.",
+  "minimum_non_saturating_leg_stall_Nm": null,
+  "minimum_torque_reason": "Both engines lose balance before reaching 99% of stall. Isaac clips after loss. No successful single-support trajectory exists here, so no empirically justified minimum torque can be inferred. Do not promote cap or claim sufficiency.",
+  "scope": "Offline IK support transfer, fixed upper body, open-loop reference targets under real motor law on free base; not PPO, not a validated TBC feedback controller. Six seconds: 1s hold,2s transfer,1s lift,2s hold. Neither IK root pose nor COM is imposed during dynamics."
+}

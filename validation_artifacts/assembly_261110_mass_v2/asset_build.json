@@ -1,0 +1,229 @@
+{
+  "ppo_steps": 0,
+  "mass_kg": 1.0942063020317092,
+  "zero_pose_com_base_m": [
+    -1.98171436313677e-19,
+    -0.00041318703646258417,
+    0.0034657063634684713
+  ],
+  "head_mass_fraction": 0.27417133262983734,
+  "head_old_mass_kg": 0.409080375227366,
+  "head_inertia_scale": 0.7333522167453294,
+  "battery": {
+    "mass_kg": 0.3,
+    "size_m": [
+      0.068,
+      0.056,
+      0.038
+    ],
+    "center_base_m": [
+      0.0,
+      0.0,
+      -0.025
+    ],
+    "inertia_at_center_kgm2": [
+      [
+        0.0001145,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0001517,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.00019400000000000003
+      ]
+    ]
+  },
+  "merged_base": {
+    "mass_kg": 0.3779360910613084,
+    "com_m": [
+      0.0,
+      -0.00031691279728370713,
+      -0.026523157663524432
+    ],
+    "inertia_kgm2": [
+      [
+        0.00013209757546298889,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.00018318220345115197,
+        -1.0765596234227585e-06
+      ],
+      [
+        0.0,
+        -1.0765596234227585e-06,
+        0.00021533014649532007
+      ]
+    ]
+  },
+  "links": [
+    {
+      "link": "base_link",
+      "mass_kg": 0.3779360910613084,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "waist",
+      "mass_kg": 0.0162023243823052,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "waist_gearbox",
+      "mass_kg": 0.00255453999363206,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "chest",
+      "mass_kg": 0.099119334801953,
+      "mirror_error": 1.0714160076207395e-35
+    },
+    {
+      "link": "left_shoulder_linkage",
+      "mass_kg": 0.00417916683844568,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_upper_arm",
+      "mass_kg": 0.0115980541243897,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_elbow_linkage",
+      "mass_kg": 0.00223569039769631,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_force_arm",
+      "mass_kg": 0.00687893948978752,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_hand",
+      "mass_kg": 0.0276307618469303,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "right_shoulder_linkage",
+      "mass_kg": 0.00417916683844568,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "right_upper_arm",
+      "mass_kg": 0.0115980541243897,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "right_elbow_linkage",
+      "mass_kg": 0.00223569039769631,
+      "mirror_error": 8.673617379884035e-19
+    },
+    {
+      "link": "right_force_arm",
+      "mass_kg": 0.00687893948978752,
+      "mirror_error": 2.6469779601696886e-23
+    },
+    {
+      "link": "right_hand",
+      "mass_kg": 0.0276307618469303,
+      "mirror_error": 3.3881317890172014e-21
+    },
+    {
+      "link": "neck",
+      "mass_kg": 0.00814182833448649,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "neck_linkage",
+      "mass_kg": 0.00479172926884985,
+      "mirror_error": 8.808331586736795e-38
+    },
+    {
+      "link": "head",
+      "mass_kg": 0.3,
+      "mirror_error": 2.0191648417200757e-22
+    },
+    {
+      "link": "right_hip_linkage",
+      "mass_kg": 0.00417916683844574,
+      "mirror_error": 3.469446951953614e-18
+    },
+    {
+      "link": "right_thigh",
+      "mass_kg": 0.0400220826980142,
+      "mirror_error": 1.3877787807814457e-17
+    },
+    {
+      "link": "right_knee_linkage",
+      "mass_kg": 0.0034740337713004,
+      "mirror_error": 1.5881867761018131e-22
+    },
+    {
+      "link": "right_calf",
+      "mass_kg": 0.0115887922725094,
+      "mirror_error": 3.469446951953614e-18
+    },
+    {
+      "link": "right_ankle",
+      "mass_kg": 0.0129292464546932,
+      "mirror_error": 2.7755575615628914e-17
+    },
+    {
+      "link": "right_foot",
+      "mass_kg": 0.00593700353201133,
+      "mirror_error": 3.469446951953614e-18
+    },
+    {
+      "link": "right_foot_terminal",
+      "mass_kg": 0.0120772888303633,
+      "mirror_error": 2.42861286636753e-17
+    },
+    {
+      "link": "left_hip_linkage",
+      "mass_kg": 0.00417916683844574,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_thigh",
+      "mass_kg": 0.0400220826980142,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_knee_linkage",
+      "mass_kg": 0.0034740337713004,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_calf",
+      "mass_kg": 0.0115887922725094,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_ankle",
+      "mass_kg": 0.0129292464546932,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_foot",
+      "mass_kg": 0.00593700353201133,
+      "mirror_error": 0.0
+    },
+    {
+      "link": "left_foot_terminal",
+      "mass_kg": 0.0120772888303633,
+      "mirror_error": 0.0
+    }
+  ],
+  "max_inertial_mirror_residual": 2.7755575615628914e-17,
+  "source_sha256": "7d1a8e7ce0fbd29b088393f52992c1777938ec093f0215e88a7985fe4b62b36e",
+  "urdf_sha256": "69760bc32d8db11267d3bbb357751bc541992d6f7126ffd78cfb499096e10c12",
+  "geometry_scope": "Original visuals/collisions/joints preserved; battery represented by merged uniform-box mass/inertia, no extra collision or body.",
+  "usd_fk_and_load_validation": "pending"
+}

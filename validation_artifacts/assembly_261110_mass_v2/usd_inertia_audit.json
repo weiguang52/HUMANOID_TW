@@ -1,0 +1,367 @@
+{
+  "actual_usd_max_inertial_mirror_residual": 7.988534278524639e-10,
+  "mirror_checks": [
+    {
+      "link": "base_link",
+      "mirror_residual": 0.0
+    },
+    {
+      "link": "right_hip_linkage",
+      "mirror_residual": 1.127841309928046e-15
+    },
+    {
+      "link": "right_thigh",
+      "mirror_residual": 3.832351103127962e-14
+    },
+    {
+      "link": "right_knee_linkage",
+      "mirror_residual": 8.399040490880694e-11
+    },
+    {
+      "link": "right_calf",
+      "mirror_residual": 2.0414331336482405e-10
+    },
+    {
+      "link": "right_ankle",
+      "mirror_residual": 1.6802018110162464e-10
+    },
+    {
+      "link": "right_foot",
+      "mirror_residual": 6.27127794139426e-10
+    },
+    {
+      "link": "right_foot_terminal",
+      "mirror_residual": 6.967923980860657e-10
+    },
+    {
+      "link": "waist",
+      "mirror_residual": 0.0
+    },
+    {
+      "link": "waist_gearbox",
+      "mirror_residual": 1.3413609459278497e-10
+    },
+    {
+      "link": "chest",
+      "mirror_residual": 8.442714373416213e-20
+    },
+    {
+      "link": "neck",
+      "mirror_residual": 3.2946077235720267e-12
+    },
+    {
+      "link": "neck_linkage",
+      "mirror_residual": 3.294640927263559e-12
+    },
+    {
+      "link": "head",
+      "mirror_residual": 5.6275458251708876e-11
+    },
+    {
+      "link": "right_shoulder_linkage",
+      "mirror_residual": 7.988534278524639e-10
+    },
+    {
+      "link": "right_upper_arm",
+      "mirror_residual": 8.403666304501733e-11
+    },
+    {
+      "link": "right_elbow_linkage",
+      "mirror_residual": 3.31743560573472e-10
+    },
+    {
+      "link": "right_force_arm",
+      "mirror_residual": 9.942934323103891e-11
+    },
+    {
+      "link": "right_hand",
+      "mirror_residual": 2.404390991861405e-10
+    }
+  ],
+  "mass_kg": 1.094206317793578,
+  "passed_inertia_com": true,
+  "links": [
+    {
+      "mass_kg": 0.37793609499931335,
+      "expected_mass_kg": 0.3779360910613084,
+      "mass_error_kg": 3.938004977666054e-09,
+      "link": "base_link",
+      "inertia_max_abs_kgm2": 2.175830013124297e-11,
+      "com_max_abs_m": 2.9069157150840574e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.004179166629910469,
+      "expected_mass_kg": 0.00417916683844574,
+      "mass_error_kg": 2.0853527064879085e-10,
+      "link": "left_hip_linkage",
+      "inertia_max_abs_kgm2": 1.1136619413333176e-14,
+      "com_max_abs_m": 4.3685431314055556e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.04002208262681961,
+      "expected_mass_kg": 0.0400220826980142,
+      "mass_error_kg": 7.119459188853483e-11,
+      "link": "left_thigh",
+      "inertia_max_abs_kgm2": 1.439507802848271e-12,
+      "com_max_abs_m": 6.593196821835789e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.003474033670499921,
+      "expected_mass_kg": 0.0034740337713004,
+      "mass_error_kg": 1.0080047907479184e-10,
+      "link": "left_knee_linkage",
+      "inertia_max_abs_kgm2": 1.748949198449574e-14,
+      "com_max_abs_m": 3.602153887671822e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.011588792316615582,
+      "expected_mass_kg": 0.0115887922725094,
+      "mass_error_kg": 4.410618224814922e-11,
+      "link": "left_calf",
+      "inertia_max_abs_kgm2": 6.24238316897362e-14,
+      "com_max_abs_m": 8.756456393310685e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.012929246760904789,
+      "expected_mass_kg": 0.0129292464546932,
+      "mass_error_kg": 3.062115890711814e-10,
+      "link": "left_ankle",
+      "inertia_max_abs_kgm2": 4.4069764757760903e-14,
+      "com_max_abs_m": 7.224027383234688e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.005937003530561924,
+      "expected_mass_kg": 0.00593700353201133,
+      "mass_error_kg": 1.4494056996272597e-12,
+      "link": "left_foot",
+      "inertia_max_abs_kgm2": 4.56336215977138e-14,
+      "com_max_abs_m": 3.8612829773854163e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.012077288702130318,
+      "expected_mass_kg": 0.0120772888303633,
+      "mass_error_kg": 1.282329815249783e-10,
+      "link": "left_foot_terminal",
+      "inertia_max_abs_kgm2": 2.3656003998257175e-13,
+      "com_max_abs_m": 8.232611120595479e-11,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.004179166629910469,
+      "expected_mass_kg": 0.00417916683844574,
+      "mass_error_kg": 2.0853527064879085e-10,
+      "link": "right_hip_linkage",
+      "inertia_max_abs_kgm2": 1.1136632012948266e-14,
+      "com_max_abs_m": 4.368543964072824e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.04002208262681961,
+      "expected_mass_kg": 0.0400220826980142,
+      "mass_error_kg": 7.119459188853483e-11,
+      "link": "right_thigh",
+      "inertia_max_abs_kgm2": 1.4395078096245345e-12,
+      "com_max_abs_m": 6.593196821835789e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.003474033670499921,
+      "expected_mass_kg": 0.0034740337713004,
+      "mass_error_kg": 1.0080047907479184e-10,
+      "link": "right_knee_linkage",
+      "inertia_max_abs_kgm2": 1.74894920374353e-14,
+      "com_max_abs_m": 3.6021518927398244e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.011588792316615582,
+      "expected_mass_kg": 0.0115887922725094,
+      "mass_error_kg": 4.410618224814922e-11,
+      "link": "right_calf",
+      "inertia_max_abs_kgm2": 6.921654962309767e-14,
+      "com_max_abs_m": 6.703502683502727e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.012929246760904789,
+      "expected_mass_kg": 0.0129292464546932,
+      "mass_error_kg": 3.062115890711814e-10,
+      "link": "right_ankle",
+      "inertia_max_abs_kgm2": 4.389482111393384e-14,
+      "com_max_abs_m": 8.904228951389648e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.005937003530561924,
+      "expected_mass_kg": 0.00593700353201133,
+      "mass_error_kg": 1.4494056996272597e-12,
+      "link": "right_foot",
+      "inertia_max_abs_kgm2": 3.654147097138021e-14,
+      "com_max_abs_m": 2.4036822532380597e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.012077288702130318,
+      "expected_mass_kg": 0.0120772888303633,
+      "mass_error_kg": 1.282329815249783e-10,
+      "link": "right_foot_terminal",
+      "inertia_max_abs_kgm2": 3.471112235668575e-13,
+      "com_max_abs_m": 6.144663111662396e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.016202325001358986,
+      "expected_mass_kg": 0.0162023243823052,
+      "mass_error_kg": 6.190537873984603e-10,
+      "link": "waist",
+      "inertia_max_abs_kgm2": 4.052181225115692e-14,
+      "com_max_abs_m": 3.496017386174499e-11,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.002554540056735277,
+      "expected_mass_kg": 0.00255453999363206,
+      "mass_error_kg": 6.310321709612765e-11,
+      "link": "waist_gearbox",
+      "inertia_max_abs_kgm2": 1.7024467164214205e-15,
+      "com_max_abs_m": 6.706804729639249e-11,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.09911933541297913,
+      "expected_mass_kg": 0.099119334801953,
+      "mass_error_kg": 6.110261324687727e-10,
+      "link": "chest",
+      "inertia_max_abs_kgm2": 2.248472790605544e-12,
+      "com_max_abs_m": 3.826296363085291e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.004179166629910469,
+      "expected_mass_kg": 0.00417916683844568,
+      "mass_error_kg": 2.0853521080083093e-10,
+      "link": "left_shoulder_linkage",
+      "inertia_max_abs_kgm2": 1.1136619307454057e-14,
+      "com_max_abs_m": 4.3685446406149797e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.011598054319620132,
+      "expected_mass_kg": 0.0115980541243897,
+      "mass_error_kg": 1.9523043251479244e-10,
+      "link": "left_upper_arm",
+      "inertia_max_abs_kgm2": 4.50314857543152e-14,
+      "com_max_abs_m": 5.026122677775913e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.002235690364614129,
+      "expected_mass_kg": 0.00223569039769631,
+      "mass_error_kg": 3.30821810917703e-11,
+      "link": "left_elbow_linkage",
+      "inertia_max_abs_kgm2": 7.904811578138255e-15,
+      "com_max_abs_m": 1.2216849407109542e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.0068789394572377205,
+      "expected_mass_kg": 0.00687893948978752,
+      "mass_error_kg": 3.254979966116345e-11,
+      "link": "left_force_arm",
+      "inertia_max_abs_kgm2": 2.4790434928053328e-14,
+      "com_max_abs_m": 2.121339787858334e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.0276307612657547,
+      "expected_mass_kg": 0.0276307618469303,
+      "mass_error_kg": 5.811756007001456e-10,
+      "link": "left_hand",
+      "inertia_max_abs_kgm2": 5.415495441272794e-13,
+      "com_max_abs_m": 7.539420476820879e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.008141828700900078,
+      "expected_mass_kg": 0.00814182833448649,
+      "mass_error_kg": 3.664135869718699e-10,
+      "link": "neck",
+      "inertia_max_abs_kgm2": 4.3447006272678673e-14,
+      "com_max_abs_m": 8.090853681474997e-11,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.004791729152202606,
+      "expected_mass_kg": 0.00479172926884985,
+      "mass_error_kg": 1.1664724394733206e-10,
+      "link": "neck_linkage",
+      "inertia_max_abs_kgm2": 1.010713882502319e-14,
+      "com_max_abs_m": 3.471661569331985e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.30000001192092896,
+      "expected_mass_kg": 0.3,
+      "mass_error_kg": 1.1920928966180355e-08,
+      "link": "head",
+      "inertia_max_abs_kgm2": 1.932176012069131e-11,
+      "com_max_abs_m": 2.3194769976225826e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.004179166629910469,
+      "expected_mass_kg": 0.00417916683844568,
+      "mass_error_kg": 2.0853521080083093e-10,
+      "link": "right_shoulder_linkage",
+      "inertia_max_abs_kgm2": 1.1136618936877143e-14,
+      "com_max_abs_m": 3.6199896552568944e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.011598054319620132,
+      "expected_mass_kg": 0.0115980541243897,
+      "mass_error_kg": 1.9523043251479244e-10,
+      "link": "right_upper_arm",
+      "inertia_max_abs_kgm2": 4.5031289877946147e-14,
+      "com_max_abs_m": 5.012989745534213e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.002235690364614129,
+      "expected_mass_kg": 0.00223569039769631,
+      "mass_error_kg": 3.30821810917703e-11,
+      "link": "right_elbow_linkage",
+      "inertia_max_abs_kgm2": 3.840050349391862e-15,
+      "com_max_abs_m": 2.3081545615782906e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.0068789394572377205,
+      "expected_mass_kg": 0.00687893948978752,
+      "mass_error_kg": 3.254979966116345e-11,
+      "link": "right_force_arm",
+      "inertia_max_abs_kgm2": 6.278136154308798e-14,
+      "com_max_abs_m": 1.1256539277082478e-10,
+      "passed": true
+    },
+    {
+      "mass_kg": 0.0276307612657547,
+      "expected_mass_kg": 0.0276307618469303,
+      "mass_error_kg": 5.811756007001456e-10,
+      "link": "right_hand",
+      "inertia_max_abs_kgm2": 1.9583912963813668e-12,
+      "com_max_abs_m": 9.944189360844291e-10,
+      "passed": true
+    }
+  ],
+  "foot_colliders_inventory": [],
+  "scope": "Authored inertia/COM only; collision inventory not a geometric pass",
+  "ppo_steps": 0
+}

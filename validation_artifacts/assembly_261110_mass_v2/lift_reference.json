@@ -1,0 +1,52 @@
+{
+  "ppo_steps": 0,
+  "scope": "Offline IK only. Dynamic test must start nominal, with floating base and motor targets only; IK root is never imposed.",
+  "cases": [
+    {
+      "support": "left",
+      "transfer": {
+        "foot_position_error_m": 5.799559856851693e-09,
+        "com_support_error_m": 1.1202805190316839e-08,
+        "optimizer_success": true
+      },
+      "lift_15mm": {
+        "foot_position_error_m": 1.6121340251495006e-08,
+        "com_support_error_m": 1.146592419108351e-08,
+        "optimizer_success": true
+      },
+      "root_ik_transfer_m": [
+        -0.0287799252757092,
+        0.02679146121100018,
+        0.2740095625602351
+      ],
+      "root_ik_lift_m": [
+        -0.028867567354371324,
+        0.026733269774096992,
+        0.2793358920251795
+      ]
+    },
+    {
+      "support": "right",
+      "transfer": {
+        "foot_position_error_m": 6.1513215852334446e-09,
+        "com_support_error_m": 1.1828035599934651e-08,
+        "optimizer_success": true
+      },
+      "lift_15mm": {
+        "foot_position_error_m": 1.642494270552111e-08,
+        "com_support_error_m": 1.211112315498258e-08,
+        "optimizer_success": true
+      },
+      "root_ik_transfer_m": [
+        -0.028778786261058134,
+        -0.02675474154510354,
+        0.2740448284806692
+      ],
+      "root_ik_lift_m": [
+        -0.02886669284425966,
+        -0.026696355027214642,
+        0.27937346729688917
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "ppo_steps": 0,
+  "physics_steps": 0,
+  "samples": 100,
+  "links": 31,
+  "checks": [
+    {
+      "pair": "new_pin_vs_new_mujoco",
+      "max_position_m": 1.9821445675202305e-16,
+      "max_angle_rad": 9.531633321587913e-16,
+      "passed": true
+    },
+    {
+      "pair": "new_pin_vs_accepted_geometry",
+      "max_position_m": 0.0,
+      "max_angle_rad": 0.0,
+      "passed": true
+    }
+  ],
+  "com_checks": [
+    {
+      "pose": "zero",
+      "pin_com_world_m": [
+        -1.1890286178820621e-18,
+        -0.00041318703646258466,
+        0.003465706363468469
+      ],
+      "mujoco_com_world_m": [
+        -5.945143089410311e-19,
+        -0.00041318703646258434,
+        0.003465706363468472
+      ]
+    },
+    {
+      "pose": "bent_standing",
+      "pin_com_world_m": [
+        0.00042310540079538566,
+        0.001978494467658951,
+        0.2787580497197209
+      ],
+      "mujoco_com_world_m": [
+        0.0004231054007953868,
+        0.0019784944676589514,
+        0.27875804971972096
+      ]
+    }
+  ],
+  "mujoco_mass_kg": 1.094206302031709,
+  "pin_mass_kg": 1.094206302031709,
+  "isaac_pending": true
+}

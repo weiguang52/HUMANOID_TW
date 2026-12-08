@@ -1,0 +1,98 @@
+{
+  "source": "https://github.com/weiguang52/HUMANOID_TW/issues/23#issuecomment-7518992371",
+  "branch": "tw/assembly-261110-rl",
+  "duration_s": 20,
+  "commands": [
+    {
+      "vx": 0,
+      "vy": 0,
+      "wz": 0
+    },
+    {
+      "vx": 0.05,
+      "vy": 0,
+      "wz": 0
+    },
+    {
+      "vx": 0.1,
+      "vy": 0,
+      "wz": 0
+    },
+    {
+      "vx": 0.15,
+      "vy": 0,
+      "wz": 0
+    },
+    {
+      "vx": 0.2,
+      "vy": 0,
+      "wz": 0
+    },
+    {
+      "vx": 0,
+      "vy": 0.05,
+      "wz": 0
+    },
+    {
+      "vx": 0,
+      "vy": -0.05,
+      "wz": 0
+    },
+    {
+      "vx": 0,
+      "vy": 0,
+      "wz": 0.3
+    },
+    {
+      "vx": 0,
+      "vy": 0,
+      "wz": -0.3
+    }
+  ],
+  "random_phase_resets_per_command": 16,
+  "trials_per_seed": 144,
+  "deterministic": true,
+  "reset_concatenation": false,
+  "gate1A": {
+    "training_seeds": 5,
+    "fall_rate_lt": 0.01,
+    "stand_and_straight_heading_drift_deg_lt": 30,
+    "stand": {
+      "mean_abs_vx_max": 0.015,
+      "mean_abs_vy_max": 0.015,
+      "mean_abs_wz_max": 0.03
+    },
+    "straight": {
+      "vx_mae_max": 0.03,
+      "mean_abs_vy_max": 0.02
+    },
+    "side": {
+      "vy_mae_max": 0.015,
+      "mean_abs_vx_max": 0.02
+    },
+    "turn": {
+      "wz_mae_max": 0.08
+    }
+  },
+  "gate1B": {
+    "engine": "MuJoCo S74x33 + ServoBank",
+    "zero_shot": true,
+    "fall_rate": "zero or <5%, per maintainer wording",
+    "straight_heading_drift_deg_lt": 30,
+    "velocity_trends_consistent": true,
+    "videos": [
+      "front",
+      "side"
+    ]
+  },
+  "next_training": {
+    "requires_maintainer_confirmation": true,
+    "model": "assembly_261110_mass_v2",
+    "variant": "axis_decomposed_v5",
+    "seed": 42,
+    "updates": 2500,
+    "only_reward_change": "XY product -> 0.5*exp(-(ex/.08)^2)+0.5*exp(-(ey/.04)^2)",
+    "total_xy_weight": 3
+  },
+  "status": "frozen protocol; not executed; five training-seed identities not yet specified"
+}
