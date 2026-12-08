@@ -1,0 +1,41 @@
+{
+  "video": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/feasibility_seed42_v1_evaluation/videos/forward020_front_side.mp4",
+  "sha256": "dd4cb2ffb60282fc0c1ed1793a888b273c1cba7577ef1c62ff7265653e2e7931",
+  "frames": 600,
+  "duration_s": 20.0,
+  "trial": {
+    "env": 32,
+    "case": "forward020",
+    "phase": 0.0,
+    "survived_full_duration": true,
+    "first_failure_s": null,
+    "valid_duration_s": 20.0,
+    "failure_reasons": [],
+    "heading_change_deg": 0.3537509017261793,
+    "heading_target_error_deg": 0.3537509017261793,
+    "xy_velocity_mae_m_s": [
+      0.19888430833816528,
+      0.0028519516345113516
+    ],
+    "yaw_rate_mae_rad_s": 0.005213000811636448,
+    "mean_velocity_m_s": [
+      0.0011157231638208032,
+      -0.0005135997198522091,
+      -0.0001530933368485421
+    ]
+  },
+  "asset_sha256": "0d7232f7fb33a97e73734c09c9c47f9ec260e2ae004a82569adfa49cf78bb818",
+  "trajectory_sha256": "e167ace73ec92d30da3f30baa544a4ccb3edf4abaa4df2a4681768b7a159b611",
+  "encoding": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "20.000000",
+    "nb_read_frames": "600"
+  },
+  "visual_review": "pending",
+  "camera_semantics": "fixed world front from+X and side from+Y; initial forward+X",
+  "scope": "exact saved link poses; original visual meshes; no dynamics"
+}
