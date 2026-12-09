@@ -92,7 +92,7 @@ try:
   wrapped=RslRlVecEnvWrapper(env,clip_actions=1.);runner=OnPolicyRunner(wrapped,agent.to_dict(),log_dir=str(args.out),device=args.device)
   remaining=args.updates
   if args.resume is not None:
-   runner.load(str(args.resume),load_optimizer=True,map_location=args.device)
+   runner.load(str(args.resume),load_cfg=None,map_location=args.device)
    start_iteration=int(runner.current_learning_iteration)+1
    runner.current_learning_iteration=start_iteration
    remaining=args.updates-start_iteration
