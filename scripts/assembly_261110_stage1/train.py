@@ -5,7 +5,7 @@ from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--num-envs',type=int,default=4096);p.add_argument('--updates',type=int,default=10);p.add_argument('--seed',type=int,default=42);p.add_argument('--zero-steps',type=int,default=0);p.add_argument('--out',type=Path,required=True)
 p.add_argument('--resume',type=Path,default=None)
-p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6'],default='baseline')
+p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7'],default='baseline')
 AppLauncher.add_app_launcher_args(p);args=p.parse_args();app=AppLauncher(args).app
 import torch,gymnasium as gym,importlib.metadata
 import isaaclab.sim as su
@@ -42,6 +42,17 @@ try:
   assert cfg.rewards.yaw.weight==2. and cfg.commands.base_velocity.rel_heading_envs==.8
   aa['rewards']['yaw'].pop('func');bb['rewards']['yaw'].pop('func');assert aa==bb
   report['only_config_difference_vs_v5']='yaw.func width .4 -> .15; weight2'
+ if args.variant=='yaw_cmd_v7':
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.yaw_cmd_v7 import configure
+  configure(cfg)
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.yaw_sharp_v6 import configure as v6_configure
+  control=AssemblyEnvCfg();v6_configure(control)
+  control.seed=cfg.seed;control.scene.num_envs=cfg.scene.num_envs;control.sim.device=cfg.sim.device;control.audit_path=cfg.audit_path
+  aa=cfg.to_dict();bb=control.to_dict()
+  assert aa['commands']['base_velocity'].pop('rel_heading_envs')==.5
+  assert bb['commands']['base_velocity'].pop('rel_heading_envs')==.8
+  assert aa==bb
+  report['only_config_difference_vs_v6']='rel_heading_envs .8 -> .5'
  report['variant']=args.variant
  report['usd_path']=cfg.scene.robot.spawn.usd_path
  report['nominal_mass_kg']=1.0942063020317092
@@ -65,7 +76,7 @@ try:
  assert torch.abs(rt.heading_from_quat(q)).max()<1e-5
  assert torch.allclose(rt.canonical(torch.tensor([[0.,.1,0.]],device=base.device)),torch.tensor([[.1,0.,0.]],device=base.device))
  masses=a.root_physx_view.get_masses();materials=a.root_physx_view.get_material_properties()
- if args.variant in ('axis_decomposed_v5','yaw_sharp_v6'):
+ if args.variant in ('axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7'):
   cmd=base.command_manager.get_command('base_velocity')
   error=rt.true_velocity(base)[:,:2]-cmd[:,:2]
   actual=base.reward_manager.get_term_cfg('linear').func(base)
@@ -76,7 +87,7 @@ try:
   spread=.05*(nominal['merged_base']['mass_kg']+.3)
   assert masses.sum(1).min()>nominal['mass_kg']-spread-1e-5
   assert masses.sum(1).max()<nominal['mass_kg']+spread+1e-5
-  if args.variant=='yaw_sharp_v6':
+  if args.variant in ('yaw_sharp_v6','yaw_cmd_v7'):
    err=base.scene['robot'].data.root_ang_vel_b[:,2]-cmd[:,2]
    assert torch.allclose(base.reward_manager.get_term_cfg('yaw').func(base),torch.exp(-err.square()/.15**2))
    report['yaw_reward_formula_verified']=True
