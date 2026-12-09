@@ -4,6 +4,7 @@ import argparse,time,json,traceback
 from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--num-envs',type=int,default=4096);p.add_argument('--updates',type=int,default=10);p.add_argument('--seed',type=int,default=42);p.add_argument('--zero-steps',type=int,default=0);p.add_argument('--out',type=Path,required=True)
+p.add_argument('--resume',type=Path,default=None)
 p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6'],default='baseline')
 AppLauncher.add_app_launcher_args(p);args=p.parse_args();app=AppLauncher(args).app
 import torch,gymnasium as gym,importlib.metadata
@@ -89,7 +90,15 @@ try:
   report['ppo_updates_completed']=0;report['zero_control_steps']=args.zero_steps
  else:
   wrapped=RslRlVecEnvWrapper(env,clip_actions=1.);runner=OnPolicyRunner(wrapped,agent.to_dict(),log_dir=str(args.out),device=args.device)
-  runner.learn(num_learning_iterations=args.updates,init_at_random_ep_len=True);runner.save(str(args.out/'model_final.pt'));report['ppo_updates_completed']=int(runner.current_learning_iteration)+1
+  remaining=args.updates
+  if args.resume is not None:
+   runner.load(str(args.resume),load_optimizer=True,map_location=args.device)
+   start_iteration=int(runner.current_learning_iteration)+1
+   runner.current_learning_iteration=start_iteration
+   remaining=args.updates-start_iteration
+   assert remaining>0
+   report['resume_checkpoint']=str(args.resume);report['resume_start_iteration']=start_iteration
+  runner.learn(num_learning_iterations=remaining,init_at_random_ep_len=True);runner.save(str(args.out/'model_final.pt'));report['ppo_updates_completed']=int(runner.current_learning_iteration)+1
  report['run_wall_s']=time.perf_counter()-t
  rows=[json.loads(x) for x in (args.out/'timing_actuation.jsonl').read_text().splitlines()]
  assert rows and all(all(x[k] for k in ['finite_state','finite_action','finite_reward','finite_observation']) for x in rows)
