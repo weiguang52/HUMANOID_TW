@@ -5,7 +5,7 @@ from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--checkpoint',type=Path,required=True)
 p.add_argument('--out',type=Path,required=True)
-p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9'],default='baseline')
+p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10'],default='baseline')
 p.add_argument('--asset',choices=['original','mass_v2'],default='mass_v2')
 p.add_argument('--seconds',type=float,default=20.)
 p.add_argument('--repetitions',type=int,default=8)
