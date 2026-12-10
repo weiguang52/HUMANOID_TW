@@ -3,6 +3,8 @@ from pathlib import Path
 import argparse,json,time,types,hashlib,traceback,importlib.metadata
 from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
+p.add_argument('--seed',type=int,default=42)
+p.add_argument('--random-phases',action='store_true')
 p.add_argument('--checkpoint',type=Path,required=True)
 p.add_argument('--out',type=Path,required=True)
 p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11'],default='baseline')
@@ -29,14 +31,14 @@ args.out.mkdir(parents=True,exist_ok=False)
 report={'status':'started','checkpoint':str(args.checkpoint),
  'checkpoint_sha256':hashlib.sha256(args.checkpoint.read_bytes()).hexdigest(),
  'protocol':'first_episode_v1','seconds':args.seconds,'repetitions':args.repetitions,
- 'formal_gate_acceptance':False,'seed':42,'cases':CASES,
+ 'formal_gate_acceptance':False,'formal_protocol':args.random_phases,'seed':args.seed,'cases':CASES,
  'limitations':['nominal model/no observation noise/no pushes',
  'repetitions vary gait phase only, not independent training seeds',
  'single-seed diagnostic; frozen formal Gate1 is not executed']}
 (args.out/'protocol.json').write_text(json.dumps(report,indent=2)+'\n')
 env=None
 try:
- cfg=AssemblyPlayCfg();cfg.seed=42;cfg.sim.device=args.device
+ cfg=AssemblyPlayCfg();cfg.seed=args.seed;cfg.sim.device=args.device
  if args.asset=='original':cfg.scene.robot.spawn.usd_path=str(rt.ROOT/'assets/assembly_261110/usd/robot.usd')
  if args.variant!='baseline':
   import importlib
@@ -50,6 +52,10 @@ try:
  env=gym.make('Unitree-TW-Assembly261110-Velocity',cfg=cfg)
  b=env.unwrapped;env.reset()
  phase=torch.arange(args.repetitions,device=b.device)/args.repetitions
+ if args.random_phases:
+  assert args.repetitions==16 and args.seconds==20.
+  phase=torch.rand(args.repetitions,generator=torch.Generator().manual_seed(100000+args.seed)).to(b.device)
+ (args.out/'phase_schedule.json').write_text(json.dumps({'training_seed':args.seed,'phase_seed':100000+args.seed,'random':args.random_phases,'phases':phase.cpu().tolist(),'paired_across_commands':True},indent=2))
  b._phase_offsets[:]=phase.repeat(len(CASES))
  command=b.command_manager.get_term('base_velocity')
  requested=torch.tensor([c[1:] for c in CASES],device=b.device).repeat_interleave(args.repetitions,0)
@@ -65,7 +71,7 @@ try:
  command._resample_command=types.MethodType(no_resample,command)
  command.time_left[:]=1e6;command._update_command()
  obs=b.observation_manager.compute(update_history=False)
- agent=AssemblyRunnerCfg();agent.seed=42;agent.device=args.device
+ agent=AssemblyRunnerCfg();agent.seed=args.seed;agent.device=args.device
  agent=handle_deprecated_rsl_rl_cfg(agent,importlib.metadata.version('rsl-rl-lib'))
  wrapped=RslRlVecEnvWrapper(env,clip_actions=1.)
  runner=OnPolicyRunner(wrapped,agent.to_dict(),log_dir=None,device=args.device)
@@ -156,6 +162,7 @@ try:
    'xy_velocity_mae_m_s':np.abs(vel[:,:2]-desired[:2]).mean(0).tolist(),
    'yaw_rate_mae_rad_s':float(np.abs(data['root'][:count,i,12]-desired[2]).mean()),
    'mean_velocity_m_s':vel.mean(0).tolist(),
+   'mean_yaw_rate_rad_s':float(data['root'][:count,i,12].mean()),
    'physics_motor_ticks':int(motor_ticks[i]),
    'motor_joint_names':actuator.joint_names,
    'motor_peak_Nm':motor_peak[i].cpu().tolist(),

@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    42,
+    0,
+    123,
+    2024,
+    7
+  ],
+  "updates": 2500,
+  "variant": "yaw_weight_v11",
+  "seed42_checkpoint_sha256": "0ab917c95954a01652ef6db876c94aadc7a6e91b3283223f9845c50d84520e88",
+  "phase_seeds": [
+    100042,
+    100000,
+    100123,
+    102024,
+    100007
+  ],
+  "phases": "16 uniform random phases per seed,paired across9commands,predefined by CPU torch.Generator",
+  "duration_s": 20,
+  "trials": 720,
+  "formal_threshold_source": "validation_artifacts/assembly_261110_mass_v2/gate1_frozen_protocol.json",
+  "gate1B": "Only after full Gate1A audit passes; separate zero-shot integration not yet executed"
+}
