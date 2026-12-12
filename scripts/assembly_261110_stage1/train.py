@@ -5,7 +5,7 @@ from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--num-envs',type=int,default=4096);p.add_argument('--updates',type=int,default=10);p.add_argument('--seed',type=int,default=42);p.add_argument('--zero-steps',type=int,default=0);p.add_argument('--out',type=Path,required=True)
 p.add_argument('--resume',type=Path,default=None)
-p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v12_s2s_sym'],default='baseline')
+p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v12_s2s_sym','v13_s2s_dr'],default='baseline')
 AppLauncher.add_app_launcher_args(p);args=p.parse_args();app=AppLauncher(args).app
 import torch,gymnasium as gym,importlib.metadata
 import isaaclab.sim as su
@@ -98,6 +98,9 @@ try:
  if args.variant=='v12_s2s_sym':
   from unitree_rl_lab.tasks.locomotion.robots.assembly261110.v12_s2s_sym import configure
   configure(cfg)
+ if args.variant=='v13_s2s_dr':
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.v13_s2s_dr import configure
+  configure(cfg)
  report['variant']=args.variant
  report['usd_path']=cfg.scene.robot.spawn.usd_path
  report['nominal_mass_kg']=1.0942063020317092
@@ -125,7 +128,7 @@ try:
  assert torch.abs(rt.heading_from_quat(q)).max()<1e-5
  assert torch.allclose(rt.canonical(torch.tensor([[0.,.1,0.]],device=base.device)),torch.tensor([[.1,0.,0.]],device=base.device))
  masses=a.root_physx_view.get_masses();materials=a.root_physx_view.get_material_properties()
- if args.variant in ('axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11'):
+ if args.variant in ('axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v13_s2s_dr'):
   cmd=base.command_manager.get_command('base_velocity')
   error=rt.true_velocity(base)[:,:2]-cmd[:,:2]
   actual=base.reward_manager.get_term_cfg('linear').func(base)
@@ -137,7 +140,7 @@ try:
   spread=.05*(nominal['merged_base']['mass_kg']+.3)
   assert masses.sum(1).min()>nominal['mass_kg']-spread-1e-5
   assert masses.sum(1).max()<nominal['mass_kg']+spread+1e-5
-  if args.variant in ('yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11'):
+  if args.variant in ('yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v13_s2s_dr'):
    err=base.scene['robot'].data.root_ang_vel_b[:,2]-cmd[:,2]
    assert torch.allclose(base.reward_manager.get_term_cfg('yaw').func(base),torch.exp(-err.square()/.15**2))
    report['yaw_reward_formula_verified']=True
@@ -165,6 +168,22 @@ try:
   oldplay=AssemblyPlayCfg();v11_configure(oldplay);newplay=AssemblyPlayCfg();v12_configure(newplay)
   aa=oldplay.to_dict();bb=newplay.to_dict();aa['rewards']['linear'].pop('func');bb['rewards']['linear'].pop('func');assert aa==bb
   report['v12_play_physics_events_unchanged_vs_v11']=True
+ if args.variant=='v13_s2s_dr':
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.env_cfg import AssemblyPlayCfg
+  from unitree_rl_lab.tasks.locomotion.robots.assembly261110.yaw_weight_v11 import configure as baseline
+  old,new=AssemblyPlayCfg(),AssemblyPlayCfg()
+  baseline(old); configure(new)
+  assert old.to_dict()==new.to_dict()
+  assert agent.algorithm.symmetry_cfg is None
+  fresh=AssemblyEnvCfg(); configure(fresh)
+  assert fresh.rewards.to_dict()==old.rewards.to_dict()
+  assert cfg.events.push.params['velocity_range']=={'x':(-.04,.04),'y':(-.04,.04)}
+  for key,values,lo,hi in [('gain',act.kp_scale,.92,1.08),('offset',a.data.joint_pos-a.data.default_joint_pos,-.015,.015),('velocity',a.data.joint_vel,-.05,.05)]:
+   low,high=float(values.min()),float(values.max())
+   assert lo-1e-6<=low<lo+.001 and hi-.001<high<=hi+1e-6,(key,low,high)
+   report['v13_'+key]=[low,high]
+  report['v13_play_physics_events_unchanged_vs_v11']=True
+  report['symmetry_enabled']=False
  report.update({'scene_setup_s':time.perf_counter()-start,'action_dim':30,'joint_order':term.joint_names,'foot_bodies':[a.body_names[i] for i in rids],'contact_sensor_feet':[base.scene['contact_forces'].body_names[i] for i in sids],'policy_observation_shape':list(obs['policy'].shape),'critic_observation_shape':list(obs['critic'].shape),'physics_dt_s':base.physics_dt,'policy_dt_s':base.step_dt,'total_mass_kg_minmax':[float(masses.sum(1).min()),float(masses.sum(1).max())],'material_friction_minmax':[float(materials[:,:,:2].min()),float(materials[:,:,:2].max())],'native_frame':'body +Y forward/-X left; control forward-left frame','action_scales_rad':rt.SCALES,'target_rate_limit_rad_s':3.,'gyro_bias_rad_s':.01,'heading_feedback':True,'rsl_rl_version':importlib.metadata.version('rsl-rl-lib')})
  (args.out/'preflight.json').write_text(json.dumps(report,indent=2)+'\n');print('ASSEMBLY_PREFLIGHT',report,flush=True);t=time.perf_counter()
  if args.zero_steps:
