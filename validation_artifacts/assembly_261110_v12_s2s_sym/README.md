@@ -2,7 +2,7 @@
 
 Issue #23 authorization: https://github.com/weiguang52/HUMANOID_TW/issues/23#issuecomment-7640087476
 
-Status: training startup; no v12 locomotion result yet. This is not formal five-seed Gate1A/1B acceptance.
+Completed. See [dual-engine results](results.md). This is not formal five-seed Gate1A/1B acceptance.
 
 Based on yaw_weight_v11, retaining mass_v2, nominal 0.6 leg/0.3 upper Nm, 10ms command/5ms sensing, heading fraction0.65, yaw std0.15/weight2.15. One fresh seed42,4096envs,2500updates. The short four-update smoke is a separate run and is never loaded as a warmstart.
 

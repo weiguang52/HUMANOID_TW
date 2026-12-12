@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-12T08:16:29.914645",
+  "status": "alignment_in_progress",
+  "formal_gate1b": false,
+  "policy": "v11 seed42 fixed final",
+  "physics_dt": 0.001,
+  "policy_dt": 0.02,
+  "sensor_delay_s": 0.005,
+  "command_delay_s": 0.01,
+  "action_rate_rad_s": 3.0,
+  "observation_order": [
+    "gyro canonical * .2 (3)",
+    "gravity canonical (3)",
+    "commands (3)",
+    "q-default in contract order (30)",
+    "qd *.05 in contract order (30)",
+    "delayed applied target minus default / scale (30)",
+    "sin/cos gait phase (2)"
+  ],
+  "observation_dim": 101,
+  "control_frame": "native +Y forward, -X left; canonical(v)=(v.y,-v.x,v.z)",
+  "gait_period_s": 0.4,
+  "source_sha256": {
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/runtime.py": "0d6109d368b50384932ff501bcf0fcc302dd604b99c238ba38daef35f6a0b88d",
+    "source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110/env_cfg.py": "9843bf82d6e852f2fb650f12c36989b8f2c46268615332f12b1e03c8d3ddda91",
+    "scripts/assembly_261110/servo_core.py": "4b31cb8378c6327fdb5ab593f5071476d82cf338603e470d374ba972eaf6e04d"
+  },
+  "tbc_source_sha256": {
+    "tbc/compliance.py": "cc3363ba250c651e1221f326bf4455f858f7a78b685185ffaec2e223e1d554e4",
+    "tbc/kinematics.py": "b19c4668c82b2fb7dcae71588ca635012aadaa4e9a81247d5ce5b22b980a8b8f",
+    "tbc/balance.py": "34d59d99d47eb60b93c9008f39f487d0da44e62ee3272415d27f62a721e9b204",
+    "tbc/motion.py": "e0b52e30421b7e1d0a4bc8306771f14598b837044939ed6ff7073d76d294a485",
+    "tbc/reference_precheck.py": "1e7b8a844bfe8b1c09b0712a655739ff08c3aec6a5453a79bf947dec819bac4b",
+    "tbc/config.py": "c001cba21b8943d220affd44071656ef9a8fb666768845f2c4e004a0b0448740",
+    "tbc/reference_geometry.py": "8a3e9ffcdba5848b8acefc6207679969a6bd9b219fa3d17c004f491f29b15c27",
+    "tbc/sim.py": "c3260384b57bb30ba625e6c2a09f8488de5d21af623563521f69422719118362",
+    "tbc/reference_policy.py": "4564e62a4658dd118ae85ac48d9cb9ac1d497a65cce198b6a91812896a3b5fb7",
+    "tbc/model_builder.py": "f8f5a1da6ea555b1f9bc188b47dffbe7331538b7e0e7f9ffec4761f8ad6c8c66",
+    "tbc/controller.py": "6323bec1bf0d9b1f8eb6f5d0fa5a74272e87004a7fd7386e8fe804b8fec096e6",
+    "tbc/estimator.py": "b5f59e53333bc91cec1fa4b9f0cc86245f761dcd4baef4ecdc9c183ac4b684f2",
+    "tbc/emergency.py": "1cc90c61cc8978667fa74dd4ce934ddc709c388cb7e59283952740c1e7502d06",
+    "tbc/reference_controller.py": "c3bcfde44ec01c1ecfeaaba016d2624a83bdf917e2c4223825c66cc9fe124af3",
+    "tbc/plotting.py": "d76f43680c0c3a0d6adfad235b17f8d445d9714d45c7ca7c77dfb6f9d2890e8f",
+    "tbc/nominal_controller.py": "558002621a1f897db00b816c3e6956657a4158da79e77a59efc3cc726ff76053",
+    "tbc/gait.py": "ed1ab12566c47ea45ef12e95de69ef1e05a8236daa70cd4e08de6dcb4aead839",
+    "tbc/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tbc/ik.py": "f2ac9ddb6cb12d55804ef245254ec355bf7bd2afc4c1f3e61916ec37964f716a",
+    "tbc/sequence.py": "af23c7f706563b25d68462f5d29020675e6995251dfd33273caef5948a5346fa",
+    "tbc/upper_feedforward.py": "c03793ebda1f3106a1e293602b785cec955b7266d6abade500bcbc541e1853bc"
+  },
+  "tbc_tracked_status": "",
+  "pending": [
+    "numeric Isaac/MuJoCo alignment and zero-policy step",
+    "9 commands x20s actual simulation",
+    "1kHz motor audit",
+    "colored front/side videos and verification"
+  ],
+  "reference_v11_policy_export_sha256": "5ad7da057881c273d8e47a5ef48435fd3c083c441f10519a76484f88c2723871",
+  "policy_export_sha256": "e80602df1dd7c2dd4cdded29aebf127375bd9a312651d48de1abc57e6182ccc5",
+  "interface_reused_from": "/root/gpufree-data/projects/HUMANOID_TW/validation_artifacts/assembly_261110_gate1/diagnostic_s2s_probe"
+}
