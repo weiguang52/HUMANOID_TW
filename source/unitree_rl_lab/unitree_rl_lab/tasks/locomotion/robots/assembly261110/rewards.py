@@ -7,8 +7,8 @@ def foot_ids(env):
   a,n=env.scene['robot'].find_bodies(FEET,preserve_order=True);b,m=env.scene['contact_forces'].find_bodies(FEET,preserve_order=True)
   assert n==FEET and m==FEET;env._assembly_foot_ids=(a,b)
  return env._assembly_foot_ids
-def moving(env):
- c=env.command_manager.get_command('base_velocity');return (torch.linalg.vector_norm(c[:,:2],dim=1)>.025)|(c[:,2].abs()>.1)
+def moving(env, linear_threshold=.025):
+ c=env.command_manager.get_command('base_velocity');return (torch.linalg.vector_norm(c[:,:2],dim=1)>linear_threshold)|(c[:,2].abs()>.1)
 def track_linear(env):
  c=env.command_manager.get_command('base_velocity');return torch.exp(-torch.sum((true_velocity(env)[:,:2]-c[:,:2])**2,dim=1)/.08**2)
 def track_yaw(env):
