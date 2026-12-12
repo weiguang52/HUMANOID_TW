@@ -1,0 +1,63 @@
+{
+  "source": "validation_artifacts/assembly_261110_mass_v2_closedloop/robot.xml",
+  "source_sha256": "f66be025365862d300056e577caa66cdb4c8eb5fd13e9f76b26de3c2fd3d227f",
+  "joint_limit_changes": [
+    {
+      "joint": "left_hip_pitch_joint",
+      "old": [
+        -1.57,
+        1.57
+      ],
+      "new": [
+        -2.7925264835357666,
+        2.7925264835357666
+      ]
+    },
+    {
+      "joint": "right_hip_pitch_joint",
+      "old": [
+        -1.57,
+        1.57
+      ],
+      "new": [
+        -2.7925264835357666,
+        2.7925264835357666
+      ]
+    },
+    {
+      "joint": "neck_yaw_joint",
+      "old": [
+        -1.05,
+        1.05
+      ],
+      "new": [
+        -0.5235987901687622,
+        0.5235987901687622
+      ]
+    },
+    {
+      "joint": "neck_roll_joint",
+      "old": [
+        -0.52,
+        0.52
+      ],
+      "new": [
+        -0.5235987901687622,
+        0.5235987901687622
+      ]
+    },
+    {
+      "joint": "neck_pitch_joint",
+      "old": [
+        -0.79,
+        0.79
+      ],
+      "new": [
+        -0.5235987901687622,
+        0.5235987901687622
+      ]
+    }
+  ],
+  "other_xml_changes": false,
+  "tbc_files_modified": false
+}
