@@ -1,0 +1,148 @@
+{
+  "status": "completed",
+  "seed": 42,
+  "requested_envs": 256,
+  "requested_updates": 4,
+  "task": "Unitree-TW-Assembly261110-Velocity",
+  "variant": "v12_s2s_sym",
+  "usd_path": "/root/gpufree-data/projects/HUMANOID_TW/assets/assembly_261110_mass_v2/usd/robot.usd",
+  "nominal_mass_kg": 1.0942063020317092,
+  "v12_gain_scale_minmax": [
+    0.9000133872032166,
+    1.099940538406372
+  ],
+  "v12_reset_offset_rad_minmax": [
+    -0.029991693794727325,
+    0.02998787723481655
+  ],
+  "v12_reset_velocity_rad_s_minmax": [
+    -0.09995588660240173,
+    0.09997940808534622
+  ],
+  "v12_training_only_randomization_verified": true,
+  "v12_symmetry_cfg": {
+    "use_data_augmentation": true,
+    "use_mirror_loss": true,
+    "data_augmentation_func": "unitree_rl_lab.tasks.locomotion.robots.assembly261110.symmetry_v12:data_augmentation",
+    "mirror_loss_coeff": 0.1
+  },
+  "v12_play_physics_events_unchanged_vs_v11": true,
+  "scene_setup_s": 3.4373135680216365,
+  "action_dim": 30,
+  "joint_order": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_pitch_joint",
+    "left_ankle_yaw_joint",
+    "left_ankle_pitch_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_pitch_joint",
+    "right_ankle_yaw_joint",
+    "right_ankle_pitch_joint",
+    "waist_yaw_joint",
+    "waist_pitch_joint",
+    "waist_roll_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_pitch_joint",
+    "right_wrist_yaw_joint",
+    "neck_yaw_joint",
+    "neck_roll_joint",
+    "neck_pitch_joint",
+    "Lfoot_joint",
+    "Rfoot_joint"
+  ],
+  "foot_bodies": [
+    "left_foot_terminal",
+    "right_foot_terminal"
+  ],
+  "contact_sensor_feet": [
+    "left_foot_terminal",
+    "right_foot_terminal"
+  ],
+  "policy_observation_shape": [
+    256,
+    101
+  ],
+  "critic_observation_shape": [
+    256,
+    104
+  ],
+  "physics_dt_s": 0.001,
+  "policy_dt_s": 0.02,
+  "total_mass_kg_minmax": [
+    1.0661534070968628,
+    1.125659704208374
+  ],
+  "material_friction_minmax": [
+    0.4856235384941101,
+    1.1386752128601074
+  ],
+  "native_frame": "body +Y forward/-X left; control forward-left frame",
+  "action_scales_rad": {
+    "left_hip_pitch_joint": 0.2,
+    "left_hip_roll_joint": 0.1,
+    "left_hip_yaw_joint": 0.1,
+    "left_knee_pitch_joint": 0.25,
+    "left_ankle_yaw_joint": 0.1,
+    "left_ankle_pitch_joint": 0.15,
+    "right_hip_pitch_joint": 0.2,
+    "right_hip_roll_joint": 0.1,
+    "right_hip_yaw_joint": 0.1,
+    "right_knee_pitch_joint": 0.25,
+    "right_ankle_yaw_joint": 0.1,
+    "right_ankle_pitch_joint": 0.15,
+    "waist_yaw_joint": 0.05,
+    "waist_pitch_joint": 0.05,
+    "waist_roll_joint": 0.05,
+    "left_shoulder_pitch_joint": 0.08,
+    "left_shoulder_roll_joint": 0.08,
+    "left_shoulder_yaw_joint": 0.08,
+    "left_elbow_pitch_joint": 0.08,
+    "left_wrist_yaw_joint": 0.08,
+    "right_shoulder_pitch_joint": 0.08,
+    "right_shoulder_roll_joint": 0.08,
+    "right_shoulder_yaw_joint": 0.08,
+    "right_elbow_pitch_joint": 0.08,
+    "right_wrist_yaw_joint": 0.08,
+    "neck_yaw_joint": 0.05,
+    "neck_roll_joint": 0.05,
+    "neck_pitch_joint": 0.05,
+    "Lfoot_joint": 0.1,
+    "Rfoot_joint": 0.1
+  },
+  "target_rate_limit_rad_s": 3.0,
+  "gyro_bias_rad_s": 0.01,
+  "heading_feedback": true,
+  "rsl_rl_version": "5.0.1",
+  "ppo_updates_completed": 4,
+  "run_wall_s": 18.318998234986793,
+  "audit_samples": 4,
+  "finite": true,
+  "latest_timing": {
+    "control_step": 96,
+    "physics_tick": 1920,
+    "command_delay_ms_max": 10.0,
+    "sensor_delay_ms_max": 5.0,
+    "max_torque_Nm": 0.6000000238418579,
+    "max_normalized_torque": 1.0,
+    "mean_terminal_foot_Fz_N": [
+      6.2734174728393555,
+      4.348784923553467
+    ],
+    "finite_state": true,
+    "finite_action": true,
+    "finite_reward": true,
+    "finite_observation": true,
+    "mean_episode_steps": 409.265625
+  }
+}

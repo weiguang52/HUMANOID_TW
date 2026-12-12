@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-12-12T08:37:08.965515",
+  "authorization": "https://github.com/weiguang52/HUMANOID_TW/issues/23#issuecomment-7640087476",
+  "branch": "tw/assembly-261110-rl",
+  "variant": "v12_s2s_sym",
+  "training_seed": 42,
+  "updates": 2500,
+  "num_envs": 4096,
+  "fresh_no_warmstart": true,
+  "symmetry": {
+    "augmentation": true,
+    "mirror_loss": true,
+    "coefficient": 0.1,
+    "contract": "Stage0 physical absolute joint mirror with affine default-relative conversion"
+  },
+  "reward": "0.5*(0.75*exp(-(ex/.08)^2)+0.25*exp(-(ex/.25)^2))+0.5*exp(-(ey/.04)^2), weight3",
+  "randomization": {
+    "reset_position_rad": [
+      -0.03,
+      0.03
+    ],
+    "reset_velocity_rad_s": [
+      -0.1,
+      0.1
+    ],
+    "push_interval_s": [
+      3,
+      6
+    ],
+    "push_world_xy_m_s": [
+      -0.08,
+      0.08
+    ],
+    "push_roll_pitch_rad_s": [
+      -0.15,
+      0.15
+    ],
+    "static_friction": [
+      0.55,
+      1.15
+    ],
+    "dynamic_friction": [
+      0.45,
+      1.05
+    ],
+    "servo_internal_Kp_scale": [
+      0.9,
+      1.1
+    ],
+    "scope": "training only; sampled independently per environment/joint at startup; stall caps unchanged"
+  },
+  "evaluation": {
+    "isaac": "9commands x16 random phases x20s,phase_seed100042,deterministic first episode",
+    "mujoco": "9commands x20s,fixed phase .125,same baseline physics and delays",
+    "videos": 18,
+    "formal_gate_acceptance": false
+  },
+  "stopping_rule": "report single-seed dual-engine results; no five-seed training without new authorization",
+  "discarded_startup_attempt": {
+    "path": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/v12_startup_velocity_buffer_attempt1",
+    "last_observed_iteration": 3,
+    "reason": "first-reset soft velocity limit buffer zero before first actuator update; initial velocity perturbation inactive",
+    "preserved": true,
+    "reuse_weights": false,
+    "fix": "training-only startup initialization from existing actuator velocity limits; no physical limit changes"
+  }
+}

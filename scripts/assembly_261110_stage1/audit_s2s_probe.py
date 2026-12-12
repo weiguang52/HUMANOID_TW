@@ -1,12 +1,12 @@
 """Recompute every delivered metric from 1kHz records and bind policy/model provenance."""
 from pathlib import Path
-import json,hashlib,subprocess
+import json,hashlib,subprocess,os
 import numpy as np,torch,mujoco
 from diagnostic_s2s_probe import STATE,EVIDENCE,TBC,MODEL,CASES
 from s2s_adapter import rotation
-s=STATE.parent;eval42=json.loads((s/'v11_gate1_five_seeds/seed42/result.json').read_text())
+s=STATE.parent;evaldir=Path(os.environ.get('TW_S2S_ISAAC_EVAL',str(s/'v11_gate1_five_seeds/seed42')));eval42=json.loads((evaldir/'result.json').read_text())
 cp=Path(eval42['checkpoint']);cp_sha=hashlib.sha256(cp.read_bytes()).hexdigest();assert cp_sha==eval42['checkpoint_sha256']
-ck=torch.load(cp,map_location='cpu',weights_only=False);jit=torch.jit.load(str(s/'v11_gate1_five_seeds/seed42/export/policy.pt'),map_location='cpu')
+ck=torch.load(cp,map_location='cpu',weights_only=False);jit=torch.jit.load(str(evaldir/'export/policy.pt'),map_location='cpu')
 for k,v in jit.state_dict().items():assert torch.equal(v,ck['actor_state_dict'][k]),k
 base=mujoco.MjModel.from_xml_path(str(MODEL.parents[2]/'assembly_261110_mass_v2_closedloop/robot.xml'))
 m=mujoco.MjModel.from_xml_path(str(MODEL))
@@ -27,5 +27,5 @@ for row in report['rows']:
 contract=json.loads((EVIDENCE/'alignment_contract.json').read_text())
 for rel,h in contract['tbc_source_sha256'].items():assert hashlib.sha256((TBC/rel).read_bytes()).hexdigest()==h
 status=subprocess.check_output(['git','-C',str(TBC),'status','--porcelain','--untracked-files=no'],text=True);assert status==contract['tbc_tracked_status']
-proof={'passed':True,'checks':checks,'checkpoint':str(cp),'checkpoint_sha256':cp_sha,'checkpoint_iter':ck['iter'],'jit_actor_all_exported_parameters_bitwise_equal':True,'tbc_source_and_tracked_status_unchanged':True,'derived_model_only_joint_ranges_changed':True,'mass_kg':float(m.body_mass.sum()),'model_sha256':hashlib.sha256(MODEL.read_bytes()).hexdigest(),'actor_export_sha256':hashlib.sha256((s/'v11_gate1_five_seeds/seed42/export/policy.pt').read_bytes()).hexdigest()}
+proof={'passed':True,'checks':checks,'checkpoint':str(cp),'checkpoint_sha256':cp_sha,'checkpoint_iter':ck['iter'],'jit_actor_all_exported_parameters_bitwise_equal':True,'tbc_source_and_tracked_status_unchanged':True,'derived_model_only_joint_ranges_changed':True,'mass_kg':float(m.body_mass.sum()),'model_sha256':hashlib.sha256(MODEL.read_bytes()).hexdigest(),'actor_export_sha256':hashlib.sha256((evaldir/'export/policy.pt').read_bytes()).hexdigest()}
 (EVIDENCE/'raw_validation.json').write_text(json.dumps(proof,indent=2));print('RAW_VALIDATION_PASSED')

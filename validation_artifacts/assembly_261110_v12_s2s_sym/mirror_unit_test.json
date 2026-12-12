@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "errors": {
+    "double_obs_101": 4.76837158203125e-07,
+    "absolute_joint_contract_101": 2.384185791015625e-07,
+    "double_obs_104": 1.1920928955078125e-07,
+    "absolute_joint_contract_104": 4.76837158203125e-07,
+    "double_action": 2.384185791015625e-07,
+    "absolute_target_contract": 1.1920928955078125e-07
+  },
+  "policy_dim": 101,
+  "critic_dim": 104,
+  "action_dim": 30,
+  "samples": 2048,
+  "contract": "validation_artifacts/assembly_261110_stage0/mirror_contract.json",
+  "nominal_is_not_exactly_symmetric": true,
+  "implementation": "physical absolute-angle mirror, with affine offsets when converting default-relative joints and normalized targets",
+  "offset_rad_max": 0.02250754088163376,
+  "limitations": [
+    "preserved Stage0 geometry has small mirror residuals",
+    "fixed asymmetric default makes clipped normalized action box not exactly invariant; augmented PPO Gaussian actions remain unbounded"
+  ]
+}

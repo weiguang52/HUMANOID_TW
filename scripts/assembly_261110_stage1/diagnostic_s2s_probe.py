@@ -1,6 +1,6 @@
-"""Diagnostic only. Fixed v11 seed42 policy, unmodified TBC model and ServoBank."""
+"""Diagnostic only. Explicit fixed exported policy, unmodified TBC model and ServoBank."""
 from pathlib import Path
-import sys,json,hashlib
+import sys,json,hashlib,os
 from dataclasses import replace
 import numpy as np,torch,mujoco
 from s2s_adapter import Adapter,rotation,heading
@@ -8,8 +8,8 @@ ROOT=Path(__file__).resolve().parents[2];TBC=ROOT.parent/'Traditional_Balance_Co
 sys.path.insert(0,str(TBC))
 from tbc.sim import ServoBank
 from tbc.config import ActuationParams
-STATE=Path('/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/diagnostic_s2s_probe')
-EVIDENCE=ROOT/'validation_artifacts/assembly_261110_gate1/diagnostic_s2s_probe'
+STATE=Path(os.environ.get('TW_S2S_STATE','/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/diagnostic_s2s_probe'))
+EVIDENCE=Path(os.environ.get('TW_S2S_EVIDENCE',str(ROOT/'validation_artifacts/assembly_261110_gate1/diagnostic_s2s_probe')))
 MODEL=EVIDENCE/'robot.xml'
 CASES=[('stand',0,0,0),('forward005',.05,0,0),('forward010',.1,0,0),('forward015',.15,0,0),('forward020',.2,0,0),('left005',0,.05,0),('right005',0,-.05,0),('turn_left03',0,0,.3),('turn_right03',0,0,-.3)]
 def make():
@@ -71,11 +71,11 @@ def run(case,policy,phase=.125):
 if __name__=='__main__':
  assert json.loads((EVIDENCE/'alignment_verification.json').read_text())['passed']
  torch.set_num_threads(2)
- p=STATE.parent/'v11_gate1_five_seeds/seed42/export/policy.pt';policy=torch.jit.load(str(p),map_location='cpu').eval()
+ p=Path(os.environ.get('TW_S2S_POLICY',str(STATE.parent/'v11_gate1_five_seeds/seed42/export/policy.pt')));policy=torch.jit.load(str(p),map_location='cpu').eval()
  rows=[]
  for case in CASES:
   rows.append(run(case,policy));(STATE/'status').write_text('completed_'+str(len(rows))+'_of_9')
  contract=json.loads((EVIDENCE/'alignment_contract.json').read_text())
  for rel,h in contract['tbc_source_sha256'].items():assert hashlib.sha256((TBC/rel).read_bytes()).hexdigest()==h
- report={'type':'diagnostic_s2s_probe','formal_gate1b':False,'rows':rows,'tbc_source_unchanged':True,'policy_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'phase':.125,'repetitions':1,'no_noise':True,'limitations':['single deterministic initial phase, not formal Gate1B','failures stop at first physics tick meeting termination','nominal evaluation sensor noise disabled to match Isaac PlayCfg']}
+ report={'type':'diagnostic_s2s_probe','variant':os.environ.get('TW_S2S_VARIANT','yaw_weight_v11'),'formal_gate1b':False,'rows':rows,'tbc_source_unchanged':True,'policy_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'phase':.125,'repetitions':1,'no_noise':True,'limitations':['single deterministic initial phase, not formal Gate1B','failures stop at first physics tick meeting termination','nominal evaluation sensor noise disabled to match Isaac PlayCfg']}
  (EVIDENCE/'result.json').write_text(json.dumps(report,indent=2));(STATE/'status').write_text('simulation_complete_pending_videos_and_audit')
