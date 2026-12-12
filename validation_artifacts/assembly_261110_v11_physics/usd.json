@@ -1,0 +1,549 @@
+{
+  "/Assembly_261110_ik/base_link/visuals/base_link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/base_link/collisions/base_link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_hip_linkage/visuals/Lhip_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_hip_linkage/collisions/Lhip_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_hip_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_hip_roll_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_hip_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_knee_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_ankle_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_ankle_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/Lfoot_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_hip_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_hip_roll_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_hip_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_knee_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_ankle_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_ankle_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/Rfoot_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/waist_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/waist_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/waist_roll_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_shoulder_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_shoulder_roll_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_shoulder_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_elbow_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/left_wrist_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/neck_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/neck_roll_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/neck_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_shoulder_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_shoulder_roll_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_shoulder_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_elbow_pitch_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/joints/right_wrist_yaw_joint": {
+    "drive:angular:physics:damping": "0.0",
+    "drive:angular:physics:stiffness": "0.0",
+    "isaac:physics:Rot_X:DofOffset": "None",
+    "isaac:physics:Rot_Y:DofOffset": "None",
+    "isaac:physics:Rot_Z:DofOffset": "None",
+    "isaac:physics:Tr_X:DofOffset": "None",
+    "isaac:physics:Tr_Y:DofOffset": "None",
+    "isaac:physics:Tr_Z:DofOffset": "None",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_thigh/visuals/Lleg_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_thigh/collisions/Lleg_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_knee_linkage/visuals/Lleg_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_knee_linkage/collisions/Lleg_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_calf/visuals/Lknee_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_calf/collisions/Lknee_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_ankle/visuals/Lcalf_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_ankle/collisions/Lcalf_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_foot/visuals/Lankle_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_foot/collisions/Lankle_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_foot_terminal/visuals/Lfoot_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_foot_terminal/collisions": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box": {
+    "xformOp:orient": "(0.7071043848991394, -0.0018194311996921897, -0.0018194311996921897, 0.7071043848991394)",
+    "xformOp:scale": "(0.07400000095367432, 0.032999999821186066, 0.003000000026077032)",
+    "xformOp:translate": "(-0.0003276510105933994, 0.026368599385023117, -0.009201809763908386)",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_foot_terminal/collisions/left_sole_box/box": {
+    "extent": "[(-0.037, -0.0165, -0.0015), (0.037, 0.0165, 0.0015)]",
+    "size": "1.0",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_hip_linkage/visuals/Rhip_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_hip_linkage/collisions/Rhip_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_thigh/visuals/Rleg_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_thigh/collisions/Rleg_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_knee_linkage/visuals/Rleg_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_knee_linkage/collisions/Rleg_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_calf/visuals/Rknee_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_calf/collisions/Rknee_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_ankle/visuals/Rcalf_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_ankle/collisions/Rcalf_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_foot/visuals/Rankle_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_foot/collisions/Rankle_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_foot_terminal/visuals/Rfoot_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_foot_terminal/collisions": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box": {
+    "xformOp:orient": "(0.7071067690849304, -3.376342608274463e-11, 3.376342608274463e-11, 0.7071067690849304)",
+    "xformOp:scale": "(0.07400000095367432, 0.032999999821186066, 0.003000000026077032)",
+    "xformOp:translate": "(0.000375000003259629, 0.026368599385023117, -0.009200000204145908)",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_foot_terminal/collisions/right_sole_box/box": {
+    "extent": "[(-0.037, -0.0165, -0.0015), (0.037, 0.0165, 0.0015)]",
+    "size": "1.0",
+    "bindings": []
+  },
+  "/Assembly_261110_ik/waist/visuals/waist_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/waist/collisions/waist_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/waist_gearbox/visuals/waist_s_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/waist_gearbox/collisions/waist_s_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/chest/visuals/waist_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/chest/collisions/waist_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_shoulder_linkage/visuals/Lshoulder_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_shoulder_linkage/collisions/Lshoulder_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_upper_arm/visuals/LU_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_upper_arm/collisions/LU_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_elbow_linkage/visuals/LU_arm_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_elbow_linkage/collisions/LU_arm_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_force_arm/visuals/Lelbow_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_force_arm/collisions/Lelbow_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_hand/visuals/LS_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/left_hand/collisions/LS_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/neck/visuals/neck_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/neck/collisions/neck_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/neck_linkage/visuals/neck_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/neck_linkage/collisions/neck_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/head/visuals/head_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/head/collisions/head_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_shoulder_linkage/visuals/Rshoulder_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_shoulder_linkage/collisions/Rshoulder_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_upper_arm/visuals/RU_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_upper_arm/collisions/RU_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_elbow_linkage/visuals/RU_arm_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_elbow_linkage/collisions/RU_arm_t_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_force_arm/visuals/Relbow_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_force_arm/collisions/Relbow_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_hand/visuals/RS_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/right_hand/collisions/RS_arm_Link/node_STL_BINARY_/Looks/DefaultMaterial": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/Looks/material_C0C0C0": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/Looks/material_A59E96": {
+    "bindings": []
+  },
+  "/Assembly_261110_ik/Looks/material_E5EAED": {
+    "bindings": []
+  }
+}
