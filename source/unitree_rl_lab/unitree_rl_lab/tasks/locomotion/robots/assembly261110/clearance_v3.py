@@ -8,7 +8,7 @@ def clearance_score(height,target,force_z,swing):
  unloading=(1-force_z.clamp(min=0)/.3).clamp(0,1)
  score=progress*torch.exp(-((height-target)/.015)**2)*unloading*swing
  return score.sum(1)/swing.sum(1).clamp(min=1)
-def true_clearance(env, linear_threshold=.025):
+def true_clearance(env, linear_threshold=None):
  phase=rw.gait_state(env);swing=phase<.45
  target=.02*torch.sin(math.pi*(phase/.45).clamp(0,1))
  force=env.scene['contact_forces'].data.net_forces_w[:,rw.foot_ids(env)[1],2]
