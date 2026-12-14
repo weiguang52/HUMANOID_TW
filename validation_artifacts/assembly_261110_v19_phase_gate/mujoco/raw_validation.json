@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "case": "stand",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "forward005",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "forward010",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "forward015",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "forward020",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "left005",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "right005",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "turn_left03",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    },
+    {
+      "case": "turn_right03",
+      "ticks": 20000,
+      "metrics_recomputed": true,
+      "first_episode_only": true
+    }
+  ],
+  "checkpoint": "/root/gpufree-data/datasets/practice9/assembly261110_stage1_issue23/v19_resume2000_seed42/model_final.pt",
+  "checkpoint_sha256": "52c82c8a81bb0a00ef9f2225b30f19092d83380570bdf03e0f8f87561eb857ce",
+  "checkpoint_iter": 2499,
+  "jit_actor_all_exported_parameters_bitwise_equal": true,
+  "tbc_source_and_tracked_status_unchanged": true,
+  "derived_model_only_joint_ranges_changed": true,
+  "mass_kg": 1.094206302031709,
+  "model_sha256": "c5d4a0f30c8a1b2acea399ee429edbd8ca67852f1bb94d73e71e08e87c61a753",
+  "actor_export_sha256": "bb9f400e1f595d9653f636cfed5696ecc30cd45615fc548696b07574ced8222d"
+}
