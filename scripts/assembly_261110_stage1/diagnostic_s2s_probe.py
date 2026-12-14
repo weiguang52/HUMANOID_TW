@@ -31,7 +31,7 @@ def velocity(d):
  return np.array([np.cos(h)*v[0]+np.sin(h)*v[1],-np.sin(h)*v[0]+np.cos(h)*v[1],v[2]])
 def run(case,policy,phase=.125):
  name,vx,vy,wz=case;meta,m,d,qa,da,bank=make()
- a=Adapter(meta['joint_names'],meta['default'],meta['limits'],sense(m,d,qa,da),phase,gate_phase=os.getenv('TW_S2S_VARIANT')=='v19_phase_gate')
+ a=Adapter(meta['joint_names'],meta['default'],meta['limits'],sense(m,d,qa,da),phase,gate_phase=os.getenv('TW_S2S_VARIANT') in ('v19_phase_gate','v20_phase_gate_yaw235'))
  delayed=sense(m,d,qa,da);initial_heading=heading(d.qpos[3:7]);logs=[];control=[];failure=None
  for step in range(1000):
   command=np.array([vx,vy,wz],dtype=float)
