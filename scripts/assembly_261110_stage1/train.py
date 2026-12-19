@@ -5,7 +5,7 @@ from isaaclab.app import AppLauncher
 p=argparse.ArgumentParser()
 p.add_argument('--num-envs',type=int,default=4096);p.add_argument('--updates',type=int,default=10);p.add_argument('--seed',type=int,default=42);p.add_argument('--zero-steps',type=int,default=0);p.add_argument('--out',type=Path,required=True)
 p.add_argument('--resume',type=Path,default=None)
-p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v12_s2s_sym','v13_s2s_dr','v14_stand_clear','v15_low_speed_switch','v16_moving_thr','v17_vx_twoscale','v18_stand_ratio','v19_phase_gate','v20_phase_gate_yaw235'],default='baseline')
+p.add_argument('--variant',choices=['baseline','support_load_v2','clearance_v3','lateral_v4','axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v12_s2s_sym','v13_s2s_dr','v14_stand_clear','v15_low_speed_switch','v16_moving_thr','v17_vx_twoscale','v18_stand_ratio','v19_phase_gate','v20_phase_gate_yaw235','v22_vel_ori','v23_vel_reset','v24_vel_push','v25_vel_sym','v26_vel_sym_sep'],default='baseline')
 AppLauncher.add_app_launcher_args(p);args=p.parse_args();app=AppLauncher(args).app
 import torch,gymnasium as gym,importlib.metadata
 import isaaclab.sim as su
@@ -131,11 +131,22 @@ try:
   from unitree_rl_lab.tasks.locomotion.robots.assembly261110.env_cfg import AssemblyPlayCfg
   v19.configure(cfg)
   v19.configure(AssemblyPlayCfg())
- if args.variant=='v20_phase_gate_yaw235':
+ if args.variant in ('v20_phase_gate_yaw235','v22_vel_ori','v23_vel_reset','v24_vel_push','v25_vel_sym','v26_vel_sym_sep'):
   from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import v20_phase_gate_yaw235 as v20
   from unitree_rl_lab.tasks.locomotion.robots.assembly261110.env_cfg import AssemblyPlayCfg
+  if args.variant=='v22_vel_ori':
+   from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import v22_vel_ori as v20
+  if args.variant=='v23_vel_reset':
+   from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import v23_vel_reset as v20
+  if args.variant=='v24_vel_push':
+   from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import v24_vel_push as v20
+  if args.variant in ('v25_vel_sym','v26_vel_sym_sep'):
+   from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import v25_vel_sym as v20
+  if args.variant=='v26_vel_sym_sep':
+   from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import v26_vel_sym_sep as v20
   v20.configure(cfg)
-  v20.configure(AssemblyPlayCfg())
+  play23=AssemblyPlayCfg()
+  v20.configure(play23)
  report['variant']=args.variant
  report['usd_path']=cfg.scene.robot.spawn.usd_path
  report['nominal_mass_kg']=1.0942063020317092
@@ -153,6 +164,7 @@ try:
  if args.variant=='v12_s2s_sym':
   from unitree_rl_lab.tasks.locomotion.robots.assembly261110.v12_s2s_sym import configure_agent
   configure_agent(agent)
+ if args.variant in ('v25_vel_sym','v26_vel_sym_sep'):v20.configure_agent(agent)
  agent=handle_deprecated_rsl_rl_cfg(agent,importlib.metadata.version('rsl-rl-lib'));agent.max_iterations=args.updates
  dump_yaml(str(args.out/'env.yaml'),cfg);dump_yaml(str(args.out/'agent.yaml'),agent)
  start=time.perf_counter();env=gym.make(report['task'],cfg=cfg);base=env.unwrapped;obs,_=env.reset()
@@ -163,7 +175,7 @@ try:
  assert torch.abs(rt.heading_from_quat(q)).max()<1e-5
  assert torch.allclose(rt.canonical(torch.tensor([[0.,.1,0.]],device=base.device)),torch.tensor([[.1,0.,0.]],device=base.device))
  masses=a.root_physx_view.get_masses();materials=a.root_physx_view.get_material_properties()
- if args.variant in ('axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v13_s2s_dr','v14_stand_clear','v15_low_speed_switch','v16_moving_thr','v17_vx_twoscale','v18_stand_ratio','v19_phase_gate','v20_phase_gate_yaw235'):
+ if args.variant in ('axis_decomposed_v5','yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v13_s2s_dr','v14_stand_clear','v15_low_speed_switch','v16_moving_thr','v17_vx_twoscale','v18_stand_ratio','v19_phase_gate','v20_phase_gate_yaw235','v22_vel_ori','v23_vel_reset','v24_vel_push','v25_vel_sym','v26_vel_sym_sep'):
   cmd=base.command_manager.get_command('base_velocity')
   error=rt.true_velocity(base)[:,:2]-cmd[:,:2]
   actual=base.reward_manager.get_term_cfg('linear').func(base)
@@ -177,7 +189,7 @@ try:
   spread=.05*(nominal['merged_base']['mass_kg']+.3)
   assert masses.sum(1).min()>nominal['mass_kg']-spread-1e-5
   assert masses.sum(1).max()<nominal['mass_kg']+spread+1e-5
-  if args.variant in ('yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v13_s2s_dr','v14_stand_clear','v15_low_speed_switch','v16_moving_thr','v17_vx_twoscale','v18_stand_ratio','v19_phase_gate','v20_phase_gate_yaw235'):
+  if args.variant in ('yaw_sharp_v6','yaw_cmd_v7','vx_sharp_v8','cmd_balance_v9','yaw_weight_v10','yaw_weight_v11','v13_s2s_dr','v14_stand_clear','v15_low_speed_switch','v16_moving_thr','v17_vx_twoscale','v18_stand_ratio','v19_phase_gate','v20_phase_gate_yaw235','v22_vel_ori','v23_vel_reset','v24_vel_push','v25_vel_sym','v26_vel_sym_sep'):
    err=base.scene['robot'].data.root_ang_vel_b[:,2]-cmd[:,2]
    assert torch.allclose(base.reward_manager.get_term_cfg('yaw').func(base),torch.exp(-err.square()/.15**2))
    report['yaw_reward_formula_verified']=True
@@ -248,16 +260,26 @@ try:
    from v19_check import alignment
    report['phase_alignment']=alignment(base,rt)
   report['v19_play_physics_events_unchanged_vs_v11']=True
- if args.variant=='v20_phase_gate_yaw235':
-  assert agent.algorithm.symmetry_cfg is None
+ if args.variant in ('v20_phase_gate_yaw235','v22_vel_ori','v23_vel_reset','v24_vel_push','v25_vel_sym','v26_vel_sym_sep'):
+  if args.variant in ('v25_vel_sym','v26_vel_sym_sep'):
+   sym=agent.algorithm.symmetry_cfg
+   assert sym.use_data_augmentation and not sym.use_mirror_loss and sym.data_augmentation_func==v20.AUGMENT
+   report['augmentation_only']=True
+  else:
+   assert agent.algorithm.symmetry_cfg is None
   report['stand_balanced_left_right_air']=v20.check(base)
   if args.zero_steps:
    from v19_check import alignment
    report['phase_alignment']=alignment(base,rt)
+   if args.variant=='v23_vel_reset':report['reset_audit']=v20.audit(base,play23)
   report['v20_play_physics_events_unchanged_vs_v11']=True
  report.update({'scene_setup_s':time.perf_counter()-start,'action_dim':30,'joint_order':term.joint_names,'foot_bodies':[a.body_names[i] for i in rids],'contact_sensor_feet':[base.scene['contact_forces'].body_names[i] for i in sids],'policy_observation_shape':list(obs['policy'].shape),'critic_observation_shape':list(obs['critic'].shape),'physics_dt_s':base.physics_dt,'policy_dt_s':base.step_dt,'total_mass_kg_minmax':[float(masses.sum(1).min()),float(masses.sum(1).max())],'material_friction_minmax':[float(materials[:,:,:2].min()),float(materials[:,:,:2].max())],'native_frame':'body +Y forward/-X left; control forward-left frame','action_scales_rad':rt.SCALES,'target_rate_limit_rad_s':3.,'gyro_bias_rad_s':.01,'heading_feedback':True,'rsl_rl_version':importlib.metadata.version('rsl-rl-lib')})
  (args.out/'preflight.json').write_text(json.dumps(report,indent=2)+'\n');print('ASSEMBLY_PREFLIGHT',report,flush=True);t=time.perf_counter()
  if args.zero_steps:
+  if args.variant in ('v25_vel_sym','v26_vel_sym_sep'):
+   if args.variant=='v26_vel_sym_sep':report['sep_audit']=v20.audit(base)
+   probe=OnPolicyRunner(RslRlVecEnvWrapper(env,clip_actions=1.),agent.to_dict(),log_dir=str(args.out),device=args.device)
+   report['runner_initialized']=True
   for _ in range(args.zero_steps):
    result=env.step(torch.zeros((args.num_envs,30),device=base.device));assert torch.isfinite(result[1]).all()
   report['ppo_updates_completed']=0;report['zero_control_steps']=args.zero_steps
