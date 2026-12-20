@@ -43,6 +43,12 @@ def main():
         for _ in range(25):
             obs,r,*_ = env.step(torch.zeros((LAST+1,30),device=base.device))
             assert all(torch.isfinite(x).all() for x in (obs["policy"],obs["critic"],r))
+        if CASE=="walk1828":
+            base.nominal_test = True
+            env.reset()
+            penalty = frozen.feet_too_near(base,.042)
+            assert not penalty.any()
+            print("NOMINAL_OK",frozen.audit(base),flush=True)
         print("PROBE_OK",LAST+1,obs["policy"].shape,obs["critic"].shape,flush=True)
     else:
         wrapped = RslRlVecEnvWrapper(env,clip_actions=1.)
@@ -55,7 +61,8 @@ def main():
             evaluate(base,wrapped,runner,align=args.mode=="align")
         else:
             if CASE=="walk1828":
-                raise RuntimeError("Pending resolution of 42 mm nominal separation gate")
+                assert "NOMINAL_OK" in (OUT/"probe.log").read_text()
+                assert (OUT/"probe.exit").read_text().strip()=="0"
             assert not path.exists()
             runner.learn(num_learning_iterations=2500 if CASE=="walk1828" else 2000,init_at_random_ep_len=False)
             runner.save(str(path))

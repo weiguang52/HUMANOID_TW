@@ -46,6 +46,12 @@ class Mimic(rt.AssemblyEnv):
         super()._reset_idx(env_ids)
         a = self.scene["robot"]
         n = len(env_ids)
+        if getattr(self,"nominal_test",False):
+            root = a.data.default_root_state[env_ids].clone()
+            root[:,:3] += self.scene.env_origins[env_ids]
+            a.write_root_state_to_sim(root,env_ids=env_ids)
+            a.write_joint_state_to_sim(a.data.default_joint_pos[env_ids],a.data.default_joint_vel[env_ids],env_ids=env_ids)
+            return
         i = torch.randint(LAST,(n,),device=self.device)
         if self.cfg.eval_mode:
             i.zero_()

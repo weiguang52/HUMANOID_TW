@@ -54,6 +54,8 @@ def render(states):
             with imageio.get_writer(out/(view+".mp4"),fps=50,codec="libx264",macro_block_size=1,
                                     pixelformat="yuv420p",quality=8) as video:
                 for state in states:
+                    if CASE=="walk1828":
+                        cam.lookat[:2] = state[:2]
                     data.qpos[:] = state
                     mj.mj_forward(vis,data)
                     renderer.update_scene(data,camera=cam,scene_option=option)
