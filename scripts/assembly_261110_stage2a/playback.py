@@ -21,6 +21,7 @@ def evaluate(base,wrapped,runner,align=False):
     from unitree_rl_lab.tasks.locomotion.robots.assembly261110.rewards import foot_ids
     foot = foot_ids(base)[1]
     forces = []
+    stop = {"time_s": None, "terms": []}
     rows = []
     for i in range(LAST+1):
         fz = base.scene["contact_forces"].data.net_forces_w[0,foot,2]
@@ -35,7 +36,14 @@ def evaluate(base,wrapped,runner,align=False):
             break
         obs,_,term,trunc,_ = base.step(raw.clamp(-1,1))
         if (term|trunc).any():
+            # The returned observation is already reset. Only retain the
+            # termination manager's flags for this step, never the reset pose.
+            tm = base.termination_manager
+            stop["time_s"] = (i+1)*base.step_dt
+            stop["terms"] = [key for key in tm.active_terms if tm.get_term(key)[0].item()]
             break
+    if not align:
+        (OUT/"isaac_stop.json").write_text(json.dumps(stop,indent=2))
     np.savetxt(OUT/"isaac_fz.csv",forces,delimiter=",",header="time,left_N,right_N")
     np.save(OUT/"isaac.npy",rows)
     print("PLAY_OK",len(rows),flush=True)

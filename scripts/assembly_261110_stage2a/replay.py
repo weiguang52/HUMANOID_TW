@@ -81,6 +81,7 @@ def run(observer=None):
     sole = {m.geom(k+"_sole_box").id for k in ("left","right")}
     contacts = ticks = 0
     failure = None
+    reasons = []
     for i,ref in enumerate(a["target"]):
         states.append(d.qpos.copy())
         if observer is not None:
@@ -104,6 +105,10 @@ def run(observer=None):
             ticks += 1
             contacts += int(any({c.geom1,c.geom2}==sole for c in d.contact))
             if d.qpos[2]<.14 or rotation(d.qpos[3:7])[2,2]<np.cos(.8):
+                if d.qpos[2]<.14:
+                    reasons.append("low")
+                if rotation(d.qpos[3:7])[2,2]<np.cos(.8):
+                    reasons.append("tilt")
                 failure = d.time
                 break
         if failure is not None:
@@ -113,7 +118,7 @@ def run(observer=None):
         return
     np.save(out/"states.npy",states)
     result = dict(isaac=metrics(isaac),mujoco=metrics(np.array(rows)),sole_contact_ticks=contacts,
-                  ticks=ticks,failure_s=failure)
+                  ticks=ticks,failure_s=failure,failure_terms=reasons)
     print(result,flush=True)
     (out/"metrics.json").write_text(json.dumps(result,indent=2))
     render(states)

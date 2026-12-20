@@ -41,13 +41,10 @@ with open(C/"support.csv","w") as file:
         rel=com-g.xpos[:2]*1000
         lat,fore=rel@np.array([[axis[1],-axis[0]],axis])
         f=(isa if label=="isaac" else loads if label=="mj" else {}).get(i,[np.nan]*2)
-        ratio=f[0]/sum(f) if sum(f)>1e-5 else np.nan
+        # At reset no physics step of this rollout has produced a force yet.
+        ratio=f[0]/sum(f) if i>0 and sum(f)>1e-5 else np.nan
         w.writerow([label,i*.02,lat,fore,max(0,abs(lat)-16.5),max(0,abs(fore)-37),*[d.qpos[qa[names.index(n)]] for n in ("Lfoot_joint","left_hip_roll_joint")],*f,ratio,*geometry()[...,2].min(1)*1000,*com])
 rows=list(csv.reader(open(C/"support.csv")))
-if current:
-    forces=np.loadtxt(out/"isaac_fz.csv",delimiter=",",ndmin=2)
-    assert len(forces)==len(np.load(out/"isaac.npy"))
-    isa=dict(enumerate(forces[:,1:]))
 with open(C/"support.csv","w") as f:
  writer=csv.writer(f,lineterminator="\n")
  writer.writerow(rows[0])
