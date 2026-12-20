@@ -64,6 +64,8 @@ def run():
     mj.mj_forward(m,d)
     delayed = sense(m,d,qa,da)
     adapter = Adapter(names,meta["default"],meta["limits"],delayed)
+    # Reset servo prehistory from the initial encoder reading.
+    adapter.applied = delayed[6:36].copy()
     adapter.command = Delay(10,a["q"][0])
     states,rows = [],[]
     tau = np.zeros(30)
