@@ -6,7 +6,7 @@ from tensordict import TensorDict
 from mimic import OUT,LAST,rt
 
 @torch.inference_mode()
-def evaluate(base,wrapped,runner):
+def evaluate(base,wrapped,runner,align=False):
     policy = runner.get_inference_policy(device=base.device)
     runner.export_policy_to_jit(str(OUT),filename="policy.pt")
     a = base.scene["robot"]
@@ -18,17 +18,24 @@ def evaluate(base,wrapped,runner):
     (OUT/"contract.json").write_text(json.dumps(meta))
     obs,_ = base.reset()
     assert base.start_frame.item()==0
+    from unitree_rl_lab.tasks.locomotion.robots.assembly261110.rewards import foot_ids
+    foot = foot_ids(base)[1]
+    forces = []
     rows = []
     for i in range(LAST+1):
+        fz = base.scene["contact_forces"].data.net_forces_w[0,foot,2]
+        assert torch.isfinite(fz).all()
+        forces.append([i*.02,*fz.tolist()])
         raw = policy(TensorDict(obs,batch_size=[1],device=base.device))
         assert torch.isfinite(raw).all()
         rows.append(torch.cat([a.data.root_pos_w-base.scene.env_origins,a.data.root_quat_w,
                                a.data.joint_pos[:,ids],servo.applied_effort[:,order],
                                obs["policy"],raw],1)[0].cpu().numpy())
-        if i==LAST:
+        if align or i==LAST:
             break
         obs,_,term,trunc,_ = base.step(raw.clamp(-1,1))
         if (term|trunc).any():
             break
+    np.savetxt(OUT/"isaac_fz.csv",forces,delimiter=",",header="time,left_N,right_N")
     np.save(OUT/"isaac.npy",rows)
     print("PLAY_OK",len(rows),flush=True)

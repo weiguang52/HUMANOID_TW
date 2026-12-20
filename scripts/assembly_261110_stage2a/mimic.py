@@ -8,10 +8,13 @@ from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import runtime as rt,
 from unitree_rl_lab.tasks.locomotion.robots.assembly261110.env_cfg import AssemblyEnvCfg, AssemblyPlayCfg
 
 import os
-KICK = os.getenv("TW_CLIP") == "000433"
+CASE = os.getenv("TW_CLIP")
+KICK = CASE in ("000433","kick_xy025","walk1828")
 OUT = Path(__file__).resolve().parents[2]/"validation_artifacts/assembly_261110_stage2a_smoke"
 if KICK:
     OUT = OUT.with_name("assembly_261110_stage2a_step2")
+if CASE in ("kick_xy025","walk1828"):
+    OUT = OUT.with_name("assembly_261110_stage2a_step3b")/("walk" if CASE=="walk1828" else "kick")
 wave = np.load(OUT/("kick.npz" if KICK else "wave.npz"))
 assert list(wave["names"]) == rt.NAMES
 LAST = len(wave["q"])-1
@@ -73,7 +76,7 @@ def track(env):
             +torch.exp(-dv.square().mean(1)/4)
             +2*torch.exp(-angle/.012)
             +torch.exp(-dp[:,2].square()/.0004)
-            +torch.exp(-dp[:,:2].square().sum(1)/.0036)
+            +(.25 if CASE=="kick_xy025" else 1.)*torch.exp(-dp[:,:2].square().sum(1)/.0036)
             +3*torch.exp(-key.square().sum(2)/.0016).mean(1))
 
 def deviation(env):

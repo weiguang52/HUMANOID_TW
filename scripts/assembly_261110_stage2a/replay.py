@@ -11,10 +11,13 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"assembly_261110_stage
 from diagnostic_s2s_probe import sense,ServoBank,ActuationParams
 from s2s_adapter import Adapter,Delay,rotation
 
-KICK = os.getenv("TW_CLIP") == "000433"
+CASE = os.getenv("TW_CLIP")
+KICK = CASE in ("000433","kick_xy025","walk1828")
 out = Path("validation_artifacts/assembly_261110_stage2a_smoke")
 out = out.with_name("assembly_261110_stage2a_step2") if KICK else out
-modeldir = out.parent/"assembly_261110_v20_phase_gate_yaw235/mujoco"
+if CASE in ("kick_xy025","walk1828"):
+    out = out.with_name("assembly_261110_stage2a_step3b")/("walk" if CASE=="walk1828" else "kick")
+modeldir = Path("validation_artifacts")/"assembly_261110_v20_phase_gate_yaw235/mujoco"
 a = np.load(out/("kick.npz" if KICK else "wave.npz"))
 names = a["names"].tolist()
 legs = np.r_[0:12,28:30]

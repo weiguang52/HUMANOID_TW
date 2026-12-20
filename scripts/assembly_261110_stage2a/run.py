@@ -3,7 +3,7 @@ import importlib.metadata
 import json
 from isaaclab.app import AppLauncher
 p = argparse.ArgumentParser()
-p.add_argument("--mode",choices=["probe","train","play"],required=True)
+p.add_argument("--mode",choices=["probe","train","play","align"],required=True)
 AppLauncher.add_app_launcher_args(p)
 args = p.parse_args()
 app = AppLauncher(args).app
@@ -12,13 +12,13 @@ import gymnasium as gym
 from isaaclab_rl.rsl_rl import RslRlVecEnvWrapper,handle_deprecated_rsl_rl_cfg
 from rsl_rl.runners import OnPolicyRunner
 from unitree_rl_lab.tasks.locomotion.robots.assembly261110.rsl_rl_cfg import AssemblyRunnerCfg
-from mimic import OUT,TASK,LAST,configure,frozen,rt
+from mimic import CASE,OUT,TASK,LAST,configure,frozen,rt
 
 def main():
-    play = args.mode=="play"
+    play = args.mode in ("play","align")
     cfg = configure(play)
     cfg.seed = 42
-    cfg.scene.num_envs = {"probe":LAST+1,"train":4096,"play":1}[args.mode]
+    cfg.scene.num_envs = {"probe":LAST+1,"train":4096,"play":1,"align":1}[args.mode]
     cfg.sim.device = args.device
     cfg.audit_path = str(OUT/(args.mode+".jsonl"))
     env = gym.make(TASK,cfg=cfg)
@@ -34,7 +34,10 @@ def main():
     if base.probe:
         assert torch.equal(base.start_frame,torch.arange(LAST+1,device=base.device))
         sep = frozen.feet_too_near(base,.042)
-        assert not sep.any(),sep.max()
+        if CASE=="walk1828":
+            print("SEPARATION",int((sep>0).sum()),float(sep.max()),float(sep[0]),flush=True)
+        else:
+            assert not sep.any(),sep.max()
         assert torch.allclose(robot.data.joint_pos[:,ids],base.ref["q"],atol=1e-5)
         assert obs["policy"].shape[1]==221 and obs["critic"].shape[1]==224
         for _ in range(25):
@@ -47,11 +50,14 @@ def main():
         path = OUT/"model_final.pt"
         if play:
             from playback import evaluate
-            runner.load(str(path),map_location=args.device)
-            evaluate(base,wrapped,runner)
+            if args.mode=="play":
+                runner.load(str(path),map_location=args.device)
+            evaluate(base,wrapped,runner,align=args.mode=="align")
         else:
+            if CASE=="walk1828":
+                raise RuntimeError("Pending resolution of 42 mm nominal separation gate")
             assert not path.exists()
-            runner.learn(num_learning_iterations=2000,init_at_random_ep_len=False)
+            runner.learn(num_learning_iterations=2500 if CASE=="walk1828" else 2000,init_at_random_ep_len=False)
             runner.save(str(path))
             print("TRAIN_OK",runner.current_learning_iteration,flush=True)
     env.close()
