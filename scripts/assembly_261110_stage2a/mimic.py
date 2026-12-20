@@ -1,4 +1,4 @@
-"""Opt-in wave task. Import only after Isaac Lab startup."""
+"""Opt-in wave and kick task. Import only after Isaac Lab startup."""
 from pathlib import Path
 import gymnasium as gym
 import numpy as np
@@ -7,8 +7,12 @@ from isaaclab.managers import RewardTermCfg, TerminationTermCfg
 from unitree_rl_lab.tasks.locomotion.robots.assembly261110 import runtime as rt, v26_vel_sym_sep as frozen
 from unitree_rl_lab.tasks.locomotion.robots.assembly261110.env_cfg import AssemblyEnvCfg, AssemblyPlayCfg
 
+import os
+KICK = os.getenv("TW_CLIP") == "000433"
 OUT = Path(__file__).resolve().parents[2]/"validation_artifacts/assembly_261110_stage2a_smoke"
-wave = np.load(OUT/"wave.npz")
+if KICK:
+    OUT = OUT.with_name("assembly_261110_stage2a_step2")
+wave = np.load(OUT/("kick.npz" if KICK else "wave.npz"))
 assert list(wave["names"]) == rt.NAMES
 LAST = len(wave["q"])-1
 TASK = "Unitree-TW-Assembly261110-Mimic"
@@ -45,7 +49,7 @@ class Mimic(rt.AssemblyEnv):
         elif getattr(self,"probe",False):
             i = env_ids % (LAST+1)
         self.start_frame[env_ids] = i
-        root = self.ref["root"].repeat(n,1)
+        root = self.ref["root"][i] if KICK else self.ref["root"].repeat(n,1)
         root[:,:3] += self.scene.env_origins[env_ids]
         a.write_root_state_to_sim(root,env_ids=env_ids)
         a.write_joint_state_to_sim(self.ref["q"][i],self.ref["v"][i],
@@ -56,7 +60,7 @@ class Mimic(rt.AssemblyEnv):
 def errors(env):
     i = index(env)
     d = env.scene["robot"].data
-    dp = d.root_pos_w-env.scene.env_origins-env.ref["root"][:3]
+    dp = d.root_pos_w-env.scene.env_origins-(env.ref["root"][i,:3] if KICK else env.ref["root"][:3])
     dq = d.joint_pos[:,rt.joint_ids(env)]-env.ref["q"][i]
     return i,d,dp,dq
 
@@ -64,7 +68,7 @@ def track(env):
     i,d,dp,dq = errors(env)
     dv = d.joint_vel[:,rt.joint_ids(env)]-env.ref["v"][i]
     key = d.body_link_pos_w[:,env.key_ids]-env.scene.env_origins[:,None]-env.ref["keys"][i]
-    angle = 1-(d.root_quat_w*env.ref["root"][3:7]).sum(-1).square().clamp_max(1)
+    angle = 1-(d.root_quat_w*(env.ref["root"][i,3:7] if KICK else env.ref["root"][3:7])).sum(-1).square().clamp_max(1)
     return (5*torch.exp(-dq.square().mean(1)/.008)
             +torch.exp(-dv.square().mean(1)/4)
             +2*torch.exp(-angle/.012)

@@ -11,9 +11,11 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"assembly_261110_stage
 from diagnostic_s2s_probe import sense,ServoBank,ActuationParams
 from s2s_adapter import Adapter,Delay,rotation
 
+KICK = os.getenv("TW_CLIP") == "000433"
 out = Path("validation_artifacts/assembly_261110_stage2a_smoke")
+out = out.with_name("assembly_261110_stage2a_step2") if KICK else out
 modeldir = out.parent/"assembly_261110_v20_phase_gate_yaw235/mujoco"
-a = np.load(out/"wave.npz")
+a = np.load(out/("kick.npz" if KICK else "wave.npz"))
 names = a["names"].tolist()
 legs = np.r_[0:12,28:30]
 upper = np.arange(12,28)
@@ -60,7 +62,9 @@ def run():
     assert meta["names"]==names
     isaac = np.load(out/"isaac.npy")
     policy = torch.jit.load(str(out/"policy.pt"),map_location="cpu").eval()
-    d.qpos[:7],d.qpos[qa],d.qvel[da] = a["root"][:7],a["q"][0],a["v"][0]
+    d.qpos[:7],d.qpos[qa],d.qvel[da] = (a["root"][0,:7] if KICK else a["root"][:7]),a["q"][0],a["v"][0]
+    if KICK:
+        d.qvel[:6] = a["root"][0,7:13]
     mj.mj_forward(m,d)
     delayed = sense(m,d,qa,da)
     adapter = Adapter(names,meta["default"],meta["limits"],delayed)
