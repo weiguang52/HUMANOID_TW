@@ -8,8 +8,8 @@ def runs(mask):
     edges = np.diff(np.r_[0,mask,0].astype(int))
     return list(zip(np.where(edges==1)[0],np.where(edges==-1)[0]))
 
-def reconstruct(root,local,sample,M,m,d,idx,q,out,rate):
-    src = json.loads((M/"000071_contract.json").read_text())["source"]
+def reconstruct(root,local,sample,M,m,d,idx,q,out,rate,source=None):
+    src = source or json.loads((M/"000071_contract.json").read_text())["source"]
     assert hashlib.sha256(open(src["source_path"],"rb").read()).hexdigest()==src["sha256"]
     x = np.load(src["source_path"]).astype(float)
     time = np.arange(len(x))/src["source_fps"]
@@ -40,7 +40,7 @@ def reconstruct(root,local,sample,M,m,d,idx,q,out,rate):
     source_low = interp(x[:,[7,8,10,11],1].min(1))
     # Only enclosed source-air intervals have two measured landing boundaries.
     air = np.zeros(len(q),bool)
-    for l,r in runs(source_low>.10):
+    for l,r in runs(source_low>.10) if source is None else []:
         if l==0 or r==len(q) or r-l<3:
             continue
         # Slowing the entire high-toe interval would imply multi-metre flights.

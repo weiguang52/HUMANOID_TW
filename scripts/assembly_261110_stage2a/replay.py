@@ -57,7 +57,7 @@ def render(states):
                     video.append_data(renderer.render())
 
 @torch.inference_mode()
-def run():
+def run(observer=None):
     meta = json.loads((out/"contract.json").read_text())
     assert meta["names"]==names
     isaac = np.load(out/"isaac.npy")
@@ -78,6 +78,8 @@ def run():
     failure = None
     for i,ref in enumerate(a["target"]):
         states.append(d.qpos.copy())
+        if observer is not None:
+            observer(i,d)
         rows.append(np.r_[d.qpos[:7],d.qpos[qa],tau])
         if i==len(a["q"])-1:
             break
@@ -101,6 +103,9 @@ def run():
                 break
         if failure is not None:
             break
+    if observer is not None:
+        np.testing.assert_allclose(states,np.load(out/"states.npy"),atol=1e-7,rtol=0)
+        return
     np.save(out/"states.npy",states)
     result = dict(isaac=metrics(isaac),mujoco=metrics(np.array(rows)),sole_contact_ticks=contacts,
                   ticks=ticks,failure_s=failure)
