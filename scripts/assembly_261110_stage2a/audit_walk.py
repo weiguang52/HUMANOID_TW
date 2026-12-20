@@ -4,10 +4,14 @@ os.environ.update(CUDA_VISIBLE_DEVICES="",TW_CLIP="walk1828")
 import hashlib,json,itertools
 from pathlib import Path
 import numpy as np
+import sys
+rot4 = "--rot4" in sys.argv
+if rot4:
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"assembly_261110_rot4"))
 import replay as r
 from replay import mj,m,out,a,qa,da,legs,names
 
-dest=out.parent.with_name("assembly_261110_stage2a_step4a")
+dest=out.parent if rot4 else out.parent.with_name("assembly_261110_stage2a_step4a")
 dest.mkdir(exist_ok=True)
 final=json.loads((out/"final.json").read_text())
 for file in ["model_final.pt","policy.pt"]:
@@ -43,7 +47,9 @@ try:
 finally:
     mj.mj_step=original
 v=np.array(rows)
-assert len(v)==3013 and v[:,1].sum()==198
+assert len(v)==final["ticks"] and v[:,1].sum()==final["sole_contact_ticks"]
+if not rot4:
+    assert len(v)==3013 and v[:,1].sum()==198
 np.testing.assert_allclose(v[19::20,2],np.load(out/"states.npy")[1:,1]*1000,atol=1e-5)
 labels=[names[i].replace("_joint","") for i in legs]
 np.savetxt(dest/"ticks.csv",v,delimiter=",",fmt="%.8g",comments="",
@@ -61,13 +67,14 @@ runs=[[int(i+1),int(j)] for i,j in zip(*[np.where(edges==s)[0] for s in (1,-1)])
 print(events,runs)
 for j in (5,6):
     print("min",j,v[:,j].min(),v[:,j].argmin()+1)
-ix=sorted(set([1,250,500,750,1000,1500,2000,2500,3000,3013]+[i for i in events.values() if i]+[events["contact"]+j for j in [-100,-20,-1,1,20,100]]))
+ix=sorted(set([1,250,500,750,1000,1500,2000,2500,3000,len(v)]+[i for i in events.values() if i]+[(events["contact"] or 0)+j for j in [-100,-20,-1,1,20,100]]))
 for i in ix:
     if 0<i<=len(v):
         x=v[i-1]
         print(i,*np.round([x[1],x[2]-x[3],*x[4:9],x[9:].max()],2),labels[x[9:].argmax()])
 data=np.genfromtxt(out/"support.csv",delimiter=",",names=True,dtype=None,encoding="utf8")
 segments=[]
+thresholds={}
 for engine in ("isaac","mj"):
     if engine=="isaac":
         raw=np.load(out/"isaac.npy")
@@ -82,6 +89,7 @@ for engine in ("isaac","mj"):
     else:
         vals=np.vstack([sample(np.load(out/"states.npy")[0],0),v[19::20,2:9]])
         tau=np.vstack([np.zeros(14),v[19::20,9:]])
+    thresholds[engine]=[next((i*.02 for i,x in enumerate(vals[:,2]) if abs(x)>limit),None) for limit in (10,20)]
     f=data[data["engine"]==engine]
     assert len(f)==len(vals)
     for lo in range(0,len(vals)-1,50):
@@ -97,9 +105,10 @@ for engine in ("isaac","mj"):
         row=[engine,lo/50,hi/50,*np.round([*(w[-1,:2]-w[0,:2]),w[:,2].mean(),w[:,2].min(),w[:,2].max(),w[:,4].min(),100*l.sum()/(l+rgt).sum()],2).tolist(),seq,top]
         segments.append(row)
         print(row)
-for i,j in ((0,1000),(1000,2000),(2000,3000),(3000,3013)):
+for i in range(0,len(v),1000):
+    j=min(i+1000,len(v))
     x=v[i:j]
     print(i,"1k",int(x[:,1].sum()),round(x[:,6].min(),2),{labels[k]:int(n) for k,n in enumerate((x[:,9:]>=.57).sum(0)) if n})
-(dest/"audit.json").write_text(json.dumps(dict(events_ms=events,contact_runs_inclusive_ms=runs,
+(dest/"audit.json").write_text(json.dumps(dict(first_yaw_10_20_s_50hz=thresholds,min_heading_mm=v[:,6].min(),events_ms=events,contact_runs_inclusive_ms=runs,
     columns="engine start_s end_s dy_mm ref_dy_mm yaw_mean_deg yaw_min_deg yaw_max_deg min_lat_mm left_share_pct support_sequence joint_samples_ge_0.57Nm".split(),
     segments=segments),indent=2)+"\n")

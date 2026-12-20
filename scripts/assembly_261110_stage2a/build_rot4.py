@@ -1,0 +1,34 @@
+"""Generate a separate execution tree for issue 24, using pinned code and reference."""
+from pathlib import Path
+import subprocess,hashlib,difflib
+BASE="f2977db12f751dc84acdeb4d497f03435f3f2ce0"
+SRC=Path("scripts/assembly_261110_stage2a")
+RUN=Path("scripts/assembly_261110_rot4")
+OUT=Path("validation_artifacts/assembly_261110_stage2a_step4b")
+source=OUT.with_name("assembly_261110_stage2a_step3b")/"walk/kick.npz"
+expected="fd69ae704063ac61c8e00215c9bdc3bf32fc3b5091102e38feaad2a2353c4efe"
+assert hashlib.sha256(source.read_bytes()).hexdigest()==expected
+assert not (OUT/"walk/model_0.pt").exists()
+subprocess.run(["git","diff","--quiet",BASE,"--","assets/assembly_261110_mass_v2","source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/assembly261110","scripts/assembly_261110_stage1"],check=True)
+RUN.mkdir(exist_ok=True)
+(OUT/"walk").mkdir(exist_ok=True,parents=True)
+(OUT/"walk/kick.npz").write_bytes(source.read_bytes())
+diff=[]
+for file in ("mimic.py","run.py","playback.py","replay.py","align.py","derive.py","support.py","kick_metrics.py","verify_step3b.py","walk_train.sh","walk_probe.sh","metrics3b.sh"):
+    raw=subprocess.check_output(["git","show",f"{BASE}:{SRC/file}"]).decode()
+    text=raw.replace("assembly_261110_stage2a_step3b","assembly_261110_stage2a_step4b").replace(str(SRC),str(RUN))
+    if file=="walk_probe.sh":
+        text=text.replace('bash scripts/assembly_261110_mass_v2/python_cpu.sh "$A/walk_input.py"',f'echo "{expected}  $O/kick.npz" | sha256sum -c -')
+    if file=="mimic.py":
+        old="+2*torch.exp(-angle/.012)"
+        new="+4*torch.exp(-angle/.012)"
+        assert text.count(old)==1
+        updated=text.replace(old,new)
+        diff=list(difflib.unified_diff(text.splitlines(),updated.splitlines(),fromfile="baseline",tofile="rot4",lineterm=""))
+        assert updated.replace(new,old)==text
+        assert [line.strip() for line in diff if line.startswith(("+","-"))][2:]==["-            "+old,"+            "+new]
+        text=updated
+    (RUN/file).write_text(text)
+assert diff
+print("\n".join(diff))
+print("Reference SHA256",expected)
