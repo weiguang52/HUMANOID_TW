@@ -1,0 +1,63 @@
+{
+  "isaac": {
+    "seconds": 1.32,
+    "completion": 0.4520547945205479,
+    "lower_mae": 0.04571955487170726,
+    "upper_mae": 0.024550955558215685,
+    "max_tilt_deg": 43.97014617919922,
+    "max_xy_mm": 197.08407592773438,
+    "lower_stall": 0.0010822510822510823,
+    "upper_stall": 0.000946969696969697,
+    "frames": 67,
+    "chest_deg": 44.0339800314936,
+    "right_max_error_mm": 25.06040746896381,
+    "right_peak_mm": 78.25333586607108,
+    "ref_peak_mm": 157.6134421150358,
+    "right_peak_error_mm": 6.509857912492336,
+    "right_mae_mm": 6.200833221949397,
+    "left_max_mm": 3.592738561501743,
+    "single_frames": 15,
+    "root_tracking_max_mm": 220.7411422179234
+  },
+  "mujoco": {
+    "seconds": 1.44,
+    "completion": 0.4931506849315068,
+    "lower_mae": 0.044487240713920115,
+    "upper_mae": 0.024543492941992682,
+    "max_tilt_deg": 45.69763328860984,
+    "max_xy_mm": 178.44996195563846,
+    "lower_stall": 0.0,
+    "upper_stall": 0.0,
+    "frames": 73,
+    "chest_deg": 38.13001076809291,
+    "right_max_error_mm": 17.15120725629781,
+    "right_peak_mm": 75.88139513506776,
+    "ref_peak_mm": 157.6134421150358,
+    "right_peak_error_mm": 15.73297761397393,
+    "right_mae_mm": 6.033851098304585,
+    "left_max_mm": 3.416821854862971,
+    "single_frames": 21,
+    "root_tracking_max_mm": 205.16630768388293
+  },
+  "sole_contact_ticks": 0,
+  "ticks": 1441,
+  "failure_s": 1.440999999999952,
+  "model_final.pt": "d01e316bd9cdec2b80408a2f4604147f28dad4c285ee71e9c1bc771f205eca6a",
+  "policy.pt": "4dbe075883d5d0b55d235e7690f27c5688c773272cd1611005ccff8d5249b9b1",
+  "front.mp4": "b62c2dbeee03f08b6199ebef1805cd846614e56d7f240166f4c592336924c7a6",
+  "front.mp4_stream": {
+    "codec_name": "h264",
+    "width": 800,
+    "height": 600,
+    "duration": "1.460000",
+    "nb_read_frames": "73"
+  },
+  "side.mp4": "6ad08d2ae82fe745801dfa9cb1726bd0b5485593065c35cc1d82251890d35f44",
+  "side.mp4_stream": {
+    "codec_name": "h264",
+    "width": 800,
+    "height": 600,
+    "duration": "1.460000",
+    "nb_read_frames": "73"
+  }
+}
