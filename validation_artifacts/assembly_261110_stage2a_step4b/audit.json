@@ -1,0 +1,112 @@
+{
+  "first_yaw_10_20_s_50hz": {
+    "isaac": [
+      0.46,
+      null
+    ],
+    "mj": [
+      0.34,
+      0.96
+    ]
+  },
+  "min_heading_mm": 21.00423014229056,
+  "events_ms": {
+    "yaw10": 326,
+    "yaw20": 952,
+    "contact": null,
+    "leg57": 11,
+    "chest15": 825,
+    "base15": 891,
+    "base_limit": 1145,
+    "ahead50": null,
+    "behind50": 726,
+    "near42": 1,
+    "narrow33": 293
+  },
+  "contact_runs_inclusive_ms": [],
+  "columns": [
+    "engine",
+    "start_s",
+    "end_s",
+    "dy_mm",
+    "ref_dy_mm",
+    "yaw_mean_deg",
+    "yaw_min_deg",
+    "yaw_max_deg",
+    "min_lat_mm",
+    "left_share_pct",
+    "support_sequence",
+    "joint_samples_ge_0.57Nm"
+  ],
+  "segments": [
+    [
+      "isaac",
+      0.0,
+      1.0,
+      59.24,
+      155.93,
+      7.64,
+      -0.42,
+      14.57,
+      25.28,
+      53.39,
+      "RDRDLDLDLDRDRDL",
+      {
+        "left_hip_pitch": 23,
+        "right_ankle_pitch": 4,
+        "right_knee_pitch": 2,
+        "left_ankle_pitch": 1,
+        "right_hip_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      1.0,
+      1.22,
+      -23.46,
+      37.98,
+      -1.03,
+      -4.36,
+      4.25,
+      36.29,
+      100.0,
+      "L",
+      {}
+    ],
+    [
+      "mj",
+      0.0,
+      1.0,
+      44.44,
+      155.93,
+      1.49,
+      -25.83,
+      13.06,
+      21.08,
+      47.1,
+      "RDRDLDLDLDLDLDRDLD",
+      {
+        "left_hip_pitch": 25,
+        "right_hip_pitch": 11,
+        "right_ankle_pitch": 4,
+        "right_knee_pitch": 4
+      }
+    ],
+    [
+      "mj",
+      1.0,
+      1.14,
+      4.87,
+      19.77,
+      -48.25,
+      -82.33,
+      -25.83,
+      40.19,
+      100.0,
+      "L",
+      {
+        "left_hip_pitch": 1
+      }
+    ]
+  ]
+}
