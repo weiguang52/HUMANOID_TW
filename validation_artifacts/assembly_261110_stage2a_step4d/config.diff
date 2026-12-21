@@ -1,0 +1,12 @@
+--- baseline
++++ sep36
+@@ -105,7 +105,7 @@
+     r = cfg.rewards
+     cfg.rewards = dict(track=RewardTermCfg(func=track,weight=1.),
+                        action_rate=r.action_rate,effort=r.effort,
+-                       feet_too_near=RewardTermCfg(func=frozen.feet_too_near,weight=-50.,params={"min_dist":.042}))
++                       feet_too_near=RewardTermCfg(func=frozen.feet_too_near,weight=-50.,params={"min_dist":.036}))
+     if not play:
+         cfg.terminations.deviation = TerminationTermCfg(func=deviation)
+         cfg.terminations.end = TerminationTermCfg(func=end)
+Reference SHA256 fd69ae704063ac61c8e00215c9bdc3bf32fc3b5091102e38feaad2a2353c4efe
