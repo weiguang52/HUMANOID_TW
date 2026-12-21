@@ -5,13 +5,13 @@ import hashlib,json,itertools
 from pathlib import Path
 import numpy as np
 import sys
-rot4 = "--rot4" in sys.argv
-if rot4:
-    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"assembly_261110_rot4"))
+variant = next((k for k in ("rot4","sep100") if "--"+k in sys.argv), None)
+if variant:
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/("assembly_261110_"+variant)))
 import replay as r
 from replay import mj,m,out,a,qa,da,legs,names
 
-dest=out.parent if rot4 else out.parent.with_name("assembly_261110_stage2a_step4a")
+dest=out.parent if variant else out.parent.with_name("assembly_261110_stage2a_step4a")
 dest.mkdir(exist_ok=True)
 final=json.loads((out/"final.json").read_text())
 for file in ["model_final.pt","policy.pt"]:
@@ -48,7 +48,7 @@ finally:
     mj.mj_step=original
 v=np.array(rows)
 assert len(v)==final["ticks"] and v[:,1].sum()==final["sole_contact_ticks"]
-if not rot4:
+if not variant:
     assert len(v)==3013 and v[:,1].sum()==198
 np.testing.assert_allclose(v[19::20,2],np.load(out/"states.npy")[1:,1]*1000,atol=1e-5)
 labels=[names[i].replace("_joint","") for i in legs]
@@ -109,6 +109,6 @@ for i in range(0,len(v),1000):
     j=min(i+1000,len(v))
     x=v[i:j]
     print(i,"1k",int(x[:,1].sum()),round(x[:,6].min(),2),{labels[k]:int(n) for k,n in enumerate((x[:,9:]>=.57).sum(0)) if n})
-(dest/"audit.json").write_text(json.dumps(dict(first_yaw_10_20_s_50hz=thresholds,min_heading_mm=v[:,6].min(),events_ms=events,contact_runs_inclusive_ms=runs,
+(dest/"audit.json").write_text(json.dumps(dict(first_yaw_10_20_s_50hz=thresholds,min_world_mm=v[:,5].min(),min_heading_mm=v[:,6].min(),events_ms=events,contact_runs_inclusive_ms=runs,
     columns="engine start_s end_s dy_mm ref_dy_mm yaw_mean_deg yaw_min_deg yaw_max_deg min_lat_mm left_share_pct support_sequence joint_samples_ge_0.57Nm".split(),
     segments=segments),indent=2)+"\n")
