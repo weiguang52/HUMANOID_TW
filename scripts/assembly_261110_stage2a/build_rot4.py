@@ -3,7 +3,8 @@ from pathlib import Path
 import subprocess,hashlib,difflib,sys
 sep100 = "--sep100" in sys.argv
 sep36 = "--sep36" in sys.argv
-assert not (sep36 and sep100)
+budget = "--budget6k" in sys.argv
+assert sum((sep36,sep100,budget)) <= 1
 BASE="f2977db12f751dc84acdeb4d497f03435f3f2ce0"
 SRC=Path("scripts/assembly_261110_stage2a")
 RUN=Path("scripts/assembly_261110_sep100" if sep100 else "scripts/assembly_261110_rot4")
@@ -11,6 +12,9 @@ OUT=Path("validation_artifacts")/("assembly_261110_stage2a_step4c" if sep100 els
 if sep36:
     RUN=SRC.with_name("assembly_261110_sep36")
     OUT=OUT.with_name("assembly_261110_stage2a_step4d")
+if budget:
+    RUN=SRC.with_name("assembly_261110_budget6k")
+    OUT=OUT.with_name("assembly_261110_stage2a_step5")
 source=OUT.with_name("assembly_261110_stage2a_step3b")/"walk/kick.npz"
 expected="fd69ae704063ac61c8e00215c9bdc3bf32fc3b5091102e38feaad2a2353c4efe"
 assert hashlib.sha256(source.read_bytes()).hexdigest()==expected
@@ -32,7 +36,24 @@ for file in ("mimic.py","run.py","playback.py","replay.py","align.py","derive.py
         assert "assert len(sep)==347" in text
     if sep36 and file=="verify_step3b.py":
         text=text.replace("SEPARATION 33 ","SEPARATION 0 ")
-    if file=="mimic.py":
+    if budget and file=="walk_train.sh":
+        assert text.count("TRAIN_OK 2499")==1
+        text=text.replace("TRAIN_OK 2499","TRAIN_OK 5999")
+    if budget and file=="verify_step3b.py":
+        assert text.count("(2500,347)")==1
+        text=text.replace("(2500,347)","(6000,347)")
+    if budget and file=="mimic.py":
+        assert '+2*torch.exp(-angle/.012)' in text
+        assert 'weight=-50.,params={"min_dist":.042}' in text
+    if budget and file=="run.py":
+        old="num_learning_iterations=2500"
+        new="num_learning_iterations=6000"
+        assert text.count(old)==1 and "cfg.seed = 42" in text and '"train":4096' in text
+        updated=text.replace(old,new)
+        diff=list(difflib.unified_diff(text.splitlines(),updated.splitlines(),fromfile="baseline",tofile="budget6k",lineterm=""))
+        assert updated.replace(new,old)==text
+        text=updated
+    if not budget and file=="mimic.py":
         old="+2*torch.exp(-angle/.012)"
         new="+4*torch.exp(-angle/.012)"
         if sep100 or sep36:
