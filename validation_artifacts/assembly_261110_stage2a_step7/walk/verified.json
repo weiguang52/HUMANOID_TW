@@ -1,0 +1,53 @@
+{
+  "updates": 2500,
+  "max_stall_ratio": 1.0,
+  "front.mp4": {
+    "frames": 47,
+    "changed_pixels": 6650
+  },
+  "side.mp4": {
+    "frames": 47,
+    "changed_pixels": 5979
+  },
+  "isaac": {
+    "sample_fraction": 0.07977736549165121,
+    "forward_m": 0.0015087397769093513,
+    "reference_prefix_forward_m": 0.07904923681590471,
+    "reference_forward_m": 0.8673354709667376,
+    "first_lift": {
+      "t": 0.78,
+      "lat_mm": -154.134,
+      "fore_mm": -5.582,
+      "outside_lat_mm": 137.634,
+      "outside_fore_mm": 0.0,
+      "left_share": 1.0,
+      "right_gap_mm": 18.027,
+      "pre_samples": 10,
+      "pre_left_fraction": 0.7832452216348109
+    }
+  },
+  "mujoco": {
+    "sample_fraction": 0.08719851576994433,
+    "forward_m": 0.048698530315289604,
+    "reference_prefix_forward_m": 0.08545140658353734,
+    "reference_forward_m": 0.8673354709667376,
+    "first_lift": {
+      "t": 0.8,
+      "lat_mm": -100.94,
+      "fore_mm": 59.293,
+      "outside_lat_mm": 84.44,
+      "outside_fore_mm": 22.293,
+      "left_share": 1.0,
+      "right_gap_mm": 14.033,
+      "pre_samples": 10,
+      "pre_left_fraction": 0.8107700920422176
+    }
+  },
+  "isaac_stop": {
+    "time_s": 0.86,
+    "terms": [
+      "tilt"
+    ]
+  },
+  "reference_sha256": "354782d01e5dea99e9bddaa0a6381ffe1fca7b49d9ff707dcd18f2cb1186e172"
+}

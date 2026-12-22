@@ -1,0 +1,78 @@
+{
+  "first_yaw_10_20_s_50hz": {
+    "isaac": [
+      null,
+      null
+    ],
+    "mj": [
+      0.64,
+      null
+    ]
+  },
+  "min_world_mm": 13.73965485162055,
+  "min_heading_mm": 13.23705624685193,
+  "events_ms": {
+    "yaw10": 623,
+    "yaw20": null,
+    "contact": null,
+    "leg57": 11,
+    "chest15": 680,
+    "base15": 715,
+    "base_limit": 926,
+    "ahead50": null,
+    "behind50": null,
+    "near42": 1,
+    "narrow33": 32
+  },
+  "contact_runs_inclusive_ms": [],
+  "columns": [
+    "engine",
+    "start_s",
+    "end_s",
+    "dy_mm",
+    "ref_dy_mm",
+    "yaw_mean_deg",
+    "yaw_min_deg",
+    "yaw_max_deg",
+    "min_lat_mm",
+    "left_share_pct",
+    "support_sequence",
+    "joint_samples_ge_0.57Nm"
+  ],
+  "segments": [
+    [
+      "isaac",
+      0.0,
+      0.84,
+      1.51,
+      79.05,
+      3.12,
+      -0.0,
+      8.95,
+      13.4,
+      57.36,
+      "RDRLDRDLRLRLRLRL-L",
+      {
+        "left_ankle_pitch": 4,
+        "right_ankle_pitch": 3
+      }
+    ],
+    [
+      "mj",
+      0.0,
+      0.92,
+      48.7,
+      85.45,
+      -4.62,
+      -17.14,
+      3.65,
+      15.45,
+      58.19,
+      "RDRDRLDRLRLRLRLRLR-RLRLRL",
+      {
+        "left_ankle_pitch": 4,
+        "right_ankle_pitch": 4
+      }
+    ]
+  ]
+}
