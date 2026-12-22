@@ -21,8 +21,8 @@ for index, block in zip(parts[1::2], parts[2::2]):
         value = float(re.search(r"^\s*" + label + r":\s*(\S+)", block, re.M)[1])
         assert math.isfinite(value)
         row[key] = value
-    row["length_over_347"] = row["mean_ep_len"] / 347
+    row["length_over_539" if "--slow7" in sys.argv else "length_over_347"] = row["mean_ep_len"] / (539 if "--slow7" in sys.argv else 347)
     rows.append(row)
-target = len(rows)*500 if "--partial" in sys.argv else (3000 if "--local6" in sys.argv else 6000)
+target = len(rows)*500 if "--partial" in sys.argv else 2500 if "--slow7" in sys.argv else (3000 if "--local6" in sys.argv else 6000)
 assert [r["update"] for r in rows] == list(range(500, target+1, 500))
 print(json.dumps(rows, indent=2))
