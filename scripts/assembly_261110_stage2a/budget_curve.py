@@ -6,7 +6,7 @@ import re
 import sys
 
 log = Path(sys.argv[1]).read_text(errors="replace")
-parts = re.split(r"Learning iteration\s+(\d+)/(?:6000|2500)\b", log)
+parts = re.split(r"Learning iteration\s+(\d+)/(?:6000|3000|2500)\b", log)
 rows = []
 for index, block in zip(parts[1::2], parts[2::2]):
     update = int(index) + 1
@@ -23,6 +23,6 @@ for index, block in zip(parts[1::2], parts[2::2]):
         row[key] = value
     row["length_over_347"] = row["mean_ep_len"] / 347
     rows.append(row)
-target = len(rows)*500 if "--partial" in sys.argv else 6000
+target = len(rows)*500 if "--partial" in sys.argv else (3000 if "--local6" in sys.argv else 6000)
 assert [r["update"] for r in rows] == list(range(500, target+1, 500))
 print(json.dumps(rows, indent=2))
