@@ -1,0 +1,12 @@
+--- baseline
++++ budget6k
+@@ -64,7 +64,7 @@
+                 assert "NOMINAL_OK" in (OUT/"probe.log").read_text()
+                 assert (OUT/"probe.exit").read_text().strip()=="0"
+             assert not path.exists()
+-            runner.learn(num_learning_iterations=2500 if CASE=="walk1828" else 2000,init_at_random_ep_len=False)
++            runner.learn(num_learning_iterations=6000 if CASE=="walk1828" else 2000,init_at_random_ep_len=False)
+             runner.save(str(path))
+             print("TRAIN_OK",runner.current_learning_iteration,flush=True)
+     env.close()
+Reference SHA256 fd69ae704063ac61c8e00215c9bdc3bf32fc3b5091102e38feaad2a2353c4efe
