@@ -1,0 +1,28 @@
+{
+  "isaac": {
+    "seconds": 1.22,
+    "completion": 0.11338289962825279,
+    "lower_mae": 0.2918196902423393,
+    "upper_mae": 0.007142194438265129,
+    "max_tilt_deg": 42.50412368774414,
+    "max_xy_mm": 207.96983337402344,
+    "lower_stall": 0.01053864168618267,
+    "upper_stall": 0.0
+  },
+  "mujoco": {
+    "seconds": 1.22,
+    "completion": 0.11338289962825279,
+    "lower_mae": 0.2917827347854481,
+    "upper_mae": 0.007190123656686575,
+    "max_tilt_deg": 41.36209516693488,
+    "max_xy_mm": 215.63049034518005,
+    "lower_stall": 0.00936768149882904,
+    "upper_stall": 0.0
+  },
+  "sole_contact_ticks": 0,
+  "ticks": 1240,
+  "failure_s": 1.2399999999999742,
+  "failure_terms": [
+    "tilt"
+  ]
+}

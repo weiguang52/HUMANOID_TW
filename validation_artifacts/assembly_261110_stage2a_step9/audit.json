@@ -1,0 +1,429 @@
+{
+  "first_yaw_10_20_s_50hz": {
+    "isaac": [
+      0.0,
+      0.0
+    ],
+    "mj": [
+      0.0,
+      0.0
+    ]
+  },
+  "min_world_mm": -28.27685569449978,
+  "min_heading_mm": 33.80525304599686,
+  "events_ms": {
+    "yaw10": 1,
+    "yaw20": 1,
+    "contact": 1354,
+    "leg57": 11,
+    "chest15": null,
+    "base15": null,
+    "base_limit": null,
+    "ahead50": null,
+    "behind50": 660,
+    "near42": 46,
+    "narrow33": null
+  },
+  "contact_runs_inclusive_ms": [
+    [
+      1354,
+      1463
+    ],
+    [
+      1796,
+      1796
+    ]
+  ],
+  "columns": [
+    "engine",
+    "start_s",
+    "end_s",
+    "dy_mm",
+    "ref_dy_mm",
+    "yaw_mean_deg",
+    "yaw_min_deg",
+    "yaw_max_deg",
+    "min_lat_mm",
+    "left_share_pct",
+    "support_sequence",
+    "joint_samples_ge_0.57Nm"
+  ],
+  "segments": [
+    [
+      "isaac",
+      0.0,
+      1.0,
+      -1.11,
+      92.32,
+      -87.5,
+      -90.0,
+      -86.42,
+      34.11,
+      49.79,
+      "RDLRLDRL",
+      {
+        "left_ankle_pitch": 2,
+        "left_knee_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      1.0,
+      2.0,
+      -32.46,
+      112.22,
+      -88.51,
+      -89.42,
+      -87.28,
+      31.53,
+      65.65,
+      "LRLDRDLD",
+      {
+        "left_knee_pitch": 3,
+        "left_ankle_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      2.0,
+      3.0,
+      -8.46,
+      94.98,
+      -90.6,
+      -93.15,
+      -88.66,
+      40.55,
+      49.53,
+      "RLRDLDRL",
+      {
+        "left_ankle_pitch": 3,
+        "right_knee_pitch": 2
+      }
+    ],
+    [
+      "isaac",
+      3.0,
+      4.0,
+      -3.76,
+      117.1,
+      -92.15,
+      -93.22,
+      -91.35,
+      40.38,
+      66.03,
+      "LDRLDRDLD",
+      {}
+    ],
+    [
+      "isaac",
+      4.0,
+      5.0,
+      -35.78,
+      127.12,
+      -93.73,
+      -94.77,
+      -92.29,
+      37.96,
+      53.44,
+      "RLRLRDL",
+      {
+        "left_knee_pitch": 2,
+        "left_ankle_pitch": 1,
+        "right_ankle_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      5.0,
+      6.0,
+      1.56,
+      105.57,
+      -94.11,
+      -95.05,
+      -92.83,
+      36.0,
+      62.92,
+      "LRLDRLR",
+      {
+        "left_ankle_pitch": 1,
+        "right_knee_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      6.0,
+      7.0,
+      -0.67,
+      81.5,
+      -93.37,
+      -95.56,
+      -92.45,
+      38.02,
+      52.85,
+      "RDLDRLDRDL",
+      {
+        "left_knee_pitch": 2
+      }
+    ],
+    [
+      "isaac",
+      7.0,
+      8.0,
+      -37.57,
+      86.8,
+      -98.17,
+      -99.66,
+      -95.56,
+      39.18,
+      65.56,
+      "LRLDRDLD",
+      {
+        "left_knee_pitch": 2,
+        "left_ankle_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      8.0,
+      9.0,
+      -7.3,
+      29.54,
+      -103.29,
+      -104.74,
+      -99.48,
+      40.33,
+      49.73,
+      "RLRLRL",
+      {
+        "left_ankle_pitch": 2,
+        "left_knee_pitch": 1,
+        "right_knee_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      9.0,
+      10.0,
+      7.31,
+      15.86,
+      -104.12,
+      -104.92,
+      -103.21,
+      37.44,
+      60.76,
+      "LDRLRLD",
+      {
+        "left_ankle_pitch": 2,
+        "right_ankle_pitch": 1
+      }
+    ],
+    [
+      "isaac",
+      10.0,
+      10.76,
+      6.67,
+      4.33,
+      -102.5,
+      -103.8,
+      -102.08,
+      44.52,
+      69.96,
+      "RLDLDL",
+      {
+        "left_ankle_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      0.0,
+      1.0,
+      1.44,
+      92.32,
+      -87.68,
+      -90.0,
+      -86.38,
+      35.08,
+      49.14,
+      "RDLRLDRL",
+      {
+        "left_ankle_pitch": 2,
+        "left_knee_pitch": 1,
+        "right_knee_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      1.0,
+      2.0,
+      -33.63,
+      112.22,
+      -90.14,
+      -91.73,
+      -88.19,
+      33.83,
+      61.71,
+      "LRDLRLD",
+      {
+        "left_knee_pitch": 7,
+        "left_ankle_pitch": 4,
+        "left_hip_roll": 3,
+        "left_hip_pitch": 2,
+        "right_knee_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      2.0,
+      3.0,
+      -13.59,
+      94.98,
+      -93.29,
+      -96.03,
+      -90.7,
+      39.19,
+      48.8,
+      "RLRLDRL",
+      {
+        "right_knee_pitch": 3,
+        "left_ankle_pitch": 2
+      }
+    ],
+    [
+      "mj",
+      3.0,
+      4.0,
+      -11.5,
+      117.1,
+      -95.78,
+      -96.53,
+      -95.14,
+      39.27,
+      66.06,
+      "LDRLDRLD",
+      {
+        "left_knee_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      4.0,
+      5.0,
+      -44.5,
+      127.12,
+      -98.53,
+      -100.33,
+      -96.46,
+      38.3,
+      54.14,
+      "RLRDLRL",
+      {
+        "left_knee_pitch": 3,
+        "left_ankle_pitch": 1,
+        "right_ankle_pitch": 1,
+        "right_knee_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      5.0,
+      6.0,
+      -8.5,
+      105.57,
+      -99.62,
+      -100.68,
+      -98.3,
+      35.5,
+      63.05,
+      "LRLDRLR",
+      {
+        "right_knee_pitch": 2,
+        "left_ankle_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      6.0,
+      7.0,
+      -13.43,
+      81.5,
+      -99.59,
+      -102.35,
+      -98.3,
+      37.69,
+      54.3,
+      "RLDRLRL",
+      {
+        "left_ankle_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      7.0,
+      8.0,
+      -45.04,
+      86.8,
+      -106.16,
+      -108.4,
+      -102.35,
+      39.13,
+      65.79,
+      "LRLDRLD",
+      {
+        "left_knee_pitch": 1,
+        "left_ankle_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      8.0,
+      9.0,
+      -16.48,
+      29.54,
+      -112.36,
+      -114.14,
+      -108.13,
+      39.93,
+      46.87,
+      "RLRLRL",
+      {
+        "left_knee_pitch": 3,
+        "left_ankle_pitch": 2,
+        "right_knee_pitch": 2
+      }
+    ],
+    [
+      "mj",
+      9.0,
+      10.0,
+      3.92,
+      15.86,
+      -113.05,
+      -113.62,
+      -112.47,
+      37.67,
+      58.71,
+      "LDRLRLD",
+      {
+        "left_ankle_pitch": 2,
+        "left_knee_pitch": 1,
+        "right_ankle_pitch": 1
+      }
+    ],
+    [
+      "mj",
+      10.0,
+      10.76,
+      4.74,
+      4.33,
+      -112.24,
+      -112.89,
+      -112.02,
+      44.64,
+      67.02,
+      "RLDLDL",
+      {
+        "left_ankle_pitch": 1
+      }
+    ]
+  ]
+}
