@@ -5,7 +5,7 @@ import hashlib,json,itertools
 from pathlib import Path
 import numpy as np
 import sys
-variant = next((k for k in ("rot4","sep100","sep36","budget6k","local6","slow7","ex8","warm9") if "--"+k in sys.argv), None)
+variant = next((k for k in ("rot4","sep100","sep36","budget6k","local6","slow7","ex8","warm9","margin10a","margin10b") if "--"+k in sys.argv), None)
 if variant:
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]/("assembly_261110_"+variant)))
 import replay as r
