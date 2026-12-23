@@ -1,0 +1,31 @@
+{
+  "updates": 3000,
+  "max_stall_ratio": 1.0,
+  "front.mp4": {
+    "frames": 539,
+    "changed_pixels": 6562
+  },
+  "side.mp4": {
+    "frames": 539,
+    "changed_pixels": 6504
+  },
+  "isaac": {
+    "sample_fraction": 1.0,
+    "forward_m": 0.12437509000301361,
+    "reference_prefix_forward_m": 0.8673354709667376,
+    "reference_forward_m": 0.8673354709667376,
+    "first_lift": null
+  },
+  "mujoco": {
+    "sample_fraction": 1.0,
+    "forward_m": 0.141938334444393,
+    "reference_prefix_forward_m": 0.8673354709667376,
+    "reference_forward_m": 0.8673354709667376,
+    "first_lift": null
+  },
+  "isaac_stop": {
+    "time_s": null,
+    "terms": []
+  },
+  "reference_sha256": "d935d1d720de6392f662db8ea25d623150c33802a8584510eab26fa1c2d3c174"
+}
