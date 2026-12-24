@@ -48,7 +48,12 @@ v=np.array(rows)
 assert len(v)==final["ticks"] and v[:,1].sum()==final["sole_contact_ticks"]
 if not variant:
     assert len(v)==3013 and v[:,1].sum()==198
-np.testing.assert_allclose(v[19::20,2],np.load(out/"states.npy")[1:,1]*1000,atol=1e-5)
+samples=v[19::20]
+# Failure on the last physics tick exits before the next control observation.
+if final["failure_s"] is not None and len(v)%20==0:
+    assert abs(final["failure_s"]-len(v)*.001)<1e-7
+    samples=samples[:-1]
+np.testing.assert_allclose(samples[:,2],np.load(out/"states.npy")[1:,1]*1000,atol=1e-5)
 labels=[names[i].replace("_joint","") for i in legs]
 np.savetxt(dest/"ticks.csv",v,delimiter=",",fmt="%.8g",comments="",
            header="ms,contact,y_mm,ref_y_mm,yaw_err_deg,world_mm,lat_mm,chest_deg,base_deg,"+",".join(labels))
@@ -85,8 +90,8 @@ for engine in ("isaac","mj"):
             vals.append(sample(pose,20*i))
         vals=np.array(vals)
     else:
-        vals=np.vstack([sample(np.load(out/"states.npy")[0],0),v[19::20,2:9]])
-        tau=np.vstack([np.zeros(14),v[19::20,9:]])
+        vals=np.vstack([sample(np.load(out/"states.npy")[0],0),samples[:,2:9]])
+        tau=np.vstack([np.zeros(14),samples[:,9:]])
     thresholds[engine]=[next((i*.02 for i,x in enumerate(vals[:,2]) if abs(x)>limit),None) for limit in (10,20)]
     f=data[data["engine"]==engine]
     assert len(f)==len(vals)
