@@ -71,7 +71,7 @@ if '--check42' in sys.argv:
 rows=[verify(s) for s in (42,0,123)]
 print('# Stage 2B formal gate | 1d9db522 frozen, seed42 reused\n')
 table('Seed Train/8 MAE Test/3 MAE Contacts Ticks MaxObs MaxAction')
-for x in rows:row(*x[:9])
+for x in rows:row(*x[:7],*(f"{v:.8e}" for v in x[7:9]))
 _,a,b,c,d,h,t,*_=zip(*rows)
 ok=sum(a)>=22 and sum(c)>=7 and sum(h)/sum(t)<.001 and max(mean(b),mean(d))<.065
 print('\nPASS' if ok else '\nFAIL',sum(a),'/24 train,',sum(c),'/9 held out, collisions',sum(h),'/',sum(t),'MAE rad',mean(b),mean(d))
